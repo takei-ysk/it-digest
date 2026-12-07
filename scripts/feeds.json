@@ -1,0 +1,52 @@
+{
+ "ua": "Mozilla/5.0 (compatible; ITDigestBot/1.0; personal study)",
+ "keep_days": 5,
+ "max_per_source": 60,
+ "feeds": [
+  {
+   "name": "ITmedia NEWS",
+   "url": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+   "kind": "news"
+  },
+  {
+   "name": "ITmedia AI+",
+   "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+   "kind": "news"
+  },
+  {
+   "name": "@IT",
+   "url": "https://rss.itmedia.co.jp/rss/2.0/ait.xml",
+   "kind": "news"
+  },
+  {
+   "name": "日経クロステック",
+   "url": "https://tech.nikkeibp.co.jp/rss/xtech-it.rdf",
+   "kind": "news"
+  },
+  {
+   "name": "Publickey",
+   "url": "https://www.publickey1.jp/atom.xml",
+   "kind": "news"
+  },
+  {
+   "name": "Qiita",
+   "url": "https://qiita.com/popular-items/feed",
+   "kind": "tech"
+  },
+  {
+   "name": "Zenn",
+   "url": "https://zenn.dev/feed",
+   "kind": "tech"
+  },
+  {
+   "name": "はてなブックマーク",
+   "url": "https://b.hatena.ne.jp/hotentry/it.rss",
+   "kind": "tech"
+  },
+  {
+   "name": "DevelopersIO",
+   "url": "https://dev.classmethod.jp/feed/",
+   "kind": "tech"
+  }
+ ]
+}

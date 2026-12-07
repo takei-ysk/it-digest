@@ -3,61 +3,55 @@
 このリポジトリは、システムエンジニアの武井さんがiPhoneで読むIT情報アプリ(PWA、GitHub Pagesで公開)です。
 目的は「幅広いIT情報の中から、SEとして押さえておくべきものを先に渡し、技術・潮流・話題・変化に敏感でいられるようにすること」。
 スケジュールされたタスクから起動されたら、次の手順で**最新号の追加**と**用語の追加**を行い、`main` に push する。
-ユーザーへの質問はせず、最後まで自分で判断して進める。index.html・sw.js・アイコンなど、data/ 以外は変更しない。
+ユーザーへの質問はせず、最後まで自分で判断して進める。**変更してよいのは data/ だけ**(index.html・core.js・sw.js・scripts・inbox は変更しない)。
 
 ## 読者について(必読の選定に使う)
 - 日本のシステムエンジニア(SIer・業務システム寄り)。情報処理安全確保支援士の勉強を終えたところ。
 - 関心分野:**AI・データ(ai)、クラウド・インフラ(cloud)、業界・ビジネス(biz)**。
 - 技術や潮流を押さえて、提案力・市場価値を上げたい。
 
-## データの置き場所
-- `data/index.json`:号の一覧 `{"updated": "...", "editions": [{"id":"YYYY-MM-DD","date":"YYYY-MM-DD","count":件数}, ...]}`(新しい順)
-- `data/editions/YYYY-MM-DD.json`:1号分
-- `data/terms.json`:IT用語集(配列)
+## データの置き場所と役割分担
+- `inbox/feeds.json`:**GitHub Actions**(.github/workflows/fetch.yml)が毎日 5:17 と 17:17 に情報源のRSSを取得して貯める受信箱。Claude は書き換えない。
+- `data/index.json`:号の一覧(新しい順)/`data/editions/YYYY-MM-DD.json`:1号分/`data/terms.json`:IT用語集
+- `data/status/fetch.json`(Actions が書く)・`data/status/build.json`(このタスクが最後に書く):アプリの「最終更新」表示に使う
+- 計算で決まること(点数の合計、重要度、必読の選定、日付、id、index の更新、古い号の削除)は **scripts/build_edition.py が行う**。Claude は JSON の数値や日付を手で計算しない。
 
 ## (A) 号の作成
-1. `data/index.json` の先頭の号を開き、その `created_at` を確認する(号がなければ3日前)。直近3号の記事URLと `keywords` も集める(重複掲載の防止と「継続中」の判定に使う)。
-2. 記事を集める:`python3 scripts/fetch_feeds.py --since <前号のcreated_at> > /tmp/feeds.json`
-   - 読めなかった情報源は出力の `sources` に `ok:false` で出る。全て失敗した場合は、WebFetch ツールで各フィード(scripts/fetch_feeds.py の FEEDS)を読んで代わりにする。
-   - `hatena` ははてなブックマーク数(反響の目安)。
-3. 記事を選ぶ(合計 最大45件):
+1. 候補を出す:`python3 scripts/prepare.py > /tmp/candidates.json`
+   - 前号より後に取得された、まだ載せていない記事が `candidates` に入る。`recent_keywords` は直近3号のキーワード。
+   - 受信箱が古いときは自動で直接取得を試みる。候補が0件なら号は作らず (B) へ進み、(C) で `--note "新しい記事がありませんでした"` を付ける。
+2. 記事を選ぶ(合計 最大45件):
    - ニュース(kind=news)最大30件:ITmedia NEWS・AI+・@IT・日経クロステック・Publickey から。
-   - 技術記事(kind=tech)最大15件:Qiita・Zenn・はてなブックマーク・DevelopersIO から、学びや話題性のあるもの(はてブ数・トレンド上位を優先)。DevelopersIO は記事数が多いので、広く役立つもの(主要サービスの新機能の解説など)に絞る。
-   - 除外:セミナー・イベント告知、製品の宣伝だけの記事、ITと無関係の記事、直近3号に載せたURL、個人の日記的な記事。
-   - 同じ話題を複数の媒体が報じていたら1件にまとめ、source を「ITmedia NEWS(Publickey・日経クロステックも報道)」のように併記する。この「報じた媒体の数」は必読の判定に使う。
-4. 各記事の形(全て日本語。要約は自分の言葉で書き、記事の文章を写さない。情報源にない事実を足さない。不確かなら控えめに):
+   - 技術記事(kind=tech)最大15件:Qiita・Zenn・はてなブックマーク・DevelopersIO から、学びや話題性のあるもの(はてブ数 `hatena` が多いものを優先)。DevelopersIO は広く役立つもの(主要サービスの新機能の解説など)に絞る。
+   - 除外:セミナー・イベント告知、製品の宣伝だけの記事、ITと無関係の記事、個人の日記的な記事。
+   - 同じ話題を複数の媒体が報じていたら1件にまとめ、代表の1本を残して、他の媒体名を `also` に入れる。
+3. 下書き `/tmp/draft.json` を書く(全て日本語。要約は自分の言葉で書き、記事の文章を写さない。情報源にない事実を足さない。不確かなら控えめに):
    ```json
-   {"id": "a1(号の中で一意。a1, a2, …)", "title": "記事タイトル(そのまま)", "url": "https://...", "source": "情報源名",
-    "kind": "news または tech", "date": "YYYY-MM-DD",
-    "fields": ["ai","cloud","dev","sec","biz","career" のうち当てはまるもの(1〜2個)],
-    "importance": 1-5, "score": 0-100,
-    "summary": "何が起きたか・何が書かれているか 2〜3文",
-    "point": "背景・なぜ重要か 1〜2文",
-    "se": "SEとしての視点(重要度4以上の記事だけ。仕事や提案にどう関係するか 1〜2文)",
-    "terms": ["理解に必要な専門用語 2〜4個"],
-    "buzz": {"hatena": はてブ数(分かる場合のみ)}}
+   {"brief": ["今号の全体像を3文(各60字以内)。個別の記事ではなく流れを書く"],
+    "keywords": [{"k": "生成AI", "n": 8}],
+    "sources": [{"name": "情報源名", "ok": true}],
+    "weekly": {"title": "今週の5大ニュース", "top": ["5つ"], "techs": ["注目技術3つ"], "next": ["来週の予定・注意(分かるものだけ)"]},
+    "items": [
+     {"url": "候補のURLそのまま", "title": "記事タイトル(そのまま)", "source": "候補の source", "kind": "news|tech", "date": "候補の date",
+      "hatena": 候補に hatena があればその数,
+      "also": ["同じ話題を報じた他の媒体名"],
+      "fields": ["ai","cloud","dev","sec","biz","career" から1〜2個],
+      "impact": 0-40,
+      "summary": "何が起きたか・何が書かれているか 2〜3文",
+      "point": "背景・なぜ重要か 1〜2文",
+      "se": "SEとしての視点(impact 20以上の記事は必ず。仕事・提案・学習で何をすべきか 1〜2文)",
+      "terms": ["理解に必要な専門用語 2〜4個(用語集にあれば term の値そのまま)"],
+      "keywords": ["この記事のキーワード 1〜3個(下の keywords と同じ表記)"]}]}
    ```
+   - sources は prepare.py の出力の `sources`(name と ok)をそのまま使う。
    - fields:ai=AI・データ、cloud=クラウド・インフラ、dev=開発(言語・ツール・手法)、sec=セキュリティ、biz=業界・ビジネス・製品・制度、career=キャリア・働き方・組織
-   - terms は、用語集にある用語ならその `term` の値をそのまま使う。
-5. **score(0〜100)の付け方**(必読の選定の根拠になるので、必ずこの基準で):
-   - 仕事への影響(0〜40):主要なクラウド・言語・OS・フレームワーク・業務パッケージの大型更新、サポート終了(EOL)、料金や規約の変更、法律・制度・ガイドライン、広く使われる製品の緊急の脆弱性、大手IT企業の戦略的な動き ほど高い
-   - 複数メディア(0〜25):同じ話題を報じた媒体数 1=0、2=12、3以上=25
-   - 反響(0〜20):はてブ 300以上=20、100以上=12、50以上=6。Qiita・Zennのトレンド上位も同程度に評価
-   - 継続中(0〜10):直近3号の keywords や記事に同じ話題があれば 10
-   - 関心分野(0〜5):fields に ai・cloud・biz のいずれかを含めば 5
-   - importance は score の目安:80以上=5、60以上=4、40以上=3、20以上=2、それ未満=1
-6. **今日の必読 must(3〜5本)**:score の高い順に選ぶ。ただし同じ field に偏らないよう、1つの field からは最大2本。技術記事は入っても1本まで。
-   ```json
-   {"id": "items の id", "reasons": ["multi","buzz","impact","ongoing","interest" のうち当てはまるもの], "se": "SEとしての視点 1〜2文(この記事を読んで、仕事・提案・学習で何をすべきか)"}
-   ```
-   - reasons:multi=複数メディア、buzz=反響大、impact=仕事に影響、ongoing=継続中、interest=関心分野。score の内訳で点が入ったものを入れる。
-7. **brief**:今号の全体像を3文(各60字以内)。「今号はAIエージェント関連の発表が相次ぎ…」のように、個別の記事ではなく流れを書く。
-8. **keywords**:今号に出てきた技術・製品・テーマのキーワード上位15個と、登場した記事数。`[{"k":"生成AI","n":8}, ...]`。表記は号をまたいで揃える(例:「生成AI」「AWS」「Kubernetes」「Copilot」)。トレンド画面で推移を出すので、毎号同じ表記を使う。
-9. **土曜日の号だけ weekly** を付ける:`{"title":"今週の5大ニュース","top":["…(5つ)"],"techs":["今週注目された技術(3つ)"],"next":["来週の予定・注意(EOL、大型イベント、リリース予定など。分かるものだけ)"]}`。直近の号(火・木)の内容もふまえる。
-10. `data/editions/<今日の日本時間の日付>.json` に書く:
-    `{"date","created_at":"<今の日本時間 YYYY-MM-DDTHH:MM>","period","brief":[...],"must":[...],"items":[...],"keywords":[...],"weekly":(土曜のみ),"sources":[{"name","ok"}]}`
-    同じ日付のファイルが既にあれば、既存の items にURLが重複しない記事を足し、must・brief・keywords を作り直す。
-11. `data/index.json` の editions の先頭に `{"id","date","count"}` を追加(同じidがあれば更新)し、`updated` を今の時刻にする。60号を超えたら古い号を index から外し、そのファイルも削除する。
+   - **impact(仕事への影響 0〜40)だけは Claude が判断する**:主要なクラウド・言語・OS・フレームワーク・業務パッケージの大型更新、サポート終了(EOL)、料金や規約の変更、法律・制度・ガイドライン、広く使われる製品の緊急の脆弱性、大手IT企業の戦略的な動き ほど高い。目安:30〜40=多くのSEの仕事に直接響く、20〜29=関係する人は多い、10〜19=知っておくと役立つ、0〜9=話題・読み物。
+   - それ以外の点(複数メディア=also の数、反響=はてブ数、継続中=recent_keywords との一致、関心分野=ai・cloud・biz)はスクリプトが付ける。そのため `also`・`keywords` は正確に書く。
+   - keywords(号全体):上位15個と登場した記事数。表記は号をまたいで揃える(例:「生成AI」「AWS」「Kubernetes」「Copilot」)。`recent_keywords` にある表記を優先して使う。
+   - weekly は**土曜日の号だけ**。直近の号(火・木)の内容もふまえる。
+4. 組み立てる:`python3 scripts/build_edition.py /tmp/draft.json`
+   - 必読に選ばれた記事に se がないと止まるので、書き足して再実行する。
+   - 出力された必読のタイトルが妥当か確認する(明らかにおかしければ impact を見直して再実行してよい)。
 
 ## (B) 用語の追加(1回あたり10〜12語)
 1. `data/terms.json` の term・aliases・en を全て集め、重複を避ける。
@@ -75,5 +69,6 @@
 
 ## (C) 確認とpush
 1. `python3 scripts/validate.py` を実行し、OK になるまで直す。
-2. `git add data && git commit -m "<日付>号と用語を追加"` して `git push origin main`。
-3. 最後に、記事の件数(ニュース・技術記事)、必読のタイトル、追加した用語の一覧、読めなかった情報源を4〜5行で報告する。
+2. `python3 scripts/status.py`(号を作らなかったときは `--note "理由"` を付ける)。
+3. `git add data && git commit -m "<日付>号と用語を追加"`、`git pull --rebase origin main`(Actions の更新と重なったとき用)、`git push origin main`。
+4. 最後に、記事の件数(ニュース・技術記事)、必読のタイトル、追加した用語の一覧、読めなかった情報源(prepare.py の sources で ok:false のもの)を4〜5行で報告する。

@@ -202,6 +202,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
 <section id="fc" role="dialog" aria-modal="true" aria-label="用語の学習"><div class="fh"><button class="ib dk" data-x="fclose" aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="prog"><i id="fprog" style="width:0"></i></div><span class="n" id="fcount" style="font-weight:800;font-size:14px"></span></div><div class="fb" id="fbody"></div><div class="ff" id="ffoot"></div></section>
 <div id="toast" role="status"></div>
 
+<script src="core.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -241,7 +242,7 @@ function render(){
  {const n=mustList().filter(i=>!isRead(i)).length,e=$('#b-home');e.hidden=!n;e.textContent=n}
  {const d=dueList().length,e=$('#b-learn');e.hidden=!d;e.textContent=d}
  const a=$('#app');
- if(!cur&&view!=='saved'&&view!=='learn'){a.innerHTML=pageHead('ITトレンド ダイジェスト','')+`<div class="wrap"><div class="clear"><b>最初の号を準備中です</b><p>Claudeが情報を集めると、ここに届きます。</p></div></div>`;return}
+ if(!cur&&view!=='saved'&&view!=='learn'){a.innerHTML=pageHead('ITトレンド ダイジェスト','')+`<div class="wrap"><div class="clear"><b>最初の号を準備中です</b><p>Claudeが情報を集めると、ここに届きます。</p></div>${Core.statusHTML(status)}</div>`;return}
  a.innerHTML=view==='home'?homeV():view==='feed'?feedV():view==='trend'?trendV():view==='learn'?learnV():savedV();
 }
 function pageHead(title,sub,desc){return `<div class="wrap"><div class="ph"><div class="row1"><div><small>${esc(sub)}</small><h1>${esc(title)}</h1></div><button class="ib dk" data-x="settings" aria-label="設定"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button></div>${desc?`<p>${esc(desc)}</p>`:''}</div></div>`}
@@ -255,7 +256,7 @@ function homeV(){
  <h1>${esc(greet())}</h1><p>${esc(dlabel(cur.date))}号 ・ 全${items().length}件から${ms.length}本を厳選</p>
  <div class="hero"><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="10"/><circle cx="50" cy="50" r="40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}"/></svg><b class="n">${r}<span>/ ${ms.length}本</span></b></div>
  <div><h2>${cleared?'今日の必読はクリアです':`必読はあと${ms.length-r}本`}</h2><p>${cleared?'あとは気になる分野を、フィードで好きなだけ。':'これだけ読めば、今号の大事な動きは押さえられます。'}</p>${s?`<span class="pill">${s}号連続でクリア</span>`:''}</div></div></div></div>
- <div class="wrap">
+ <div class="wrap">${Core.statusHTML(status)}
  ${Array.isArray(cur.brief)&&cur.brief.length?`<div class="sec"><h3>今号の<em>全体像</em></h3></div><ul class="brief">${cur.brief.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}
  <div class="sec"><h3>今日の<em>必読</em></h3><span class="note">選んだ理由をバッジで表示</span></div>
  ${cleared?`<div class="clear"><b>必読 ${ms.length}本、読了</b><p>おつかれさまでした。</p></div>`:''}
@@ -325,7 +326,7 @@ function savedV(){const xs=Object.values(st.saved).reverse();openList=xs.map(kid
 /* ---------- 詳細 ---------- */
 function find(k){return items().find(i=>kid(i)===k)||Object.values(edCache).flatMap(e=>e.items||[]).find(i=>kid(i)===k)||st.saved[k]||null}
 function showOv(){$('#dt').classList.add('open');$('#dt').scrollTop=0;document.body.style.overflow='hidden'}
-function askBox(qs,ph){return `<div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、内容つきの質問文をコピーしてClaudeを開きます。入力欄に貼り付けて送信してください。</p><div class="chips">${qs.map(t=>`<button class="chip" data-a="${esc(t)}">${esc(t)}</button>`).join('')}</div><div id="msgs"></div><div class="qr"><textarea id="qa" rows="1" placeholder="${esc(ph)}"></textarea><button class="btn pri" data-x="send">聞く</button></div></div>`}
+function askBox(qs,ph){return `<div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、記事の内容つきの質問を入れた状態でClaudeが開きます(入っていなければ、コピー済みの質問文を貼り付けて送信)。</p><div class="chips">${qs.map(t=>`<button class="chip" data-a="${esc(t)}">${esc(t)}</button>`).join('')}</div><div id="msgs"></div><div class="qr"><textarea id="qa" rows="1" placeholder="${esc(ph)}"></textarea><button class="btn pri" data-x="send">聞く</button></div></div>`}
 function ctx(it){return `【記事】${it.title}\n情報源:${it.source}(${it.date})\nURL:${safe(it.url)}\n分野:${flds(it).map(f=>F[f]).join('、')}\n要約:${it.summary}\n背景・ポイント:${it.point||''}\nSEとしての視点:${it.se||''}`}
 function openD(k){
  const it0=find(k);if(!it0)return;const m=mustList().find(x=>kid(x)===k);const it=m||it0;
@@ -348,9 +349,7 @@ function closeD(){$('#dt').classList.remove('open');document.body.style.overflow
 const PRE='あなたはIT業界の技術と動向に詳しく、分かりやすく教えるのが得意な先輩エンジニアです。読者は日本のシステムエンジニア(情報処理安全確保支援士の勉強を終えたところ)で、技術や潮流を押さえて自分の価値を上げたいと考えています。日本語で、専門用語には短い説明を添え、記事にないことは一般論として区別し、確かでないことは確かでないと書いてください。\n\n';
 function bubble(c,t){const d=document.createElement('div');d.className='msg '+c;d.textContent=t;$('#msgs')?.appendChild(d)}
 function ask(text,label){text=String(text||'').trim();if(!text||!chatCtx)return;const p=PRE+chatCtx+'\n\n質問:'+text;lastPrompt=p;
- try{navigator.clipboard.writeText(p).catch(()=>{})}catch(_){}
- bubble('u',label||text);bubble('a','質問文をコピーしました。開いたClaudeの入力欄に貼り付けて送信してください。');const ta=$('#qa');if(ta)ta.value='';
- window.open('https://claude.ai/new','_blank','noopener')}
+ bubble('u',label||text);bubble('a',Core.askClaude(p));const ta=$('#qa');if(ta)ta.value=''}
 function toggleSave(k){const it=find(k);if(!it)return;
  if(st.saved[k]){delete st.saved[k];toast('保存を外しました')}
  else{st.saved[k]={title:String(it.title||''),url:safe(it.url),source:String(it.source||''),date:String(it.date||''),summary:String(it.summary||''),point:String(it.point||''),se:String(it.se||''),terms:(it.terms||[]).map(String),fields:flds(it),importance:lv(it),kind:it.kind||'news',buzz:it.buzz||null};toast('保存しました')}
@@ -363,8 +362,9 @@ function openSettings(){openK=null;openT=null;$('#dsave').hidden=true;$('#dlink'
  <div class="sec"><h3 style="font-size:17px">自分の技術スタック</h3></div><p class="note" style="margin:0 0 6px">仕事で使っている技術や製品を、読点(、)区切りで。記事に出てくると「関心」の印が付きます。</p>
  <div class="qr"><input class="t" id="stack" value="${esc((st.cfg.stack||[]).join('、'))}" placeholder="例:Java、AWS、Oracle、Salesforce"><button class="btn pri" data-x="savestack">保存</button></div>
  <div class="sec"><h3 style="font-size:17px">用語学習</h3></div><div class="chips">${[5,10,20].map(n=>`<button class="chip" data-nd="${n}" aria-pressed="${NEWDAY()===n}">1日 ${n}語</button>`).join('')}</div>
- <div class="sec"><h3 style="font-size:17px">記録のバックアップ</h3></div><p class="note" style="margin:0 0 6px">既読・保存・学習の記録はこのiPhoneの中にあります。機種変更の前などにコピーして保管してください。</p>
- <div class="acts"><button class="btn" data-x="backup">記録をコピー</button><button class="btn" data-x="restore">貼り付けて復元</button></div>`;
+ <div class="sec"><h3 style="font-size:17px">記録のバックアップ</h3></div><p class="note" style="margin:0 0 6px">既読・保存・学習の記録はこのiPhoneの中にあります。ときどきファイルに保存しておくと、機種変更や消えたときに戻せます(共有シートで「"ファイル"に保存」)。</p>
+ <div class="acts"><button class="btn" data-x="backup">記録をファイルに保存</button><button class="btn" data-x="restore">ファイルから復元</button></div>
+ <div class="sec"><h3 style="font-size:17px">更新の状態</h3></div>${Core.statusHTML(status).replace('<details class="cst','<details open class="cst')}`;
  showOv()}
 
 /* ---------- 用語 ---------- */
@@ -470,8 +470,8 @@ document.addEventListener('click',e=>{
  else if(x==='unread'){delete st.read[openK];persist();toast('未読に戻しました');closeD()}
  else if(x==='send')ask($('#qa')?.value);
  else if(x==='savestack'){st.cfg={...st.cfg,stack:String($('#stack').value||'').split(/[、,，\s]+/).map(s=>s.trim()).filter(Boolean)};persist();toast('保存しました')}
- else if(x==='backup'){navigator.clipboard.writeText(JSON.stringify(st)).then(()=>toast('記録をコピーしました。メモ帳などに貼って保管してください'),()=>toast('コピーできませんでした'))}
- else if(x==='restore'){navigator.clipboard.readText().then(s=>{const d=JSON.parse(s);if(!d||typeof d!=='object'||!d.read)throw 0;st={...st,...d};persist();toast('復元しました');openSettings()}).catch(()=>toast('復元できませんでした。先に記録をコピーしてください'))}
+ else if(x==='backup'){Core.backup(st).then(toast)}
+ else if(x==='restore'){Core.restore().then(d=>{if(!d||typeof d!=='object'||!d.read)throw new Error('記録のファイルではありません');st={...st,...d,cfg:{...st.cfg,...(d.cfg||{})}};persist();toast('復元しました');openSettings()}).catch(e=>toast('復元できませんでした:'+(e&&e.message||'')))}
  else if(x==='learn')startSess('learn');else if(x==='quiz')startSess('quiz');else if(x==='fclose')closeSess();
  else if(x==='flip'){sess.flip=true;renderSess()}else if(x==='qnext'){sess.i++;sess.ans=null;renderSess()}
  else if(x==='tlearn'){if(!st.cards[openT]){st.cards[openT]={lv:0,n:0,due:today()};persist();toast('学習リストに追加しました')}openTerm(openT)}
@@ -479,24 +479,25 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(sess)closeSess();else if($('#dt').classList.contains('open'))closeD()}if(e.key==='Enter'&&e.target.matches?.('.row,.tr')){e.target.click()}});
 document.addEventListener('change',e=>{if(e.target.id==='edsel')loadEd(e.target.value).then(x=>{cur=x;render()}).catch(()=>toast('この号を読み込めませんでした'))});
-document.addEventListener('input',e=>{const id=e.target.id;if(id!=='fq'&&id!=='tbox')return;if(id==='fq')feed.q=e.target.value;else tf.q=e.target.value;const pos=e.target.selectionStart;render();const b=$('#'+id);b.focus();b.setSelectionRange(pos,pos)});
+Core.bindSearch(['fq','tbox'],(id,v)=>{if(id==='fq')feed.q=v;else tf.q=v;render()});
 
 /* ---------- 読み込み ---------- */
-async function getJSON(p){const r=await fetch(p+(p.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const getJSON=Core.getJSON;let status=null;
 async function loadEd(id){if(edCache[id])return edCache[id];const e=await getJSON(`data/editions/${id}.json`);e.id=id;(e.items||[]).forEach((i,n)=>{if(!i.id)i.id='i'+n});edCache[id]=e;return e}
 async function refresh(first){
  try{const idx=await getJSON('data/index.json');const list=(Array.isArray(idx.editions)?idx.editions:[]).map(e=>({...e,id:e.id||e.date})).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   const changed=!eds.length||list[0]?.id!==eds[0]?.id;eds=list;
   if(eds[0]&&(first||changed)){cur=await loadEd(eds[0].id);trendEds=[];if(!first)toast('新しい号が届きました')}
+  status=await Core.loadStatus();
   if(!openK&&!openT&&!sess)render();
  }catch(e){if(first)$('#app').innerHTML='<div class="empty" style="padding-top:30vh">データを読み込めませんでした。電波の良い場所で開き直してください。</div>'}
  getJSON('data/terms.json').then(a=>{coreTerms=Array.isArray(a)?a:[];mergeTerms()}).catch(()=>{});
 }
 (async()=>{
+ Core.init({app:'itdigest',name:'ITトレンド ダイジェスト',schedule:{days:[2,4,6],hour:10}});
  try{const d=JSON.parse(localStorage.getItem('it-state')||'{}');st={read:d.read||{},saved:d.saved||{},clear:d.clear||{},cards:d.cards||{},study:d.study||{},cfg:{interests:['ai','cloud','biz'],stack:[],newday:10,...(d.cfg||{})}}}catch(_){}
  await refresh(true);
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refresh(false)});
- if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 }
 </script>
