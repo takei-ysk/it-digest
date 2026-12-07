@@ -1,965 +1,1846 @@
 {
  "date": "2026-12-07",
- "created_at": "2026-12-07T20:44",
- "period": "2026-12-04〜2026-12-07",
+ "created_at": "2026-12-07T21:54",
+ "period": "2026-12-07",
  "brief": [
-  "AI企業が暗号の弱点発見を公表し、耐量子暗号への移行前倒しが急に現実味を帯びた。",
-  "SaaS管理サービスや委託先経由の情報漏えいが相次ぎ、預けた認証情報の管理が焦点に。",
-  "re:Invent後の解説が続き、AIエージェントを業務で動かす統制やデータ基盤に関心が移る。"
+  "AI企業による暗号の弱点発見を受け、耐量子暗号への移行前倒しが業界全体の課題になった。",
+  "SaaS管理や委託先、検証環境を入口にした情報漏えいが続き、周辺システムの管理が問われる。",
+  "re:Invent後はAIエージェントの統制や自社DCでのAI運用など、業務適用の具体策に焦点が移る。"
  ],
  "must": [
   {
    "id": "a1",
    "reasons": [
-    "multi",
     "impact",
+    "multi",
     "interest"
    ],
-   "se": "顧客から「PQC対応は必要か」と聞かれる前に、担当システムの暗号の使用箇所を洗い出し、移行のロードマップを提案できるよう準備しておく。"
+   "se": "担当案件で検証環境に本番データを使っていないか、使う場合のマスキングとアクセス制限の手続きが守られているかを確認する。"
   },
   {
    "id": "a2",
    "reasons": [
+    "impact",
+    "interest"
+   ],
+   "se": "担当システムでRSA・ECCをどこで使っているか(TLS、署名、VPN、HSMなど)を洗い出す「暗号インベントリ」を作っておくと、PQC移行の相談にすぐ答えられる。"
+  },
+  {
+   "id": "a5",
+   "reasons": [
+    "impact",
     "multi",
-    "impact",
     "interest"
    ],
-   "se": "担当システムやAWS ACMの証明書の鍵種別(P-256かP-384か)を確認し、2027年3月までの更新計画に入れておく。"
-  },
-  {
-   "id": "a4",
-   "reasons": [
-    "impact",
-    "interest"
-   ],
-   "se": "クラウドでもバックアップの取得と別拠点保管は利用者側の責任になりうる。担当システムのバックアップ方式とRPO/RTOを見直すきっかけにする。"
-  },
-  {
-   "id": "a15",
-   "reasons": [
-    "impact",
-    "interest"
-   ],
-   "se": "ERPなど複数ベンダーの業務システムにAIエージェントをつなぐ提案では、連携の標準(MCPなど)と権限管理をどう設計するかを押さえておく。"
-  },
-  {
-   "id": "a31",
-   "reasons": [
-    "impact"
-   ],
-   "se": "GitHubを使う案件では、pull_request_targetの設定やCopilot関連の課金変更を年内に確認し、チームに共有しておく。"
+   "se": "データの持ち出し制約で生成AIの導入が止まっている顧客には、クラウド利用以外の選択肢として紹介できる。費用と運用負荷の比較を整理しておく。"
   }
  ],
  "items": [
   {
-   "id": "a1",
+   "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ 本番データの例外手続きも取らず",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "楽天証券が顧客情報漏えいの第3報で経緯と原因を公表した。本番公開前のステージング環境のAPIの脆弱性を突かれてSQLインジェクションを受けており、マスキングしていない本番データを社内規定の例外手続きなしに検証環境へ置いていた。",
+   "point": "本番より守りが手薄になりがちな検証環境に、加工していない本番データがあったことが被害を大きくした。どの開発現場でも起こりうる構図。",
+   "se": "担当案件で検証環境に本番データを使っていないか、使う場合のマスキングとアクセス制限の手続きが守られているかを確認する。",
+   "terms": [
+    "SQLインジェクション",
+    "データマスキング"
+   ],
+   "keywords": [
+    "情報漏えい",
+    "不正アクセス",
+    "金融"
+   ],
+   "also": [
+    "日経クロステック"
+   ],
+   "impact": 30,
+   "source": "ITmedia NEWS(日経クロステックも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 47,
+   "importance": 3,
+   "parts": {
+    "impact": 30,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a1"
+  },
+  {
    "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
    "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-   "source": "ITmedia NEWS(@IT・AFPBB Newsも報道)",
    "kind": "news",
    "date": "2026-12-06",
    "fields": [
     "sec",
     "ai"
    ],
-   "importance": 4,
-   "score": 65,
    "summary": "AnthropicとOpenAIが、未公開AIモデルのテスト中に暗号技術の一部に弱点を見つけ、米政府に報告していたとする共同声明を出した。NISTの耐量子暗号(PQC)標準には影響しないとしつつ、自社システムのPQC移行を2027年上半期に前倒しする。米政府と大手テック企業もPQC移行の加速を呼びかけている。",
    "point": "量子コンピュータを待たずに、AIによる暗号解析の進展が既存暗号(RSA・楕円曲線暗号)の見直しを早める流れになっている。",
    "se": "担当システムでRSA・ECCをどこで使っているか(TLS、署名、VPN、HSMなど)を洗い出す「暗号インベントリ」を作っておくと、PQC移行の相談にすぐ答えられる。",
    "terms": [
     "耐量子暗号(PQC)",
     "生成AI"
-   ]
+   ],
+   "impact": 40,
+   "source": "ITmedia NEWS(@IT・AFPBB Newsも報道)",
+   "score": 45,
+   "importance": 3,
+   "parts": {
+    "impact": 40,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a2"
   },
   {
-   "id": "a2",
    "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
-   "source": "ITmedia NEWS(DevelopersIOも解説)",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "sec",
     "cloud"
    ],
-   "importance": 3,
-   "score": 55,
    "summary": "GoogleとMozillaが、ChromeとFirefoxの耐量子暗号(PQC)対応を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格P-256を使う認証局(CA)の証明書をChromeで信頼しない方針を示した。",
    "point": "ブラウザが信頼する証明書の条件が変わると、Webサイトや業務システムのサーバ証明書の更新が必要になる場合がある。期限が明示された点が重要。",
    "terms": [
     "耐量子暗号(PQC)",
     "電子証明書と認証局(CA)"
-   ]
+   ],
+   "impact": 40,
+   "source": "ITmedia NEWS(DevelopersIOも解説)",
+   "score": 45,
+   "importance": 3,
+   "parts": {
+    "impact": 40,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a3"
   },
   {
-   "id": "a3",
+   "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "Windows Server 2025を対象に、Active Directoryの仕組みを解説する日本語の技術書がGitHubで無償公開された。全76章、図1400点という大ボリューム。",
+   "point": "企業の認証基盤として今も中心にあるADを体系的に学べる資料として、はてなブックマークで多く注目された。",
+   "terms": [
+    "IdP"
+   ],
+   "impact": 27,
+   "source": "はてなブックマーク(窓の杜)",
+   "score": 44,
+   "importance": 3,
+   "parts": {
+    "impact": 27,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 155
+   },
+   "id": "a4"
+  },
+  {
+   "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "ai",
+    "cloud"
+   ],
+   "summary": "AWSは顧客のデータセンター内にAI基盤を構築する「AWS AI Factories」で、OpenAIとAnthropicのAIモデルに対応すると発表した。",
+   "point": "データを外に出せない金融・公共などでも、主要な商用モデルを自社設備で使える選択肢が広がる。ソブリンAIの議論とも重なる動き。",
+   "se": "データの持ち出し制約で生成AIの導入が止まっている顧客には、クラウド利用以外の選択肢として紹介できる。費用と運用負荷の比較を整理しておく。",
+   "terms": [
+    "ソブリンAI",
+    "LLM"
+   ],
+   "keywords": [
+    "AWS",
+    "生成AI",
+    "OpenAI"
+   ],
+   "also": [
+    "Publickey"
+   ],
+   "impact": 26,
+   "source": "ITmedia NEWS(Publickeyも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 43,
+   "importance": 3,
+   "parts": {
+    "impact": 26,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a5"
+  },
+  {
    "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
-   "source": "ITmedia AI+(@ITも掲載)",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "sec",
     "dev"
    ],
-   "importance": 3,
-   "score": 47,
    "summary": "AIコーディングエージェントの設定ファイルや作業履歴、プロンプトに残った認証情報が公開リポジトリから見つかる事例が、この1カ月で相次いだ。Claude Codeの「今後確認しない」設定などが関係し、1122件のリポジトリで漏えいが見つかったという。",
    "point": "エージェントに渡したAPIキーなどが思わぬ場所に保存されるため、従来のシークレット管理の想定から漏れやすい。",
    "terms": [
     "AIエージェント",
     "Git"
-   ]
+   ],
+   "impact": 40,
+   "source": "ITmedia AI+(@ITも掲載)",
+   "score": 40,
+   "importance": 3,
+   "parts": {
+    "impact": 40,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a6"
   },
   {
-   "id": "a4",
+   "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+   "url": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+   "kind": "news",
+   "date": "2026-12-03",
+   "fields": [
+    "biz",
+    "ai"
+   ],
+   "summary": "re:InventのCEO基調講演で、AWSとOpenAIが協力し、顧客の現場に入り込んでAI導入を支援するFDE(Forward Deployed Engineering)を展開する方針が示された。",
+   "point": "AIの導入では、モデルを提供するだけでなく顧客の業務に合わせて作り込む人材が鍵になっており、大手クラウドがその体制づくりに乗り出している。",
+   "se": "SIerの役割と重なる領域なので、業務理解とAI実装の両方を担える人材の育成や、クラウド事業者との協業の形を考えておく。",
+   "terms": [
+    "FDE(フォワードデプロイドエンジニア)",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "AWS",
+    "OpenAI",
+    "生成AI"
+   ],
+   "also": [
+    "ITmedia NEWS"
+   ],
+   "impact": 22,
+   "source": "Publickey(ITmedia NEWSも報道)",
+   "source_base": "Publickey",
+   "score": 39,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a7"
+  },
+  {
    "title": "カゴヤの電源障害、一部顧客のデータ消失 「復旧は困難」「今後の対応を検討」",
    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003780/",
-   "source": "ITmedia NEWS",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "cloud"
    ],
-   "importance": 2,
-   "score": 37,
    "summary": "カゴヤ・ジャパンは、11月28日にデータセンターで起きた電源設備の障害により、一部顧客の環境でデータが消失し、復旧が困難だと発表した。今後の対応は検討中としている。",
    "point": "クラウドやレンタルサーバでも、データの保全は利用者側の責任になる部分が大きいことを改めて示した事例。",
    "terms": [
     "責任共有モデル",
     "IaaS・PaaS・SaaS"
-   ]
+   ],
+   "impact": 32,
+   "source": "ITmedia NEWS",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 32,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a8"
   },
   {
-   "id": "a5",
+   "title": "パッチ適用は原則14日以内 IPA、SCS評価制度の関連ガイドを更新 ★3・★4の評価手続きを明確化",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/04/news029.html",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "サプライチェーン全体のセキュリティ水準を示す「SCS評価制度」の要求事項・評価基準と関連ガイドが更新された。脆弱性へのパッチ適用を原則14日以内とするなど、複数の修正が入っている。",
+   "point": "取引先にセキュリティ水準の証明を求める流れが制度化されつつあり、★3・★4の取得を目指す企業は基準の変更点を確認する必要がある。",
+   "se": "担当システムのパッチ適用の実態(検証から本番反映までの日数)を把握し、14日以内に回せる運用・体制になっているか顧客と一緒に点検しておく。",
+   "terms": [
+    "SCS評価制度",
+    "サプライチェーン攻撃",
+    "脆弱性"
+   ],
+   "keywords": [
+    "脆弱性",
+    "サプライチェーン攻撃"
+   ],
+   "impact": 32,
+   "source": "@IT",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 32,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a9"
+  },
+  {
    "title": "SaaS統合管理「ジョーシス」に不正アクセス 利用企業のアクセスキー窃取のおそれ 発覚まで2日半",
    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
-   "source": "ITmedia NEWS",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "sec",
     "biz"
    ],
-   "importance": 2,
-   "score": 35,
    "summary": "SaaS統合管理サービス「ジョーシス」が不正アクセスを受け、利用企業のアクセスキーが窃取されたおそれがあると発表された。発覚までに約2日半かかった。1000以上の組織が利用しているという。",
    "point": "複数のSaaSの管理権限をまとめるサービスが狙われると、被害が利用企業の各SaaSに広がる恐れがある。",
    "terms": [
     "IaaS・PaaS・SaaS",
     "サプライチェーン攻撃"
-   ]
+   ],
+   "impact": 30,
+   "source": "ITmedia NEWS",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 30,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a10"
   },
   {
-   "id": "a6",
+   "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+   "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+   "kind": "tech",
+   "date": "2026-12-06",
+   "fields": [
+    "dev"
+   ],
+   "summary": "年末年始までに確認したいGitHubの変更12件を整理した記事。pull_request_targetの扱い、コードレビューの課金、モデルルールの廃止など、期限のある変更をまとめている。",
+   "point": "GitHubの仕様や課金の変更は、CI/CDや開発チームの運用に直接響く。",
+   "terms": [
+    "Git",
+    "CI/CD"
+   ],
+   "impact": 28,
+   "source": "Qiita",
+   "score": 34,
+   "importance": 2,
+   "parts": {
+    "impact": 28,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a11"
+  },
+  {
    "title": "SaaS管理「applog」に不正アクセス 連携サービスのID・パスやAPIキーなど漏えい",
    "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-   "source": "ITmedia NEWS",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "sec",
     "biz"
    ],
-   "importance": 2,
-   "score": 33,
    "summary": "SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、連携サービスのIDやパスワード、APIキーなどが漏えいした。提供元は同サービスを停止しており、再開は未定。",
    "point": "同じ日にSaaS管理系サービスの被害が2件公表された。連携用の認証情報を預かるサービスの安全性が問われている。",
    "terms": [
     "IaaS・PaaS・SaaS",
     "サプライチェーン攻撃"
-   ]
-  },
-  {
-   "id": "a7",
-   "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+   ],
+   "impact": 28,
    "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec",
-    "biz"
-   ],
+   "score": 33,
    "importance": 2,
-   "score": 25,
-   "summary": "楽天証券の情報漏えいを受け、松井証券では楽天証券からの11月の国内株移管額が月平均の6倍近くに増えた。ダークウェブ上に楽天の会員情報とされるデータが出回っているとの報道もある。",
-   "point": "情報漏えいが顧客流出という形で事業に直接響くことを数字で示している。",
-   "terms": [
-    "ランサムウェア"
-   ]
+   "parts": {
+    "impact": 28,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a12"
   },
   {
-   "id": "a8",
-   "title": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec",
-    "biz"
-   ],
-   "importance": 2,
-   "score": 27,
-   "summary": "「Yahoo! JAPAN」など9つのアプリが、電話番号などを含むトークン情報を外部の広告効果測定サービスに最長7年にわたって誤送信していた。Yahoo!メールの件名なども含まれていた。",
-   "point": "外部送信規律(電気通信事業法)への関心が高まる中、アプリに組み込んだ外部SDKに何を渡しているかの管理が課題になる。",
-   "terms": [
-    "API"
-   ]
-  },
-  {
-   "id": "a9",
-   "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec"
-   ],
-   "importance": 1,
-   "score": 18,
-   "summary": "ダイソーで、商品の別注申込データ約6年分、26万件超の顧客情報が漏えいした。システムの管理者権限を不正に取得されたという。",
-   "point": "古いデータを長期間保持していたことが被害を広げた。データの保存期間の設計も対策の一つになる。",
-   "terms": [
-    "ゼロトラスト"
-   ]
-  },
-  {
-   "id": "a10",
-   "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec"
-   ],
-   "importance": 1,
-   "score": 15,
-   "summary": "109シネマズで、パスワードを含む会員情報約170万件が漏えいした可能性がある。全劇場が休館する事態になっている。パスワードのハッシュ化の有無は明らかにされていない。",
-   "point": "パスワードの保存方法が公表されないと、利用者は他サービスでの使い回しによる被害を判断できない。",
-   "terms": [
-    "パスキー"
-   ]
-  },
-  {
-   "id": "a11",
-   "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec"
-   ],
-   "importance": 1,
-   "score": 15,
-   "summary": "家事代行のベアーズの基幹システムが不正アクセスを受け、18万人超の個人情報が漏えいした。口座情報や鍵管理情報、スタッフ用ログイン情報も含まれる。",
-   "point": "物理的な鍵の管理情報まで漏れており、サイバー被害が現実の防犯リスクにつながる例になった。",
-   "terms": [
-    "ランサムウェア"
-   ]
-  },
-  {
-   "id": "a12",
-   "title": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news025.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec"
-   ],
-   "importance": 2,
-   "score": 22,
-   "summary": "AOKIのオンラインショップで顧客情報が漏えいした恐れがある。原因は不正ログイン対策サービスの委託先をさらにたどった先での不正アクセスで、被害の全容を追えないという問題も浮かんだ。",
-   "point": "セキュリティサービス自体が攻撃の入口になりうる。委託先の先(再委託)まで管理する必要性を示している。",
-   "terms": [
-    "サプライチェーン攻撃"
-   ]
-  },
-  {
-   "id": "a13",
-   "title": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news008.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "sec"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "AIで脆弱性を見つけパッチを解析する攻撃者の動きが続く一方、企業のパッチ適用は速くならない。そのギャップを埋めるため、明日から取り組める3つの改善策を解説している。",
-   "point": "パッチ公開から悪用までの時間が短くなり、適用の遅れがそのまま被害につながる状況になっている。",
-   "terms": [
-    "生成AI"
-   ]
-  },
-  {
-   "id": "a14",
-   "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news027.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "cloud",
-    "sec"
-   ],
-   "importance": 2,
-   "score": 30,
-   "summary": "Datadogの調査で、クラウド環境の重大な脆弱性が9カ月で4倍に増えたことが分かった。AI推論サービスでの長期有効な認証情報への依存や、サプライチェーン攻撃のリスクなど3つの課題を挙げている。",
-   "point": "AI関連サービスの導入が増える中で、古い形のアクセスキー運用がクラウドの弱点になっている。",
-   "terms": [
-    "責任共有モデル",
-    "サプライチェーン攻撃"
-   ]
-  },
-  {
-   "id": "a15",
-   "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
-   "source": "ITmedia AI+",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "biz"
-   ],
-   "importance": 2,
-   "score": 30,
-   "summary": "業務ソフトの大手SAPに、AIエージェントを複数ベンダーのシステムにまたがって連携させる際の障壁と、その対応を聞いた記事。",
-   "point": "企業システムは複数ベンダーの製品で構成されるため、エージェント同士の連携の標準化が全社適用の前提になる。",
-   "terms": [
-    "AIエージェント",
-    "MCP"
-   ]
-  },
-  {
-   "id": "a16",
-   "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
-   "source": "ITmedia AI+",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "cloud"
-   ],
-   "importance": 2,
-   "score": 27,
-   "summary": "AWS re:Inventでの63件の発表をIDCのアナリストが分析した。AIエージェントの成果を分けるのはモデル性能ではなく、別の要素だと指摘している。",
-   "point": "モデルの性能競争より、エージェントを業務で動かすための統制やデータ基盤が差になるという見方が強まっている。",
-   "terms": [
-    "AIエージェント"
-   ]
-  },
-  {
-   "id": "a17",
-   "title": "「発生確率100万分の1のエラーが1秒で数千回」 AWSがLLMとLean定理証明器で始めた「Project C2」の現状",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news031.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "cloud"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "AWSが、LLMとLean定理証明器による自動推論を組み合わせたバグ検出手法「Project C2」を発表した。AIモデル単体では見逃す、100万分の1の確率で起きるバグを捉えたという。",
-   "point": "AIが書くコードが増える中、数学的に正しさを確かめる「形式検証」との組み合わせが品質保証の手段として注目されている。",
-   "terms": [
-    "LLM",
-    "形式検証"
-   ]
-  },
-  {
-   "id": "a18",
-   "title": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news028.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "cloud",
-    "biz"
-   ],
-   "importance": 2,
-   "score": 30,
-   "summary": "Gartnerは2027年の欧州IT支出が前年比9.9%増になると予測した。AI需要でデータセンター向けのサーバ価格が2024年比で3倍に達するなど、支出の構造が変わるとしている。",
-   "point": "ハードウェア価格の上昇は、オンプレミス更改の見積もりやクラウド料金にも影響しうる。",
-   "terms": [
-    "FinOps"
-   ]
-  },
-  {
-   "id": "a19",
-   "title": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "dev"
-   ],
-   "importance": 2,
-   "score": 30,
-   "summary": "OpenAIが、COBOLやFortranなど学習データの少ない言語でAIのコーディング能力を測る評価を公開した。COBOLを別の言語に移行する評価では、最新モデルの正解率が97.9%に達したという。",
-   "point": "レガシーシステムの移行(モダナイゼーション)にAIを使う動きが現実味を帯びている。",
-   "terms": [
-    "技術的負債",
-    "LLM"
-   ]
-  },
-  {
-   "id": "a20",
-   "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
-   "source": "ITmedia AI+(@ITも掲載)",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "dev"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "みんなの銀行と開発子会社が、AI駆動開発の拡大で増えたLLM利用コストや監査対応の課題に対し、LLMへのアクセスを一元管理する基盤を整備している。",
-   "point": "誰がどれだけLLMを使ったかを追えることは、金融などの統制が厳しい業界でAI活用を広げる条件になる。",
-   "terms": [
-    "LLM",
-    "FinOps"
-   ]
-  },
-  {
-   "id": "a21",
-   "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
-   "source": "ITmedia AI+(@ITも掲載)",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "cloud"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "Omdiaの調査で、ソブリンAIをうたうベンダーの約3割がソブリン性の証拠を示さないことが分かった。データの保管場所だけでなく、契約やネットワークまで確認すべきだとしている。",
-   "point": "データ主権を重視する公共・金融分野で、ベンダー選定時の確認項目が増えている。",
-   "terms": [
-    "ソブリンAI",
-    "ベンダーロックイン"
-   ]
-  },
-  {
-   "id": "a22",
    "title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」 開発者が説明",
    "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769/",
-   "source": "ITmedia AI+",
    "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "ai"
    ],
-   "importance": 2,
-   "score": 26,
    "summary": "富士通が発表したフルスクラッチの国産LLMについて、開発者が「蒸留は一切行っていない」と説明した。学習データを小型モデルで徹底的に選別したことで精度を出したという。",
    "point": "国産LLMの開発手法と透明性への関心が高く、はてなブックマークでも話題になった。",
    "terms": [
     "蒸留",
     "LLM"
    ],
+   "impact": 21,
+   "source": "ITmedia AI+",
+   "score": 32,
+   "importance": 2,
+   "parts": {
+    "impact": 21,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
    "buzz": {
     "hatena": 65
-   }
+   },
+   "id": "a13"
   },
   {
-   "id": "a23",
-   "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
-   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "ai",
-    "biz"
-   ],
-   "importance": 1,
-   "score": 15,
-   "summary": "韓国の研究者による1.6万人規模の調査を紹介し、生成AIで業務時間が短縮されても生産性の向上に結びつかない理由を解説している。",
-   "point": "AI導入の効果を「時短」だけで測ると成果を見誤る可能性があり、浮いた時間の使い方まで設計が必要になる。",
-   "terms": [
-    "生成AI"
-   ],
-   "buzz": {
-    "hatena": 28
-   }
-  },
-  {
-   "id": "a24",
-   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
-   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-06",
-   "fields": [
-    "ai"
-   ],
-   "importance": 1,
-   "score": 17,
-   "summary": "英MI6の長官が、AIの「再帰的自己改善」が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。AI開発企業に公開前の第三者評価などを求めた。",
-   "point": "各国の安全保障機関がAIを直接のリスクとして語り始めており、規制や評価の議論につながる可能性がある。",
-   "terms": [
-    "生成AI"
-   ]
-  },
-  {
-   "id": "a25",
-   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-   "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-   "source": "ITmedia NEWS",
-   "kind": "news",
-   "date": "2026-12-05",
-   "fields": [
-    "ai",
-    "biz"
-   ],
-   "importance": 1,
-   "score": 13,
-   "summary": "YouTubeが、完全にAIで生成された楽曲を音楽サブスクの収益分配対象から外す取り組みを段階的に導入する。歌声をAIで模倣したコンテンツを検出するツールも提供する。",
-   "point": "生成AIコンテンツと人間の創作物を区別して扱うルール作りがプラットフォーム側で進んでいる。",
-   "terms": [
-    "生成AI"
-   ]
-  },
-  {
-   "id": "a26",
-   "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
-   "source": "ITmedia AI+",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "biz",
-    "ai"
-   ],
-   "importance": 1,
-   "score": 17,
-   "summary": "関西電力が「AIファースト」を掲げ、会議でAIに反対意見を出させる「AI悪魔」などの取り組みで、伝統的な大企業体質からの脱却を進めている。",
-   "point": "大企業のDXが、ツール導入から意思決定のやり方を変える段階に入りつつある事例。",
-   "terms": [
-    "DX",
-    "生成AI"
-   ]
-  },
-  {
-   "id": "a27",
-   "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
-   "source": "ITmedia AI+",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "biz",
-    "dev"
-   ],
-   "importance": 2,
-   "score": 20,
-   "summary": "中国銀行が、金融機関の厳しい統制を保ちながら、ローコード基盤を使ってAIアプリを4カ月で内製開発した。開発期間は約50%短縮したという。",
-   "point": "地方銀行でも内製化が進み、SIerに求められる役割が開発の請負から伴走支援へ変わりつつある。",
-   "terms": [
-    "内製化",
-    "ローコード"
-   ]
-  },
-  {
-   "id": "a28",
-   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
-   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
-   "source": "Publickey",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "dev"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "Vercelが「Next.js 16.5」をリリースした。Go言語によるWebアプリケーション開発に対応し、JS/TSに加えてコンパイル言語も扱えるようになった。",
-   "point": "AI時代には開発生産性だけでなく実行効率も重視されるという、フレームワーク側の方針の変化が見える。",
-   "terms": [
-    "TypeScript"
-   ]
-  },
-  {
-   "id": "a29",
-   "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
-   "source": "@IT",
-   "kind": "news",
-   "date": "2026-12-06",
-   "fields": [
-    "dev",
-    "career"
-   ],
-   "importance": 1,
-   "score": 15,
-   "summary": "JetBrains、Stack Overflow、GitHubの年次調査をもとに、2026年のよく使われるプログラミング言語TOP10をまとめた。JavaScriptに陰りが見え、JavaとPHPは減少傾向という。",
-   "point": "AIコーディングエージェントの普及で、言語の選ばれ方そのものが変わり始めている。",
-   "terms": [
-    "TypeScript"
-   ]
-  },
-  {
-   "id": "a30",
-   "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
-   "source": "ITmedia AI+",
-   "kind": "news",
-   "date": "2026-12-07",
-   "fields": [
-    "career",
-    "ai"
-   ],
-   "importance": 1,
-   "score": 13,
-   "summary": "生成AIがコーディングを担うようになり、使える言語だけでは強みを語りにくくなった。元ニコニコ動画のエンジニアが、AI時代に価値が上がるスキルを語る。",
-   "point": "SEの市場価値が「書く力」から「何を作るか決める力」へ移るという議論の一例。",
-   "terms": [
-    "生成AI",
-    "リスキリング"
-   ]
-  },
-  {
-   "id": "a31",
-   "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
-   "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "source": "Qiita",
-   "kind": "tech",
-   "date": "2026-12-06",
-   "fields": [
-    "dev"
-   ],
-   "importance": 2,
-   "score": 28,
-   "summary": "年末年始までに確認したいGitHubの変更12件を整理した記事。pull_request_targetの扱い、コードレビューの課金、モデルルールの廃止など、期限のある変更をまとめている。",
-   "point": "GitHubの仕様や課金の変更は、CI/CDや開発チームの運用に直接響く。",
-   "terms": [
-    "Git",
-    "CI/CD"
-   ]
-  },
-  {
-   "id": "a32",
-   "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
-   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
-   "source": "はてなブックマーク(窓の杜)",
-   "kind": "tech",
-   "date": "2026-12-07",
-   "fields": [
-    "cloud",
-    "sec"
-   ],
-   "importance": 2,
-   "score": 32,
-   "summary": "Windows Server 2025を対象に、Active Directoryの仕組みを解説する日本語の技術書がGitHubで無償公開された。全76章、図1400点という大ボリューム。",
-   "point": "企業の認証基盤として今も中心にあるADを体系的に学べる資料として、はてなブックマークで多く注目された。",
-   "terms": [
-    "IdP"
-   ],
-   "buzz": {
-    "hatena": 155
-   }
-  },
-  {
-   "id": "a33",
-   "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた",
-   "url": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
-   "source": "DevelopersIO",
-   "kind": "tech",
-   "date": "2026-12-06",
-   "fields": [
-    "sec",
-    "cloud"
-   ],
-   "importance": 2,
-   "score": 30,
-   "summary": "ChromeのP-256 CA信頼終了予告を受け、AWS Certificate Manager(ACM)で発行した証明書のチェーンを確認した記事。P-384はそのまま使えるが、P-256は2027年3月までに鍵の切り替えが必要になる可能性があるという。",
-   "point": "ニュースで出た期限が、実際のAWS環境でどう影響するかを具体的に確かめている。",
-   "terms": [
-    "電子証明書と認証局(CA)",
-    "耐量子暗号(PQC)"
-   ]
-  },
-  {
-   "id": "a34",
-   "title": "「10分でわかる Amazon Athena powered by DuckDB」というタイトルで re:Growth 2026 札幌に登壇します！ #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/20261207-regrowth2026-athena-duckdb/",
-   "source": "DevelopersIO",
-   "kind": "tech",
-   "date": "2026-12-07",
-   "fields": [
-    "cloud",
-    "ai"
-   ],
-   "importance": 2,
-   "score": 27,
-   "summary": "re:Invent 2026で発表された、DuckDBをベースにしたAmazon Athenaの新しいSQLエンジン「Amazon Athena powered by DuckDB」を紹介している。分散実行の仕組みも解説されている。",
-   "point": "高速な分析エンジンとして人気のDuckDBが、AWSのマネージドサービスに取り込まれた。",
-   "terms": [
-    "サーバレス"
-   ]
-  },
-  {
-   "id": "a35",
-   "title": "AWS IoT FleetWise の代替ガイダンス Guidance for Connected Mobility on AWS のサンプルコードを動かしてみた",
-   "url": "https://dev.classmethod.jp/articles/guidance-for-connected-mobility-on-aws/",
-   "source": "DevelopersIO",
-   "kind": "tech",
-   "date": "2026-12-07",
-   "fields": [
-    "cloud"
-   ],
-   "importance": 2,
-   "score": 25,
-   "summary": "AWS IoT FleetWiseがメンテナンスフェーズに移ったことを受け、代替として案内されているGuidance for Connected Mobility on AWSのサンプルコードを動かした記事。",
-   "point": "クラウドサービスも新規受付終了や縮退がありうる。採用したサービスのライフサイクルを追う必要がある。",
-   "terms": [
-    "ベンダーロックイン"
-   ]
-  },
-  {
-   "id": "a36",
    "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
    "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-   "source": "Zenn(はてなブックマークでも話題)",
    "kind": "tech",
    "date": "2026-12-07",
    "fields": [
     "sec",
     "ai"
    ],
-   "importance": 2,
-   "score": 26,
    "summary": "生成AIによって攻撃側の脆弱性発見も速くなる時代に、「パッチが出てから守る」では間に合わないとして、開発ライフサイクル全体でのセキュリティ設計を考察している。",
    "point": "脆弱性発見からの悪用が早まる中、設計段階からの防御が重視されている。",
    "terms": [
     "DevOps",
     "生成AI"
    ],
+   "impact": 21,
+   "source": "Zenn(はてなブックマークでも話題)",
+   "score": 32,
+   "importance": 2,
+   "parts": {
+    "impact": 21,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
    "buzz": {
     "hatena": 73
-   }
+   },
+   "id": "a14"
   },
   {
-   "id": "a37",
+   "title": "クラウドの深刻な脆弱性が「9カ月で4倍」に AWSやAzureを襲う3つのリスク",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news027.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "Datadogの調査で、クラウド環境の重大な脆弱性が9カ月で4倍に増えたことが分かった。AI推論サービスでの長期有効な認証情報への依存や、サプライチェーン攻撃のリスクなど3つの課題を挙げている。",
+   "point": "AI関連サービスの導入が増える中で、古い形のアクセスキー運用がクラウドの弱点になっている。",
+   "terms": [
+    "責任共有モデル",
+    "サプライチェーン攻撃"
+   ],
+   "impact": 25,
+   "source": "@IT",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a15"
+  },
+  {
+   "title": "AIエージェントの「マルチベンダー連携」、何が足りない？ ERP最大手SAPの答えは",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "業務ソフトの大手SAPに、AIエージェントを複数ベンダーのシステムにまたがって連携させる際の障壁と、その対応を聞いた記事。",
+   "point": "企業システムは複数ベンダーの製品で構成されるため、エージェント同士の連携の標準化が全社適用の前提になる。",
+   "terms": [
+    "AIエージェント",
+    "MCP"
+   ],
+   "impact": 25,
+   "source": "ITmedia AI+",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a16"
+  },
+  {
+   "title": "サーバ価格が2024年の「3倍」に？ AIの普及で変わる2027年のIT投資",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news028.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "Gartnerは2027年の欧州IT支出が前年比9.9%増になると予測した。AI需要でデータセンター向けのサーバ価格が2024年比で3倍に達するなど、支出の構造が変わるとしている。",
+   "point": "ハードウェア価格の上昇は、オンプレミス更改の見積もりやクラウド料金にも影響しうる。",
+   "terms": [
+    "FinOps"
+   ],
+   "impact": 25,
+   "source": "@IT",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a17"
+  },
+  {
+   "title": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news026.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "OpenAIが、COBOLやFortranなど学習データの少ない言語でAIのコーディング能力を測る評価を公開した。COBOLを別の言語に移行する評価では、最新モデルの正解率が97.9%に達したという。",
+   "point": "レガシーシステムの移行(モダナイゼーション)にAIを使う動きが現実味を帯びている。",
+   "terms": [
+    "技術的負債",
+    "LLM"
+   ],
+   "impact": 25,
+   "source": "@IT",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a18"
+  },
+  {
+   "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた",
+   "url": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
+   "kind": "tech",
+   "date": "2026-12-06",
+   "fields": [
+    "sec",
+    "cloud"
+   ],
+   "summary": "ChromeのP-256 CA信頼終了予告を受け、AWS Certificate Manager(ACM)で発行した証明書のチェーンを確認した記事。P-384はそのまま使えるが、P-256は2027年3月までに鍵の切り替えが必要になる可能性があるという。",
+   "point": "ニュースで出た期限が、実際のAWS環境でどう影響するかを具体的に確かめている。",
+   "terms": [
+    "電子証明書と認証局(CA)",
+    "耐量子暗号(PQC)"
+   ],
+   "impact": 25,
+   "source": "DevelopersIO",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a19"
+  },
+  {
    "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
    "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "source": "Qiita",
    "kind": "tech",
    "date": "2026-12-06",
    "fields": [
     "sec",
     "biz"
    ],
-   "importance": 2,
-   "score": 23,
    "summary": "CXプラットフォーム「KARTE」への不正アクセスについて、利用企業81社の発表を調べ、合算すると「1.8億件」に見える理由を分析している。本体と利用企業で数え方が違うことが原因だという。",
    "point": "委託先1社の侵害が多数の企業の公表につながる、サプライチェーン型の被害の構造が分かる。",
    "terms": [
     "サプライチェーン攻撃",
     "IaaS・PaaS・SaaS"
-   ]
+   ],
+   "impact": 18,
+   "source": "Qiita",
+   "score": 29,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a20"
   },
   {
-   "id": "a38",
-   "title": "集計定義を含むマークダウンを元に作成したオントロジーを追加して、Agent contextから集計定義に沿ったSQLが発行できるか試してみた #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/create-ontology-from-markdown-attach-agent-context/",
-   "source": "DevelopersIO",
-   "kind": "tech",
+   "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+   "url": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "cloud",
+    "dev"
+   ],
+   "summary": "AWSがAmazon Aurora PostgreSQLの新機能として、データベースのブランチを作成できる機能をプレビュー公開した。元のデータベースのコピーを簡単に作り、開発やテストに使えるようにする。",
+   "point": "Gitのブランチのように本番相当のDBを手軽に複製できれば、テスト環境の準備やスキーマ変更の検証が速くなる。",
+   "se": "Aurora PostgreSQLを使う案件では、テスト環境の作成手順の短縮に使えるか検討する。ただし本番データを複製する場合はマスキングなどの扱いも併せて決める。",
+   "terms": [
+    "マネージドサービス",
+    "データマスキング"
+   ],
+   "keywords": [
+    "AWS"
+   ],
+   "impact": 24,
+   "source": "Publickey",
+   "score": 29,
+   "importance": 2,
+   "parts": {
+    "impact": 24,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a21"
+  },
+  {
+   "title": "「Yahoo!メール」件名など誤って外部送信 「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003750/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "「Yahoo! JAPAN」など9つのアプリが、電話番号などを含むトークン情報を外部の広告効果測定サービスに最長7年にわたって誤送信していた。Yahoo!メールの件名なども含まれていた。",
+   "point": "外部送信規律(電気通信事業法)への関心が高まる中、アプリに組み込んだ外部SDKに何を渡しているかの管理が課題になる。",
+   "terms": [
+    "API"
+   ],
+   "impact": 22,
+   "source": "ITmedia NEWS",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a22"
+  },
+  {
+   "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+   "kind": "news",
    "date": "2026-12-07",
    "fields": [
     "ai",
     "cloud"
    ],
-   "importance": 2,
-   "score": 20,
-   "summary": "一般提供されたAWS Contextで、マークダウンから作ったオントロジーに集計定義を持たせ、AIエージェントが定義どおりのSQLを発行できるか試した記事。",
-   "point": "AIエージェントに社内データの「意味」を伝えるセマンティックレイヤーが、データ活用の新しい焦点になっている。",
+   "summary": "AWS re:Inventでの63件の発表をIDCのアナリストが分析した。AIエージェントの成果を分けるのはモデル性能ではなく、別の要素だと指摘している。",
+   "point": "モデルの性能競争より、エージェントを業務で動かすための統制やデータ基盤が差になるという見方が強まっている。",
    "terms": [
-    "オントロジー",
     "AIエージェント"
-   ]
+   ],
+   "impact": 22,
+   "source": "ITmedia AI+",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a23"
   },
   {
-   "id": "a39",
+   "title": "「10分でわかる Amazon Athena powered by DuckDB」というタイトルで re:Growth 2026 札幌に登壇します！ #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261207-regrowth2026-athena-duckdb/",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "ai"
+   ],
+   "summary": "re:Invent 2026で発表された、DuckDBをベースにしたAmazon Athenaの新しいSQLエンジン「Amazon Athena powered by DuckDB」を紹介している。分散実行の仕組みも解説されている。",
+   "point": "高速な分析エンジンとして人気のDuckDBが、AWSのマネージドサービスに取り込まれた。",
+   "terms": [
+    "サーバレス"
+   ],
+   "impact": 22,
+   "source": "DevelopersIO",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a24"
+  },
+  {
    "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
    "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
-   "source": "はてなブックマーク(Findy Tech Blog)",
    "kind": "tech",
    "date": "2026-12-07",
    "fields": [
     "ai",
     "dev"
    ],
-   "importance": 2,
-   "score": 21,
    "summary": "Claude Codeのトークン消費を減らす方法を、480回の計測で比較した記事。利用上限を使い切る問題への対策としてまとめている。",
    "point": "AIコーディングツールの費用と利用上限の管理は、チーム導入時の現実的な課題になっている。",
    "terms": [
     "トークン",
     "AIエージェント"
    ],
+   "impact": 16,
+   "source": "はてなブックマーク(Findy Tech Blog)",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 16,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
    "buzz": {
     "hatena": 82
-   }
+   },
+   "id": "a25"
   },
   {
-   "id": "a40",
-   "title": "Lambda でマネージドランタイム使用時も脆弱性対応は必要か教えてください",
-   "url": "https://dev.classmethod.jp/articles/tsnote-lambda-managed-runtime-vulnerability-response/",
-   "source": "DevelopersIO",
+   "title": "新基幹システム「KSK2」、初日から不具合 還付金支払いや申告書発送に遅れ",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600011/113000220/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "biz"
+   ],
+   "summary": "国税庁の新しい基幹システム「国税総合管理システム(KSK2)」で稼働初日から不具合が続いている。納税証明書の交付や還付金の支払い、申告書の発送などに遅れが広がり、労働組合が解決を求める事態になった。",
+   "point": "大規模な公共システムの刷新で、移行直後の不具合が業務と国民サービスに直接響いた事例。",
+   "se": "基幹システムの更改案件では、切り替え直後の業務影響を想定した移行リハーサルや、遅延時の代替手順(業務継続計画)を要件に入れておく。",
+   "terms": [
+    "技術的負債",
+    "要件定義"
+   ],
+   "keywords": [],
+   "impact": 22,
+   "source": "日経クロステック",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a26"
+  },
+  {
+   "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+   "url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+   "kind": "news",
+   "date": "2026-12-03",
+   "fields": [
+    "cloud",
+    "ai"
+   ],
+   "summary": "AWSはre:Inventで、AWS・Azure・Google Cloudで動くAIエージェントを自動で検出・把握する「AWS Continuum for agents」をプレビュー公開した。",
+   "point": "各部署が勝手に作るAIエージェントが増え、誰が何を動かしているかを把握する「エージェントの棚卸し」が統制の課題になっている。",
+   "se": "AIエージェントの導入を進める顧客には、利用申請・台帳管理・権限付与のルールをセットで提案する。",
+   "terms": [
+    "AIエージェント",
+    "マルチクラウド"
+   ],
+   "keywords": [
+    "AWS",
+    "AIエージェント"
+   ],
+   "impact": 22,
+   "source": "Publickey",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a27"
+  },
+  {
+   "title": "松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "楽天証券の情報漏えいを受け、松井証券では楽天証券からの11月の国内株移管額が月平均の6倍近くに増えた。ダークウェブ上に楽天の会員情報とされるデータが出回っているとの報道もある。",
+   "point": "情報漏えいが顧客流出という形で事業に直接響くことを数字で示している。",
+   "terms": [
+    "ランサムウェア"
+   ],
+   "impact": 20,
+   "source": "ITmedia NEWS",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a28"
+  },
+  {
+   "title": "Mythos騒動で暴かれた脆弱性対策の限界 パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news008.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec"
+   ],
+   "summary": "AIで脆弱性を見つけパッチを解析する攻撃者の動きが続く一方、企業のパッチ適用は速くならない。そのギャップを埋めるため、明日から取り組める3つの改善策を解説している。",
+   "point": "パッチ公開から悪用までの時間が短くなり、適用の遅れがそのまま被害につながる状況になっている。",
+   "terms": [
+    "生成AI"
+   ],
+   "impact": 25,
+   "source": "@IT",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a29"
+  },
+  {
+   "title": "「発生確率100万分の1のエラーが1秒で数千回」 AWSがLLMとLean定理証明器で始めた「Project C2」の現状",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news031.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "cloud"
+   ],
+   "summary": "AWSが、LLMとLean定理証明器による自動推論を組み合わせたバグ検出手法「Project C2」を発表した。AIモデル単体では見逃す、100万分の1の確率で起きるバグを捉えたという。",
+   "point": "AIが書くコードが増える中、数学的に正しさを確かめる「形式検証」との組み合わせが品質保証の手段として注目されている。",
+   "terms": [
+    "LLM",
+    "形式検証"
+   ],
+   "impact": 20,
+   "source": "@IT",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a30"
+  },
+  {
+   "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "みんなの銀行と開発子会社が、AI駆動開発の拡大で増えたLLM利用コストや監査対応の課題に対し、LLMへのアクセスを一元管理する基盤を整備している。",
+   "point": "誰がどれだけLLMを使ったかを追えることは、金融などの統制が厳しい業界でAI活用を広げる条件になる。",
+   "terms": [
+    "LLM",
+    "FinOps"
+   ],
+   "impact": 20,
+   "source": "ITmedia AI+(@ITも掲載)",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a31"
+  },
+  {
+   "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "cloud"
+   ],
+   "summary": "Omdiaの調査で、ソブリンAIをうたうベンダーの約3割がソブリン性の証拠を示さないことが分かった。データの保管場所だけでなく、契約やネットワークまで確認すべきだとしている。",
+   "point": "データ主権を重視する公共・金融分野で、ベンダー選定時の確認項目が増えている。",
+   "terms": [
+    "ソブリンAI",
+    "ベンダーロックイン"
+   ],
+   "impact": 20,
+   "source": "ITmedia AI+(@ITも掲載)",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a32"
+  },
+  {
+   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "dev"
+   ],
+   "summary": "Vercelが「Next.js 16.5」をリリースした。Go言語によるWebアプリケーション開発に対応し、JS/TSに加えてコンパイル言語も扱えるようになった。",
+   "point": "AI時代には開発生産性だけでなく実行効率も重視されるという、フレームワーク側の方針の変化が見える。",
+   "terms": [
+    "TypeScript"
+   ],
+   "impact": 25,
+   "source": "Publickey",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 25,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a33"
+  },
+  {
+   "title": "AWS IoT FleetWise の代替ガイダンス Guidance for Connected Mobility on AWS のサンプルコードを動かしてみた",
+   "url": "https://dev.classmethod.jp/articles/guidance-for-connected-mobility-on-aws/",
    "kind": "tech",
    "date": "2026-12-07",
    "fields": [
-    "cloud",
-    "sec"
+    "cloud"
    ],
-   "importance": 1,
-   "score": 17,
-   "summary": "AWS Lambdaでマネージドランタイムを使う場合でも脆弱性対応は必要かを解説。ランタイムはAWSが更新するが、デプロイパッケージやレイヤーのライブラリは利用者が更新する必要がある。",
-   "point": "責任共有モデルの境界を具体例で確認できる。",
+   "summary": "AWS IoT FleetWiseがメンテナンスフェーズに移ったことを受け、代替として案内されているGuidance for Connected Mobility on AWSのサンプルコードを動かした記事。",
+   "point": "クラウドサービスも新規受付終了や縮退がありうる。採用したサービスのライフサイクルを追う必要がある。",
    "terms": [
-    "サーバレス",
-    "責任共有モデル"
-   ]
+    "ベンダーロックイン"
+   ],
+   "impact": 20,
+   "source": "DevelopersIO",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a34"
   },
   {
-   "id": "a41",
+   "title": "AWSがFDEの認定制度を新設、パートナー向け まずNTTデータなど22社",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120400005/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "biz",
+    "career"
+   ],
+   "summary": "AWSがパートナー企業向けにFDE(Forward Deployed Engineer)の認定プログラムを新設し、まずNTTデータなど22社を認定した。AI関連の製品・サービスの提供拡大につなげる狙い。",
+   "point": "国内大手SIerも認定を受けており、FDEが新しい職種・ビジネスの型として国内に広がる可能性がある。",
+   "se": "自社がAWSパートナーなら認定の要件を確認し、AI案件で求められるスキルセットの参考にする。",
+   "terms": [
+    "FDE(フォワードデプロイドエンジニア)",
+    "AWS認定"
+   ],
+   "keywords": [
+    "AWS",
+    "キャリア"
+   ],
+   "impact": 20,
+   "source": "日経クロステック",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a35"
+  },
+  {
+   "title": "NTTデータ漏えいで8金融機関がローン申し込みシステム停止 京都銀行はローン申込者情報1万人分漏えい",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "京都銀行の顧客情報が漏えいしたローン申し込みシステムについて、NTTデータは京都銀行を含む8つの金融機関でサービスが止まっていると回答した。10月・11月の別の不正アクセスとの関連はないとしている。",
+   "point": "複数の金融機関が共同で使うシステムが攻撃されると、影響が一気に広がる。委託先・共同利用システムのリスクが改めて表面化した。",
+   "se": "共同利用型のシステムや委託先が止まった場合の業務影響と連絡体制を、契約や運用設計の段階で確認しておく。",
+   "terms": [
+    "サプライチェーン攻撃"
+   ],
+   "keywords": [
+    "情報漏えい",
+    "不正アクセス",
+    "金融"
+   ],
+   "impact": 20,
+   "source": "ITmedia NEWS",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a36"
+  },
+  {
+   "title": "Microsoft 365障害の補償、販売店で分かれる手続き 申し出不要の契約も",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12217/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "11月に発生したMicrosoft 365の障害を巡り、国内の販売店が利用料の返金手続きを案内している。影響の利用者数や停止時間の申告を求める契約がある一方、申し出すら不要な契約もあり、販売店や契約形態で対応が分かれている。",
+   "point": "同じクラウドサービスでも、どの経路で契約したかで障害時の補償の受け方が変わる。",
+   "se": "顧客のSaaS契約経路とSLAの返金条件(申告期限や必要な証跡)を把握し、障害時に申請できるよう影響記録の手順を用意しておく。",
+   "terms": [
+    "SRE",
+    "IaaS・PaaS・SaaS"
+   ],
+   "keywords": [
+    "SaaS"
+   ],
+   "impact": 20,
+   "source": "日経クロステック",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a37"
+  },
+  {
+   "title": "本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト 主要5モデルのミス再発率は最大3割",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "ai",
+    "sec"
+   ],
+   "summary": "米テキサスA&M大学の研究者らが、実際に報告されたAIエージェントの事故108件をオフライン環境で再現し、原因とされた要因が本当に被害を起こすのか、どの防御策が効くのかを検証した。主要5モデルでミスが再発する率は最大3割だった。",
+   "point": "AIエージェントに本番操作を任せる場合、モデルの性能だけでは事故を防ぎきれないことを示す研究。",
+   "se": "エージェントに本番環境の操作を任せる設計では、権限の最小化と、削除・送金など取り返しのつかない操作の人による承認を前提にする。",
+   "terms": [
+    "AIエージェント",
+    "ガードレール"
+   ],
+   "keywords": [
+    "AIエージェント",
+    "AIセキュリティ"
+   ],
+   "impact": 18,
+   "source": "ITmedia NEWS",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a38"
+  },
+  {
+   "title": "弊社サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+   "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "sec",
+    "cloud"
+   ],
+   "summary": "NHN テコラスが、データセンター内で運用する管理サーバーに第三者の不正アクセスの痕跡を確認したと公表した。安全のため一部の監視サービスや通信サービスを停止している。",
+   "point": "ホスティング・運用代行事業者の管理系サーバーが狙われると、利用企業側の監視や通信にも影響が及ぶ。",
+   "se": "同社のサービスを使う顧客がいれば、停止の影響範囲と認証情報の変更要否を確認する。",
+   "terms": [
+    "サプライチェーン攻撃"
+   ],
+   "keywords": [
+    "不正アクセス"
+   ],
+   "impact": 18,
+   "source": "はてなブックマーク",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 15
+   },
+   "id": "a39"
+  },
+  {
+   "title": "「不正ログイン対策サービス」が不正アクセス被害 AOKI情報漏えいで見えた委託先リスク",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news025.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec"
+   ],
+   "summary": "AOKIのオンラインショップで顧客情報が漏えいした恐れがある。原因は不正ログイン対策サービスの委託先をさらにたどった先での不正アクセスで、被害の全容を追えないという問題も浮かんだ。",
+   "point": "セキュリティサービス自体が攻撃の入口になりうる。委託先の先(再委託)まで管理する必要性を示している。",
+   "terms": [
+    "サプライチェーン攻撃"
+   ],
+   "impact": 22,
+   "source": "@IT",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a40"
+  },
+  {
    "title": "手動診断でしか見つからない脆弱性の話",
    "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-   "source": "Qiita(はてなブックマークでも話題)",
    "kind": "tech",
    "date": "2026-12-06",
    "fields": [
     "sec"
    ],
-   "importance": 1,
-   "score": 16,
    "summary": "脆弱性診断の手動診断について、自動スキャンとの違いや、自動では見落とされやすい脆弱性の種類を解説している。",
    "point": "診断の発注や結果の読み方を理解するうえで、自動・手動の役割分担を知っておくと役立つ。",
    "terms": [
     "DevOps"
    ],
+   "impact": 16,
+   "source": "Qiita(はてなブックマークでも話題)",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 16,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
    "buzz": {
     "hatena": 59
-   }
+   },
+   "id": "a41"
   },
   {
-   "id": "a42",
    "title": "言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG",
    "url": "https://tech.speee.jp/entry/change-business-premise-before-building",
-   "source": "はてなブックマーク(Speee DEVELOPER BLOG)",
    "kind": "tech",
    "date": "2026-12-07",
    "fields": [
     "career",
     "biz"
    ],
-   "importance": 1,
-   "score": 16,
    "summary": "言われた解決方法をそのまま作る前に、業務の前提そのものを変える提案をするというエンジニアの実践を紹介している。",
    "point": "要件をうのみにせず業務から考える姿勢は、SEの提案力の核になる。",
    "terms": [
     "要件定義"
    ],
+   "impact": 11,
+   "source": "はてなブックマーク(Speee DEVELOPER BLOG)",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 11,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
    "buzz": {
     "hatena": 73
-   }
+   },
+   "id": "a42"
   },
   {
-   "id": "a43",
-   "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
-   "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day?utm_source=twitter&utm_medium=social&utm_campaign=singlepage",
-   "source": "はてなブックマーク(ドクセル)",
-   "kind": "tech",
-   "date": "2026-12-07",
-   "fields": [
-    "career"
-   ],
-   "importance": 1,
-   "score": 11,
-   "summary": "AIがコードを書く時代でも、基礎を学ぶ必要がある理由を説明したスライド。",
-   "point": "AIの出力を判断・修正できるかは基礎知識に左右されるという指摘。",
-   "terms": [
-    "生成AI",
-    "リスキリング"
-   ],
-   "buzz": {
-    "hatena": 74
-   }
-  },
-  {
-   "id": "a44",
-   "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-   "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-   "source": "Zenn",
-   "kind": "tech",
-   "date": "2026-12-07",
-   "fields": [
-    "ai"
-   ],
-   "importance": 1,
-   "score": 15,
-   "summary": "ミドルレンジGPUで動く量子化したオープンウェイトLLMが、この1年でどこまで性能を上げたかを比較検証している。",
-   "point": "ローカルLLMは機密データを外に出せない業務での選択肢になりつつある。",
-   "terms": [
-    "LLM"
-   ]
-  },
-  {
-   "id": "a45",
    "title": "世界中の古書店に殺到する「大量注文」 店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
    "url": "https://courrier.jp/news/archives/467623/",
-   "source": "はてなブックマーク",
    "kind": "tech",
    "date": "2026-12-05",
    "fields": [
     "ai",
     "biz"
    ],
-   "importance": 1,
-   "score": 16,
    "summary": "AIの学習用とみられる古書の大量注文が世界の古書店に殺到し、店主たちが売るべきか断るべきかの判断を迫られている。",
    "point": "学習データの確保が物理的な書籍にまで及び、著作権や倫理の議論が広がっている。",
    "terms": [
     "生成AI"
    ],
+   "impact": 11,
+   "source": "はてなブックマーク",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 11,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
    "buzz": {
     "hatena": 99
-   }
+   },
+   "id": "a43"
+  },
+  {
+   "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+   "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "ai"
+   ],
+   "summary": "ミドルレンジGPUで動く量子化したオープンウェイトLLMが、この1年でどこまで性能を上げたかを比較検証している。",
+   "point": "ローカルLLMは機密データを外に出せない業務での選択肢になりつつある。",
+   "terms": [
+    "LLM"
+   ],
+   "impact": 10,
+   "source": "Zenn",
+   "score": 21,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a44"
+  },
+  {
+   "title": "スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入 “パスキー乗っ取り”対策に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+   "kind": "news",
+   "date": "2026-12-04",
+   "fields": [
+    "sec",
+    "biz"
+   ],
+   "summary": "メルカリがWeb版に、スマートフォンのマイナンバーカードで本人確認できる「Digital Credentials API(DC API)」を国内で初めて導入した。パスキーの乗っ取り対策に使う。",
+   "point": "ブラウザ標準の仕組みで公的な本人確認ができるようになり、アカウント復旧などの弱点を補う手段として注目される。",
+   "terms": [
+    "パスキー",
+    "IdP"
+   ],
+   "keywords": [
+    "不正アクセス"
+   ],
+   "impact": 16,
+   "source": "ITmedia NEWS",
+   "score": 21,
+   "importance": 2,
+   "parts": {
+    "impact": 16,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a45"
+  },
+  {
+   "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "biz",
+    "dev"
+   ],
+   "summary": "中国銀行が、金融機関の厳しい統制を保ちながら、ローコード基盤を使ってAIアプリを4カ月で内製開発した。開発期間は約50%短縮したという。",
+   "point": "地方銀行でも内製化が進み、SIerに求められる役割が開発の請負から伴走支援へ変わりつつある。",
+   "terms": [
+    "内製化",
+    "ローコード"
+   ],
+   "impact": 15,
+   "source": "ITmedia AI+",
+   "score": 20,
+   "importance": 2,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a46"
+  },
+  {
+   "title": "集計定義を含むマークダウンを元に作成したオントロジーを追加して、Agent contextから集計定義に沿ったSQLが発行できるか試してみた #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/create-ontology-from-markdown-attach-agent-context/",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "cloud"
+   ],
+   "summary": "一般提供されたAWS Contextで、マークダウンから作ったオントロジーに集計定義を持たせ、AIエージェントが定義どおりのSQLを発行できるか試した記事。",
+   "point": "AIエージェントに社内データの「意味」を伝えるセマンティックレイヤーが、データ活用の新しい焦点になっている。",
+   "terms": [
+    "オントロジー",
+    "AIエージェント"
+   ],
+   "impact": 15,
+   "source": "DevelopersIO",
+   "score": 20,
+   "importance": 2,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a47"
+  },
+  {
+   "title": "AWS Ops Agent に Well-Architected optimization の推奨事項をもとに修正と調査を任せてみた #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/ops-agent-well-architected-remediation/",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "ai"
+   ],
+   "summary": "AWS Ops AgentにWell-Architectedの推奨事項に沿った修正や障害調査を任せた検証記事。既存リソースの変更はスムーズだった一方、新規リソースの作成は実行前の検証で止まり、障害調査では推奨事項の自動抽出は起きなかった。",
+   "point": "運用AIエージェントにどこまで任せられるかを実機で確かめた具体例。",
+   "terms": [
+    "AIエージェント",
+    "オブザーバビリティ"
+   ],
+   "keywords": [
+    "AWS",
+    "AIエージェント"
+   ],
+   "impact": 14,
+   "source": "DevelopersIO",
+   "score": 19,
+   "importance": 1,
+   "parts": {
+    "impact": 14,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a48"
+  },
+  {
+   "title": "ダイソー、26万件超の顧客情報漏えい 別注申込データ約6年分 システムの管理者権限を不正取得される",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec"
+   ],
+   "summary": "ダイソーで、商品の別注申込データ約6年分、26万件超の顧客情報が漏えいした。システムの管理者権限を不正に取得されたという。",
+   "point": "古いデータを長期間保持していたことが被害を広げた。データの保存期間の設計も対策の一つになる。",
+   "terms": [
+    "ゼロトラスト"
+   ],
+   "impact": 18,
+   "source": "ITmedia NEWS",
+   "score": 18,
+   "importance": 1,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a49"
+  },
+  {
+   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+   "kind": "news",
+   "date": "2026-12-06",
+   "fields": [
+    "ai"
+   ],
+   "summary": "英MI6の長官が、AIの「再帰的自己改善」が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。AI開発企業に公開前の第三者評価などを求めた。",
+   "point": "各国の安全保障機関がAIを直接のリスクとして語り始めており、規制や評価の議論につながる可能性がある。",
+   "terms": [
+    "生成AI"
+   ],
+   "impact": 12,
+   "source": "ITmedia NEWS",
+   "score": 17,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a50"
+  },
+  {
+   "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "biz",
+    "ai"
+   ],
+   "summary": "関西電力が「AIファースト」を掲げ、会議でAIに反対意見を出させる「AI悪魔」などの取り組みで、伝統的な大企業体質からの脱却を進めている。",
+   "point": "大企業のDXが、ツール導入から意思決定のやり方を変える段階に入りつつある事例。",
+   "terms": [
+    "DX",
+    "生成AI"
+   ],
+   "impact": 12,
+   "source": "ITmedia AI+",
+   "score": 17,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a51"
+  },
+  {
+   "title": "Lambda でマネージドランタイム使用時も脆弱性対応は必要か教えてください",
+   "url": "https://dev.classmethod.jp/articles/tsnote-lambda-managed-runtime-vulnerability-response/",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "AWS Lambdaでマネージドランタイムを使う場合でも脆弱性対応は必要かを解説。ランタイムはAWSが更新するが、デプロイパッケージやレイヤーのライブラリは利用者が更新する必要がある。",
+   "point": "責任共有モデルの境界を具体例で確認できる。",
+   "terms": [
+    "サーバレス",
+    "責任共有モデル"
+   ],
+   "impact": 12,
+   "source": "DevelopersIO",
+   "score": 17,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a52"
+  },
+  {
+   "title": "AIがコードを書くなら、もう勉強しなくていい？AI時代に基礎を学ぶ理由 | ドクセル",
+   "url": "https://www.docswell.com/s/magurotuna/53J4YJ-2026-08-16-aiau-craft-day?utm_source=twitter&utm_medium=social&utm_campaign=singlepage",
+   "kind": "tech",
+   "date": "2026-12-07",
+   "fields": [
+    "career"
+   ],
+   "summary": "AIがコードを書く時代でも、基礎を学ぶ必要がある理由を説明したスライド。",
+   "point": "AIの出力を判断・修正できるかは基礎知識に左右されるという指摘。",
+   "terms": [
+    "生成AI",
+    "リスキリング"
+   ],
+   "impact": 11,
+   "source": "はてなブックマーク(ドクセル)",
+   "score": 17,
+   "importance": 1,
+   "parts": {
+    "impact": 11,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 74
+   },
+   "id": "a53"
+  },
+  {
+   "title": "NECが技術開発の注力5領域を発表、AI・宇宙・セキュリティーなど",
+   "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03500/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "biz",
+    "ai"
+   ],
+   "summary": "NECは年次イベントで、技術開発で注力する5領域としてAI基盤、ソフトウエア開発、自律制御、セキュリティー、宇宙を挙げた。中期経営計画の「AIの社会実装」などの実現を目指す。",
+   "point": "国内大手ITベンダーの研究開発の重点から、今後の提案テーマの方向性が見える。",
+   "terms": [
+    "生成AI"
+   ],
+   "keywords": [
+    "生成AI"
+   ],
+   "impact": 12,
+   "source": "日経クロステック",
+   "score": 17,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a54"
+  },
+  {
+   "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+   "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f",
+   "kind": "tech",
+   "date": "2026-12-06",
+   "fields": [
+    "dev",
+    "sec"
+   ],
+   "summary": "LocalStorage、IndexedDB、Cookie、OPFSなどブラウザの7種の保存先を、XSS耐性・容量・暗号化・消去リスクの観点で比較した記事。",
+   "point": "Webアプリの設計で迷いやすい「どこにデータを置くか」を安全面から整理している。",
+   "terms": [
+    "API"
+   ],
+   "keywords": [],
+   "impact": 10,
+   "source": "Qiita",
+   "score": 16,
+   "importance": 1,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a55"
+  },
+  {
+   "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか 8、9日も全劇場休館",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec"
+   ],
+   "summary": "109シネマズで、パスワードを含む会員情報約170万件が漏えいした可能性がある。全劇場が休館する事態になっている。パスワードのハッシュ化の有無は明らかにされていない。",
+   "point": "パスワードの保存方法が公表されないと、利用者は他サービスでの使い回しによる被害を判断できない。",
+   "terms": [
+    "パスキー"
+   ],
+   "impact": 15,
+   "source": "ITmedia NEWS",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a56"
+  },
+  {
+   "title": "家事代行のベアーズ、基幹システムに不正アクセス 18万人超の個人情報漏えい 口座や鍵管理情報も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003761/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "sec"
+   ],
+   "summary": "家事代行のベアーズの基幹システムが不正アクセスを受け、18万人超の個人情報が漏えいした。口座情報や鍵管理情報、スタッフ用ログイン情報も含まれる。",
+   "point": "物理的な鍵の管理情報まで漏れており、サイバー被害が現実の防犯リスクにつながる例になった。",
+   "terms": [
+    "ランサムウェア"
+   ],
+   "impact": 15,
+   "source": "ITmedia NEWS",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a57"
+  },
+  {
+   "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "韓国の研究者による1.6万人規模の調査を紹介し、生成AIで業務時間が短縮されても生産性の向上に結びつかない理由を解説している。",
+   "point": "AI導入の効果を「時短」だけで測ると成果を見誤る可能性があり、浮いた時間の使い方まで設計が必要になる。",
+   "terms": [
+    "生成AI"
+   ],
+   "impact": 10,
+   "source": "ITmedia NEWS",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 28
+   },
+   "id": "a58"
+  },
+  {
+   "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/06/news002.html",
+   "kind": "news",
+   "date": "2026-12-06",
+   "fields": [
+    "dev",
+    "career"
+   ],
+   "summary": "JetBrains、Stack Overflow、GitHubの年次調査をもとに、2026年のよく使われるプログラミング言語TOP10をまとめた。JavaScriptに陰りが見え、JavaとPHPは減少傾向という。",
+   "point": "AIコーディングエージェントの普及で、言語の選ばれ方そのものが変わり始めている。",
+   "terms": [
+    "TypeScript"
+   ],
+   "impact": 15,
+   "source": "@IT",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a59"
+  },
+  {
+   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+   "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+   "kind": "news",
+   "date": "2026-12-05",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "YouTubeが、完全にAIで生成された楽曲を音楽サブスクの収益分配対象から外す取り組みを段階的に導入する。歌声をAIで模倣したコンテンツを検出するツールも提供する。",
+   "point": "生成AIコンテンツと人間の創作物を区別して扱うルール作りがプラットフォーム側で進んでいる。",
+   "terms": [
+    "生成AI"
+   ],
+   "impact": 8,
+   "source": "ITmedia NEWS",
+   "score": 13,
+   "importance": 1,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a60"
+  },
+  {
+   "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+   "kind": "news",
+   "date": "2026-12-07",
+   "fields": [
+    "career",
+    "ai"
+   ],
+   "summary": "生成AIがコーディングを担うようになり、使える言語だけでは強みを語りにくくなった。元ニコニコ動画のエンジニアが、AI時代に価値が上がるスキルを語る。",
+   "point": "SEの市場価値が「書く力」から「何を作るか決める力」へ移るという議論の一例。",
+   "terms": [
+    "生成AI",
+    "リスキリング"
+   ],
+   "impact": 8,
+   "source": "ITmedia AI+",
+   "score": 13,
+   "importance": 1,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a61"
   }
  ],
  "keywords": [
   {
    "k": "情報漏えい",
-   "n": 10
+   "n": 13
   },
   {
    "k": "AWS",
-   "n": 8
+   "n": 12
   },
   {
    "k": "AIコーディング",
    "n": 7
   },
   {
+   "k": "不正アクセス",
+   "n": 8
+  },
+  {
    "k": "生成AI",
+   "n": 8
+  },
+  {
+   "k": "AIエージェント",
    "n": 6
   },
   {
@@ -967,20 +1848,20 @@
    "n": 5
   },
   {
-   "k": "不正アクセス",
-   "n": 5
-  },
-  {
    "k": "脆弱性",
-   "n": 5
+   "n": 6
   },
   {
    "k": "サプライチェーン攻撃",
-   "n": 4
+   "n": 5
   },
   {
    "k": "LLM",
-   "n": 4
+   "n": 5
+  },
+  {
+   "k": "金融",
+   "n": 5
   },
   {
    "k": "耐量子暗号(PQC)",
@@ -991,20 +1872,12 @@
    "n": 3
   },
   {
-   "k": "金融",
-   "n": 3
-  },
-  {
-   "k": "AIエージェント",
-   "n": 3
-  },
-  {
    "k": "キャリア",
    "n": 3
   },
   {
    "k": "OpenAI",
-   "n": 2
+   "n": 3
   }
  ],
  "sources": [
@@ -1022,7 +1895,7 @@
   },
   {
    "name": "日経クロステック",
-   "ok": false
+   "ok": true
   },
   {
    "name": "Publickey",
