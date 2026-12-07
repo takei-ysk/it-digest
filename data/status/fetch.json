@@ -1,0 +1,52 @@
+{
+ "at": "2026-12-07T21:50",
+ "new_items": 224,
+ "inbox": 224,
+ "sources": [
+  {
+   "name": "ITmedia NEWS",
+   "ok": true,
+   "count": 50
+  },
+  {
+   "name": "ITmedia AI+",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "@IT",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "日経クロステック",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "Publickey",
+   "ok": true,
+   "count": 6
+  },
+  {
+   "name": "Qiita",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "Zenn",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "はてなブックマーク",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "DevelopersIO",
+   "ok": true,
+   "count": 30
+  }
+ ]
+}
