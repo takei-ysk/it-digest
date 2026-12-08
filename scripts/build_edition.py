@@ -87,7 +87,7 @@ def main():
     for o in out_items:
         if len(must) >= MUST_MAX or (len(must) >= MUST_MIN and o["score"] < 40):
             break
-        if any(fcount.get(f, 0) >= PER_FIELD for f in o.get("fields", [])):
+        if any(fcount.get(f, 0) >= (1 if f == "sec" else PER_FIELD) for f in o.get("fields", [])):
             continue
         if o.get("kind") == "tech" and tech >= MAX_TECH:
             continue
