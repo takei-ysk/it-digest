@@ -1,7 +1,7 @@
 {
- "at": "2026-12-10T08:28",
- "new_items": 108,
- "inbox": 538,
+ "at": "2026-12-10T17:51",
+ "new_items": 84,
+ "inbox": 619,
  "sources": [
   {
    "name": "ITmedia NEWS",
@@ -36,12 +36,12 @@
   {
    "name": "Zenn",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "はてなブックマーク",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "name": "DevelopersIO",
