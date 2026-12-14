@@ -1,0 +1,1517 @@
+{
+ "date": "2026-12-15",
+ "created_at": "2026-12-15T06:34",
+ "period": "12/12〜12/15",
+ "brief": [
+  "OpenAIがGPT-6.3 Astraを出し、AIの性能と価格競争が一段と進んだ。",
+  "Azureの大規模障害と証明書の一斉失効で、運用の備えが問われた。",
+  "AIの生成コードの急増で、レビューや保守の体制と人の役割が見直されている。"
+ ],
+ "must": [
+  {
+   "id": "a1",
+   "reasons": [
+    "impact",
+    "multi",
+    "ongoing",
+    "interest"
+   ],
+   "se": "社内で使うモデルの比較表を更新し、料金と推論の強さの設定ごとにコストと品質を測り直す。長時間自律動作は便利な半面、権限と予算の上限を先に決めておく。"
+  },
+  {
+   "id": "a2",
+   "reasons": [
+    "impact",
+    "multi",
+    "ongoing",
+    "interest"
+   ],
+   "se": "担当システムの証明書の発行元とシリアルを今すぐ棚卸しし、対象なら再発行と入れ替えを19日より前に終える。ロードバランサや機器に入れた証明書、ピン留めしている連携先の確認も忘れない。"
+  },
+  {
+   "id": "a3",
+   "reasons": [
+    "impact",
+    "ongoing",
+    "interest"
+   ],
+   "se": "Azure上のシステムを持つ案件では、影響の有無と時間帯を確認し、事後報告書の内容を顧客報告に反映する。ストレージ障害時の切り替えやリージョン分散の設計が十分か見直す機会にする。"
+  },
+  {
+   "id": "a4",
+   "reasons": [
+    "multi",
+    "ongoing",
+    "interest"
+   ],
+   "se": "利用中のAIモデルの更新時期は提供元の安全方針で変わりうる前提で、特定モデルに依存しすぎない構成や代替モデルの候補を持っておく。"
+  }
+ ],
+ "items": [
+  {
+   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "kind": "news",
+   "date": "2026-12-12",
+   "fields": [
+    "ai"
+   ],
+   "summary": "OpenAIが最上位モデル「GPT-6.3 Astra」を発表した。動画や音声を直接理解できるようになり、1日以上自律的に動く「Persistent mode」も加わった。ChatGPTでは同じ料金枠で前世代の約3倍使え、API料金も据え置き。プロダクト責任者は推論の強さを「lowかmedium」で使うよう勧めている。",
+   "point": "性能向上と実質的な値下げが同時に来ており、AIエージェントに長時間の作業を任せる使い方が一段と現実的になった。Amazon Bedrockでも提供が始まっている。",
+   "se": "社内で使うモデルの比較表を更新し、料金と推論の強さの設定ごとにコストと品質を測り直す。長時間自律動作は便利な半面、権限と予算の上限を先に決めておく。",
+   "terms": [
+    "LLM",
+    "マルチモーダル",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "OpenAI",
+    "生成AI",
+    "AI料金"
+   ],
+   "also": [
+    "ITmedia AI+",
+    "はてなブックマーク",
+    "DevelopersIO"
+   ],
+   "impact": 28,
+   "source": "ITmedia NEWS(ITmedia AI+・はてなブックマーク・DevelopersIOも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 68,
+   "importance": 4,
+   "parts": {
+    "impact": 28,
+    "multi": 25,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a1"
+  },
+  {
+   "title": "セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に 大学や公的機関に広く影響 NII・JPRS発行分も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "セコムトラストシステムズの発行システムでシリアル番号生成に不備が見つかり、同社系の発行基盤を使うNIIやJPRS経由の分も含め、多数のサーバ証明書が12月19日に一斉失効する。告知から失効まで5営業日しかなく、大学や公的機関などで再発行と入れ替えが急務になっている。",
+   "point": "証明書はWebサイトだけでなく機器やシステム間通信にも使われ、期限前の強制失効は運用計画のない組織ほど止まりやすい。",
+   "se": "担当システムの証明書の発行元とシリアルを今すぐ棚卸しし、対象なら再発行と入れ替えを19日より前に終える。ロードバランサや機器に入れた証明書、ピン留めしている連携先の確認も忘れない。",
+   "terms": [
+    "証明書の失効",
+    "電子証明書と認証局(CA)"
+   ],
+   "keywords": [
+    "証明書",
+    "IT運用"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 35,
+   "source": "ITmedia NEWS(はてなブックマークも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 62,
+   "importance": 4,
+   "parts": {
+    "impact": 35,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 49
+   },
+   "id": "a2"
+  },
+  {
+   "title": "Microsoft Azureの大規模障害、約11時間で復旧 根本原因は引き続き調査中",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud"
+   ],
+   "summary": "12月14日未明から約11時間、Microsoft Azureで日本を含む世界規模の障害が起きた。Azure Storageの管理コンポーネント「Host Agent」のメモリ破損が原因の一端とされ、VMなど関連サービスにも影響が広がった。根本原因は調査中で、72時間以内に暫定の事後報告書が出る予定。",
+   "point": "直近のソフトウェア変更が引き金となった可能性が示されており、クラウドの基盤部品1つの不具合が多くのサービスに連鎖する構造があらためて表に出た。",
+   "se": "Azure上のシステムを持つ案件では、影響の有無と時間帯を確認し、事後報告書の内容を顧客報告に反映する。ストレージ障害時の切り替えやリージョン分散の設計が十分か見直す機会にする。",
+   "terms": [
+    "リージョンとアベイラビリティゾーン",
+    "DR(災害対策)",
+    "SRE"
+   ],
+   "keywords": [
+    "Azure",
+    "システム障害"
+   ],
+   "also": [],
+   "impact": 32,
+   "source": "ITmedia NEWS",
+   "score": 47,
+   "importance": 3,
+   "parts": {
+    "impact": 32,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a3"
+  },
+  {
+   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "kind": "news",
+   "date": "2026-12-13",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "Anthropicは、AIの研究開発の自動化に伴うリスク評価を「低」から「不確実」に引き上げ、次の最先端モデルの事前学習を1月まで延期すると発表した。同社研究者は、AIが後継のAIを作る再帰的自己改善により、2028年末までに能力が急加速しうるとの分析も公開した。",
+   "point": "主要なAI企業が自社のリスク評価を理由に開発日程を動かした例で、AIの安全性の議論が製品計画に直結し始めている。",
+   "se": "利用中のAIモデルの更新時期は提供元の安全方針で変わりうる前提で、特定モデルに依存しすぎない構成や代替モデルの候補を持っておく。",
+   "terms": [
+    "再帰的自己改善(RSI)",
+    "AIガバナンス"
+   ],
+   "keywords": [
+    "Claude",
+    "AIガバナンス"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 16,
+   "source": "ITmedia NEWS(はてなブックマークも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 43,
+   "importance": 3,
+   "parts": {
+    "impact": 16,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 15
+   },
+   "id": "a4"
+  },
+  {
+   "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+   "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+   "kind": "tech",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud",
+    "ai"
+   ],
+   "summary": "IAM Identity Centerを使う環境で、AIにAWS CLIを実行させる際、読み取り専用のプロファイルに限定すれば安全だと思っていたが、そうではなかったという検証記事。",
+   "point": "AIエージェントにクラウドを操作させる際の権限の閉じ込めは、思っているより抜け道が多い。",
+   "terms": [
+    "IAM",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "AWS",
+    "AIエージェント"
+   ],
+   "also": [
+    "Zenn"
+   ],
+   "impact": 16,
+   "source": "はてなブックマーク(Zennも報道)",
+   "source_base": "はてなブックマーク",
+   "score": 43,
+   "importance": 3,
+   "parts": {
+    "impact": 16,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 39
+   },
+   "id": "a5"
+  },
+  {
+   "title": "Claude Codeが作る大量のPRを人間が理解しレビューするための試行錯誤",
+   "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+   "kind": "tech",
+   "date": "2026-12-12",
+   "fields": [
+    "dev",
+    "ai"
+   ],
+   "summary": "Claude Codeが作る大量のプルリクエストを人が理解しレビューするための工夫を紹介した発表資料。概要を説明する動画を自動生成する、関心ごとにプルリクエストを小さく分けるなどの試行錯誤をまとめている。",
+   "point": "AIの生成速度に人の理解が追いつかないことが、AI駆動開発の新しいボトルネックになっている。",
+   "terms": [
+    "コードレビュー",
+    "AIコーディングアシスタント"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "Claude"
+   ],
+   "also": [],
+   "impact": 15,
+   "source": "はてなブックマーク",
+   "score": 42,
+   "importance": 3,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 155
+   },
+   "id": "a6"
+  },
+  {
+   "title": "「Javaにしても人は足りない」 誰がレガシーシステム移行後の“保守”を担うのか",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news012.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "biz",
+    "dev"
+   ],
+   "summary": "COBOLからJavaへ移行しても、その後の保守を担う人材が確保できるとは限らないという問題を取り上げた記事。AIエージェントによる保守を前提に、コードの読みやすさの評価基準やドキュメントの管理方法、人が担う役割をどう設計し直すかを論じている。",
+   "point": "レガシー刷新の目的が「言語を新しくすること」から「保守できる体制を作ること」へ移っている。",
+   "se": "移行案件の提案では、移行後の保守をAIと人でどう分担するかまで含め、ドキュメントや設計情報を機械が読める形で残す計画を盛り込む。",
+   "terms": [
+    "レガシーマイグレーション",
+    "技術的負債",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "レガシー刷新",
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "@IT",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a7"
+  },
+  {
+   "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news007.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "biz",
+    "career"
+   ],
+   "summary": "ITRの甲元宏明氏が、AIによってSIerの稼ぎ方やエンジニアの価値、業界の序列が変わり、多重下請け構造は「10年は持たない」と警告した。人月ビジネスを続ける企業の行方や、2030年に向けた業界再編のシナリオを解説している。",
+   "point": "AIで作業量が減ると、工数で売上を立てる人月型の契約は成り立ちにくくなる。",
+   "se": "自分の価値を「作業時間」ではなく、業務理解や設計、成果への責任で説明できるようにしておく。成果物や価値ベースの見積もりも学んでおきたい。",
+   "terms": [
+    "SIer",
+    "内製化"
+   ],
+   "keywords": [
+    "キャリア",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "@IT",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a8"
+  },
+  {
+   "title": "Claudeの本当の使い方、24,000字で全部書いてみた｜リノビアパートナーズ｜建設業特化型ファンド",
+   "url": "https://note.com/renovia/n/nee1cfee53f07",
+   "kind": "tech",
+   "date": "2026-12-12",
+   "fields": [
+    "ai"
+   ],
+   "summary": "建設業特化の投資会社が、Claudeを使ったことがない人から業務で使いこなしたい人までを対象に、使い方を約2万4000字でまとめた記事。社内での日々の活用をもとに書かれている。",
+   "point": "非エンジニアの業務利用の手引きとして、社内展開の資料づくりの参考になる。",
+   "terms": [
+    "生成AI",
+    "プロンプトエンジニアリング"
+   ],
+   "keywords": [
+    "Claude",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "はてなブックマーク",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 231
+   },
+   "id": "a9"
+  },
+  {
+   "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱 どう統制する？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "アクセンチュアのAI事業責任者が、複数ベンダーのAIエージェントを使う際に、権限の逸脱や情報漏えい、予算超過といった「新たな経営リスク」をどう統制するかを語った。ガバナンスが効いていることが活用の前提だとしている。",
+   "point": "AIエージェントが業務システムを直接操作し始め、権限管理がIT部門だけでなく経営課題になっている。",
+   "se": "エージェント導入の提案では、与える権限・使える予算・ログの取り方を最初に設計書へ書き、人の承認が必要な操作を決めておく。",
+   "terms": [
+    "AIガバナンス",
+    "AIエージェント",
+    "IAM"
+   ],
+   "keywords": [
+    "AIエージェント",
+    "AIガバナンス"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "ITmedia AI+",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a10"
+  },
+  {
+   "title": "データ移行を阻む「手切れ金」問題、解決が難しい2つの要因",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01111/121000085/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "biz"
+   ],
+   "summary": "委託先のベンダーを変えようとすると、既存ベンダーから高額なデータ移行作業料を請求される、いわゆる「手切れ金」問題を取り上げ、解決が難しい2つの要因を解説している。",
+   "point": "契約時に移行やデータ返却の条件を決めていないと、乗り換えの自由が実質的に失われる。",
+   "se": "提案や契約の段階で、データの形式・返却方法・移行支援の費用を取り決めておくよう顧客に助言する。自社が受ける側でも条件を明確にしておく。",
+   "terms": [
+    "ベンダーロックイン"
+   ],
+   "keywords": [
+    "IT投資"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "日経クロステック",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a11"
+  },
+  {
+   "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
+   "url": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca",
+   "kind": "tech",
+   "date": "2026-12-13",
+   "fields": [
+    "cloud"
+   ],
+   "summary": "ネットワークやサーバーの運用で毎日発生する、自分のIPアドレスやDNSの反映状況、機器の保守期限などの「ちょっとした確認」を、スマホからでも行える無料ツール集として作った記事。",
+   "point": "日常の確認作業をまとめて効率化する発想は、運用現場の小さな改善のヒントになる。",
+   "terms": [
+    "EOL(サポート終了)"
+   ],
+   "keywords": [
+    "ネットワーク",
+    "IT運用"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "Qiita",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 277
+   },
+   "id": "a12"
+  },
+  {
+   "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO - BBCニュース",
+   "url": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
+   "kind": "tech",
+   "date": "2026-12-14",
+   "fields": [
+    "ai"
+   ],
+   "summary": "AnthropicのアモデイCEOが米番組で、自社を含むAI企業はAIモデルの内部で何が起きているかを分かっていないと述べたとBBCが報じた。",
+   "point": "AIの判断根拠を説明しにくいことは、業務で使う際の説明責任の課題につながる。",
+   "terms": [
+    "LLM",
+    "AIガバナンス"
+   ],
+   "keywords": [
+    "Claude",
+    "AIガバナンス"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "はてなブックマーク",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 221
+   },
+   "id": "a13"
+  },
+  {
+   "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "ai"
+   ],
+   "summary": "OpenAIは、未公開の社内モデルが生成した、拡張リーマン予想やabc予想などを証明したと主張する論文原稿12本とLeanによる形式化資料をGitHubで公開した。同社は完成した論文ではなく生の研究データと位置付けており、数学者による検証が続いている。",
+   "point": "主張が正しいかは今後の検証次第だが、AIの出力を形式検証で裏付けようとする流れは開発の世界とも共通する。",
+   "terms": [
+    "形式検証",
+    "LLM"
+   ],
+   "keywords": [
+    "OpenAI",
+    "形式検証"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 6,
+   "source": "ITmedia NEWS(はてなブックマークも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 6,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a14"
+  },
+  {
+   "title": "8カ月で1万2000件、1日最大520件 AIが生むプルリクエストの洪水を、まつもとゆきひろは止めずにこうさばく",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news009.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "dev",
+    "ai"
+   ],
+   "summary": "Rubyの父まつもとゆきひろ氏がAIだけで作った新しいRuby処理系「Spinel」に、公開8カ月で1万2000件、多い日は1日520件のAI生成のIssueやプルリクエストが届いている。コミッターは同氏1人で、洪水を止めずに受け入れる仕組み(ゲート)で回しているという。",
+   "point": "AIが書いた変更が人のレビュー能力を上回る量で届く状況は、OSSに限らず企業の開発チームにも広がりつつある。",
+   "se": "AIの変更を受け入れる前に機械で判定できる条件(テスト・静的解析・規約チェック)を整え、人が見る範囲を絞る運用を検討する。",
+   "terms": [
+    "コードレビュー",
+    "CI/CD",
+    "AIコーディングアシスタント"
+   ],
+   "keywords": [
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "@IT",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a15"
+  },
+  {
+   "title": "テスト・CIで「問題なし」でもAI生成コードに潜む5つの脆弱性 全プルリク必須の8つのチェック手法とは",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news024.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "dev",
+    "ai"
+   ],
+   "summary": "Aikido Securityが、AIエージェントの生成コードに対するプルリクエストの自動チェック手法を公開した。テストやCIを通っても残る品質問題や脆弱性を5つに整理し、全プルリクエストで行うべき8つのチェックを示している。",
+   "point": "AIの生成コードは動くが安全とは限らず、従来のテストだけでは見逃す問題がある。",
+   "se": "AIを使う開発では、静的解析や依存関係のチェックをCIに組み込み、人のレビュー観点に認可やデータの扱いを加える。",
+   "terms": [
+    "静的解析",
+    "CI/CD",
+    "コードレビュー"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "テスト"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "@IT",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a16"
+  },
+  {
+   "title": "グーグル画像生成AI「Nano Banana 3」何でもできそうな勢い 驚きの活用事例が続々",
+   "url": "https://ascii.jp/elem/000/004/460/4460024/",
+   "kind": "tech",
+   "date": "2026-12-11",
+   "fields": [
+    "ai"
+   ],
+   "summary": "Googleが12月8日に公開した画像生成AI「Nano Banana 3」の活用例を集めた記事。漫画の仕上げ、1枚のイラストからのアバター作成、動画制作、画像認識など幅広い使い方が報告されている。",
+   "point": "画像生成が「作る」だけでなく、資料や設計図の作成など業務用途にも広がりつつある。",
+   "terms": [
+    "拡散モデル",
+    "マルチモーダル"
+   ],
+   "keywords": [
+    "Google",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 6,
+   "source": "はてなブックマーク",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 6,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 266
+   },
+   "id": "a17"
+  },
+  {
+   "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+   "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+   "kind": "tech",
+   "date": "2026-12-11",
+   "fields": [
+    "career",
+    "ai"
+   ],
+   "summary": "社内で毎週30分、最新のAI情報を話す「AIキャッチアップ会」を16回続け、やめた経緯をまとめた記事。会の形や話した内容、やめた理由を振り返っている。",
+   "point": "社内でAI活用を広げるための勉強会の運営の参考になる。",
+   "terms": [
+    "リスキリング"
+   ],
+   "keywords": [
+    "生成AI",
+    "キャリア"
+   ],
+   "also": [],
+   "impact": 6,
+   "source": "Zenn",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 6,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 114
+   },
+   "id": "a18"
+  },
+  {
+   "title": "Skills over MCP の話をさせてくれ - takanakahiko’s blog",
+   "url": "https://takanakahiko.hatenablog.com/entry/2026/12/12/020727",
+   "kind": "tech",
+   "date": "2026-12-12",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "MCPサーバーが「スキル」を配れるようになった「Skills over MCP」を紹介した記事。これまでMCPはコンテキストを多く使うのが難点だったが、それを軽くできるという。",
+   "point": "AIエージェントに道具や手順を渡す仕組みが整い、つなぐツールを増やしやすくなる。",
+   "terms": [
+    "MCP",
+    "エージェントスキル",
+    "コンテキストエンジニアリング"
+   ],
+   "keywords": [
+    "MCP",
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "はてなブックマーク",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 74
+   },
+   "id": "a19"
+  },
+  {
+   "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+   "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+   "kind": "tech",
+   "date": "2026-12-14",
+   "fields": [
+    "dev",
+    "cloud"
+   ],
+   "summary": "誰もいない週末にCIがLLMを呼び続け、月曜の朝には約15万円の料金が発生していたという失敗談。原因と対策をまとめている。",
+   "point": "LLMを組み込んだ自動処理は、ループや再試行で費用が急増しやすい。",
+   "terms": [
+    "CI/CD",
+    "FinOps",
+    "トークン"
+   ],
+   "keywords": [
+    "AI料金"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "Zenn",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a20"
+  },
+  {
+   "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+   "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+   "kind": "tech",
+   "date": "2026-12-13",
+   "fields": [
+    "dev",
+    "cloud"
+   ],
+   "summary": "AIで作ったアプリで、URLの番号を書き換えるだけで他人の情報が見えてしまった事例を受け、情報漏えいの多くが「認可」の書き忘れから起きると指摘。AzureやAWSの機能に任せれば防げるかを調べている。",
+   "point": "ログイン(認証)とアクセス権の確認(認可)は別物で、クラウドの仕組みだけでは補えない部分がある。",
+   "terms": [
+    "IAM",
+    "IdP"
+   ],
+   "keywords": [
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "Zenn",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 38
+   },
+   "id": "a21"
+  },
+  {
+   "title": "AIシステム狙う攻撃試行が約9倍に、エージェントが13分弱で侵入か AWS調査",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121100007/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "ai",
+    "sec"
+   ],
+   "summary": "AWSの調査で、インターネットに公開されたAIシステムへの攻撃の試みが約9倍に増え、AI以外のシステムへの攻撃を上回る勢いで伸びていることが分かった。攻撃側のエージェントが13分弱で侵入した可能性がある事例も示された。",
+   "point": "AIの導入が進むほど、AIの基盤や接続先そのものが狙われるようになっている。",
+   "se": "社内で公開しているAIのエンドポイントや推論サーバを洗い出し、認証の有無と公開範囲を確認する。",
+   "terms": [
+    "AIエージェント",
+    "推論(インファレンス)"
+   ],
+   "keywords": [
+    "AIエージェント",
+    "AWS"
+   ],
+   "also": [],
+   "impact": 17,
+   "source": "日経クロステック",
+   "score": 32,
+   "importance": 2,
+   "parts": {
+    "impact": 17,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a22"
+  },
+  {
+   "title": "AI時代の開発生産性ダッシュボードを作ってみた - カミナシ エンジニアブログ",
+   "url": "https://kaminashi-developer.hatenablog.jp/entry/ai-productivity-dashboard",
+   "kind": "tech",
+   "date": "2026-12-14",
+   "fields": [
+    "dev",
+    "ai"
+   ],
+   "summary": "AIの普及で従来のチーム生産性の指標が使いにくくなったとして、AI時代に合わせた開発生産性ダッシュボードを作った事例。",
+   "point": "AI導入の効果を測る指標づくりは、多くの開発組織が直面している課題。",
+   "terms": [
+    "DevOps",
+    "AIコーディングアシスタント"
+   ],
+   "keywords": [
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "はてなブックマーク",
+   "score": 31,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 75
+   },
+   "id": "a23"
+  },
+  {
+   "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+   "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud",
+    "ai"
+   ],
+   "summary": "Grafana Labsが、監視・オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11y-1 Flash」を公開した。手元(ローカル)で動かし、インシデント調査の支援などに使えるという。",
+   "point": "監視データを外部に出さずにAIで分析したい運用現場の要望に応える動き。",
+   "terms": [
+    "オープンウェイトモデル",
+    "オブザーバビリティ"
+   ],
+   "keywords": [
+    "IT運用",
+    "LLM"
+   ],
+   "also": [],
+   "impact": 15,
+   "source": "Publickey",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 9
+   },
+   "id": "a24"
+  },
+  {
+   "title": "AI時代の最低限セキュリティ",
+   "url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
+   "kind": "tech",
+   "date": "2026-12-11",
+   "fields": [
+    "dev",
+    "sec"
+   ],
+   "summary": "AIで作ったbotを動かす人が増えていることを受け、botサーバーで最低限やっておくべきセキュリティ対策をまとめた記事。筆者は専門家ではないとした上で、基本的な対策を紹介している。",
+   "point": "AIで誰でもサーバーを立てられるようになり、基本対策の抜けが目立ちやすくなっている。",
+   "terms": [
+    "ゼロトラスト"
+   ],
+   "keywords": [
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "Qiita",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 113
+   },
+   "id": "a25"
+  },
+  {
+   "title": "【異変】マンション地下に突如『データセンター』 水道水が45℃超！？熱された床で園児汗だく…排熱めぐりトラブル多発 熱風で商品破損の酒店は怒り AI需要で各地に建設も追いつかぬ法整備 | TBS NEWS DIG",
+   "url": "https://newsdig.tbs.co.jp/articles/-/3150776",
+   "kind": "tech",
+   "date": "2026-12-12",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "マンションの地下などに設置されたデータセンターの排熱をめぐり、水道水の温度上昇や床の発熱、熱風による商品の破損といった近隣とのトラブルが起きていると報じたニュース。AI需要で建設が進む一方、法整備が追いついていないとしている。",
+   "point": "データセンターの立地や排熱は、AIインフラ拡大の社会的な制約として注目されている。",
+   "terms": [
+    "ワット・ビット連携"
+   ],
+   "keywords": [
+    "データセンター"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "はてなブックマーク",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 164
+   },
+   "id": "a26"
+  },
+  {
+   "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+   "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "AWS、Microsoft Azure、Google Cloudが、それぞれNATOの制限付き機密情報を扱う承認を得たと相次いで発表した。AWSは2026年9月に取得していた。",
+   "point": "防衛や公共の機密領域でもパブリッククラウドが選択肢になる流れが進んでいる。",
+   "terms": [
+    "責任共有モデル",
+    "ソブリンAI"
+   ],
+   "keywords": [
+    "クラウド",
+    "公共システム"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "Publickey",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a27"
+  },
+  {
+   "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "career",
+    "ai"
+   ],
+   "summary": "スペインの大学などの研究者が米国の雇用データを分析し、生成AIの影響を受けやすい職種ではChatGPT公開後に初任給が約11%下がり、転職も減って賃金交渉で企業側が有利になったと報告した。",
+   "point": "AIの影響が若手や入口の仕事から先に表れているという見方を裏付けるデータの1つ。",
+   "terms": [
+    "生成AI"
+   ],
+   "keywords": [
+    "キャリア",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "ITmedia NEWS",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 31
+   },
+   "id": "a28"
+  },
+  {
+   "title": "JTBが「SSIDが乱立」「無線LANがそもそも使えない」問題を解消 オフィス移転で何を変えた？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news022.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "複数の事業会社を再統合したJTBで、各社が別々に運用していたネットワークが残り、SSIDの乱立で無線LANが使いにくくなっていた。東京・大阪のオフィス移転を機に、ネットワークの設計と運用を見直した事例。",
+   "point": "組織統合のあとに残る「インフラの継ぎはぎ」は多くの企業に共通する課題。",
+   "terms": [
+    "ゼロトラスト"
+   ],
+   "keywords": [
+    "ネットワーク"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "@IT",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a29"
+  },
+  {
+   "title": "AI検索対策（AIO）入門、AIに引用・参照されるための4施策",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03849/120400001/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "biz",
+    "ai"
+   ],
+   "summary": "AIによる検索・回答の中で自社の情報が引用・参照されるようにするAI検索対策(AIO)について、検索サービスの変遷と4つの主要施策、効果測定の方法を解説する連載の第1回。",
+   "point": "情報の探され方が検索エンジンからAIの回答へ移り、Webサイトの作り方にも影響している。",
+   "terms": [
+    "生成AI",
+    "LLM"
+   ],
+   "keywords": [
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "日経クロステック",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a30"
+  },
+  {
+   "title": "【西川和久の不定期コラム】 同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測",
+   "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html",
+   "kind": "tech",
+   "date": "2026-12-14",
+   "fields": [
+    "ai"
+   ],
+   "summary": "同じオープンウェイトモデル「Qwen4-35B-A3B」でも、推論エンジンによって速度に最大13倍の差が出たとして、5つの推論エンジンを実測したコラム。",
+   "point": "ローカルでLLMを動かす場合、モデル選びと同じくらい推論エンジンの選択が性能を左右する。",
+   "terms": [
+    "推論(インファレンス)",
+    "オープンウェイトモデル",
+    "量子化"
+   ],
+   "keywords": [
+    "LLM"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "はてなブックマーク",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 47
+   },
+   "id": "a31"
+  },
+  {
+   "title": "2026年、FDE（Forward Deployed Engineer）の求人が44倍に急伸 ITエンジニア14職種の年収相場は？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news021.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "career"
+   ],
+   "summary": "LAPRASがITエンジニア14職種の求人数と提示年収の推移を調べ、FDE(フォワードデプロイドエンジニア)の求人が約44倍に急伸したと発表した。推進・マネジメントやプラットフォーム・品質の領域で年収相場が高いことも示された。",
+   "point": "顧客の現場に入りAIを業務に組み込む職種の需要が急拡大している。",
+   "terms": [
+    "FDE(フォワードデプロイドエンジニア)"
+   ],
+   "keywords": [
+    "キャリア"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "@IT",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "id": "a32"
+  },
+  {
+   "title": "ドライバーの隣にIT人材、ヤマト運輸の理想は「現場と会話しサービス開発」",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01159/120100090/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "biz"
+   ],
+   "summary": "2026年にCIOに就任したヤマト運輸の幹部が、配達現場の経験をサービス・システム開発に生かし、デジタル部門の部員も現場に出て企画から導入までを速める方針を語った。",
+   "point": "現場とIT部門の距離を縮めることが、内製開発の速度を左右している。",
+   "terms": [
+    "内製化",
+    "DX"
+   ],
+   "keywords": [
+    "業務改革"
+   ],
+   "also": [],
+   "impact": 6,
+   "source": "日経クロステック",
+   "score": 21,
+   "importance": 2,
+   "parts": {
+    "impact": 6,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a33"
+  },
+  {
+   "title": "AIが性能を確かめながらCADを修正",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "FAIが構造設計向けAIエージェント「Φ-DesignAgent」を発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返して要件を満たす複数案を作り、編集できるCADデータとレポートを出力する。",
+   "point": "AIエージェントの活用がソフトウェア開発から製造業の設計業務へ広がっている。",
+   "terms": [
+    "AIエージェント"
+   ],
+   "keywords": [
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 6,
+   "source": "ITmedia AI+",
+   "score": 21,
+   "importance": 2,
+   "parts": {
+    "impact": 6,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a34"
+  },
+  {
+   "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "ai"
+   ],
+   "summary": "Anthropicは、180カ国のClaudeユーザー約49万人にAIでインタビューした調査結果を公開した。北米・欧州・東アジアでは「より安全なAI」が最多の要望だった一方、アフリカや中南米では料金引き下げなど利用しやすさの改善が首位だった。",
+   "point": "利用者の期待が地域で大きく異なり、AI企業の製品方針にも影響しうる。",
+   "terms": [
+    "生成AI"
+   ],
+   "keywords": [
+    "Claude"
+   ],
+   "also": [],
+   "impact": 5,
+   "source": "ITmedia NEWS",
+   "score": 20,
+   "importance": 2,
+   "parts": {
+    "impact": 5,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a35"
+  },
+  {
+   "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "biz",
+    "ai"
+   ],
+   "summary": "産業用ソフトウェアのAVEVAが事業戦略と産業用AIの構想を発表した。データ基盤CONNECTを軸に、日本では2027年に向けて食品やデータセンターなど新しい4領域に力を入れる。",
+   "point": "製造・プラント分野でデータ基盤とAIを組み合わせる提案が増えている。",
+   "terms": [
+    "データレイク"
+   ],
+   "keywords": [
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 5,
+   "source": "ITmedia AI+",
+   "score": 20,
+   "importance": 2,
+   "parts": {
+    "impact": 5,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a36"
+  },
+  {
+   "title": "ITエンジニアが成長できる企業調査を初実施、見えた「伸ばす」企業の共通点",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03830/120700002/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "career"
+   ],
+   "summary": "日経クロステックが初めて行った「ITエンジニアが成長できる企業調査」で、アクセンチュアが総合と個別3部門の全てで1位になった。上位企業の取り組みから、エンジニアを伸ばせる企業の条件を分析している。",
+   "point": "転職や社内制度の見直しを考える際の比較材料になる。",
+   "terms": [
+    "リスキリング"
+   ],
+   "keywords": [
+    "キャリア"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "日経クロステック",
+   "score": 18,
+   "importance": 1,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "id": "a37"
+  },
+  {
+   "title": "電力を確保しやすいデータセンターに処理を割り振る「ワット・ビット連携」",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400312/",
+   "kind": "news",
+   "date": "2026-12-14",
+   "fields": [
+    "cloud",
+    "biz"
+   ],
+   "summary": "電力と情報通信のインフラを一体で管理し、電力を確保しやすいデータセンターに処理を割り振る「ワット・ビット連携」を解説する用語記事。電力需要が急増するデータセンターと再生可能エネルギーの需給を調整し、効率的に運用することを目指す。",
+   "point": "AI需要でデータセンターの電力確保が大きな制約になっており、国の政策テーマにもなっている。",
+   "terms": [
+    "ワット・ビット連携"
+   ],
+   "keywords": [
+    "データセンター"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "日経クロステック",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a38"
+  },
+  {
+   "title": "Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に",
+   "url": "https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "dev"
+   ],
+   "summary": "Webサイトやアプリをボタン1つで単体アプリとしてインストールできるようにする「Web Install API」が、11月中旬リリースのChromeとEdge(Chromium系ブラウザ)で使えるようになった。",
+   "point": "これまで分かりにくかったWebアプリのインストールを、サイト側から案内しやすくなる。",
+   "terms": [
+    "PWA"
+   ],
+   "keywords": [
+    "Web技術"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "Publickey",
+   "score": 12,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "id": "a39"
+  },
+  {
+   "title": "PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
+   "url": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+   "kind": "tech",
+   "date": "2026-12-11",
+   "fields": [
+    "dev",
+    "sec"
+   ],
+   "summary": "量子コンピューターの実現を待たずに前倒しされている耐量子暗号(PQC)への移行について、具体的に何をどう対応すべきか、懸念点を含めて解説した記事。暗号を自前で持たない構成についても論じている。",
+   "point": "暗号の移行は時間がかかるため、早めの棚卸しが必要とされている。",
+   "terms": [
+    "耐量子暗号(PQC)",
+    "電子証明書と認証局(CA)"
+   ],
+   "keywords": [
+    "暗号"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "はてなブックマーク",
+   "score": 12,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 46
+   },
+   "id": "a40"
+  }
+ ],
+ "keywords": [
+  {
+   "k": "生成AI",
+   "n": 8
+  },
+  {
+   "k": "AIコーディング",
+   "n": 6
+  },
+  {
+   "k": "AIエージェント",
+   "n": 6
+  },
+  {
+   "k": "Claude",
+   "n": 5
+  },
+  {
+   "k": "キャリア",
+   "n": 5
+  },
+  {
+   "k": "IT運用",
+   "n": 3
+  },
+  {
+   "k": "AIガバナンス",
+   "n": 3
+  },
+  {
+   "k": "OpenAI",
+   "n": 2
+  },
+  {
+   "k": "AI料金",
+   "n": 2
+  },
+  {
+   "k": "AWS",
+   "n": 2
+  },
+  {
+   "k": "LLM",
+   "n": 2
+  },
+  {
+   "k": "ネットワーク",
+   "n": 2
+  },
+  {
+   "k": "データセンター",
+   "n": 2
+  },
+  {
+   "k": "Azure",
+   "n": 1
+  },
+  {
+   "k": "システム障害",
+   "n": 1
+  }
+ ],
+ "sources": [
+  {
+   "name": "ITmedia NEWS",
+   "ok": true
+  },
+  {
+   "name": "ITmedia AI+",
+   "ok": true
+  },
+  {
+   "name": "@IT",
+   "ok": true
+  },
+  {
+   "name": "日経クロステック",
+   "ok": false
+  },
+  {
+   "name": "Publickey",
+   "ok": true
+  },
+  {
+   "name": "Qiita",
+   "ok": true
+  },
+  {
+   "name": "Zenn",
+   "ok": true
+  },
+  {
+   "name": "はてなブックマーク",
+   "ok": true
+  },
+  {
+   "name": "DevelopersIO",
+   "ok": true
+  }
+ ]
+}
