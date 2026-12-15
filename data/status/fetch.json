@@ -1,7 +1,7 @@
 {
- "at": "2026-12-14T17:59",
- "new_items": 80,
- "inbox": 656,
+ "at": "2026-12-15T14:13",
+ "new_items": 94,
+ "inbox": 610,
  "sources": [
   {
    "name": "ITmedia NEWS",
@@ -26,7 +26,7 @@
   {
    "name": "Publickey",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Qiita",
@@ -36,12 +36,12 @@
   {
    "name": "Zenn",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "はてなブックマーク",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "DevelopersIO",
