@@ -1,0 +1,1735 @@
+{
+ "date": "2026-12-17",
+ "created_at": "2026-12-17T06:33",
+ "period": "12/15〜12/17",
+ "brief": [
+  "AIがPCを操作する機能の発表が相次ぎ、個人向けエージェントの競争が激化した。",
+  "AI社員の統制や検証の仕組みづくりが、導入の次の課題として浮かび上がった。",
+  "下請け構造の変化や案件減少への不安など、SIer業界の転換を示す話題が目立った。"
+ ],
+ "must": [
+  {
+   "id": "a1",
+   "reasons": [
+    "impact",
+    "multi",
+    "ongoing",
+    "interest"
+   ],
+   "se": "AIエージェントを業務に入れる際は、権限、品質の確認方法、コストの上限を誰が管理するかを設計段階で決める。NECの外販の動きは競合・協業の両面で注目しておく。"
+  },
+  {
+   "id": "a2",
+   "reasons": [
+    "impact",
+    "multi",
+    "buzz",
+    "ongoing",
+    "interest"
+   ],
+   "se": "社内でAIによるPC操作を試す場合は、操作できる範囲や記録の取り方を先に決め、機密情報の画面を扱う際の扱いを確認する。"
+  },
+  {
+   "id": "a3",
+   "reasons": [
+    "impact",
+    "buzz",
+    "ongoing",
+    "interest"
+   ],
+   "se": "案件の動向に敏感になり、AI活用や上流工程など、需要が落ちにくい領域へのスキルの広げ方を考えておく。"
+  },
+  {
+   "id": "a4",
+   "reasons": [
+    "impact",
+    "multi",
+    "ongoing",
+    "interest"
+   ],
+   "se": "HCP Terraformを使う案件では、同社の案内に沿って認証情報の再発行や監査ログの確認を行う。SaaSが止まってもローカル実行などで変更できる手順を用意しておく。"
+  },
+  {
+   "id": "a9",
+   "reasons": [
+    "impact",
+    "multi",
+    "ongoing"
+   ],
+   "se": "担当システムのPHPとOSのバージョンを棚卸しし、サポート期限と更新計画を顧客に示す。更新時は非互換の洗い出しと回帰テストを計画に入れる。"
+  }
+ ],
+ "items": [
+  {
+   "title": "NECの「AI社員」、4カ月で約200体に AI自律型組織をどう統制している？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "NECはAIだけが在籍する部署の「AI社員」が約200体に増え、人が監督するセンターの運用を始めた。週次レポート作成を約40時間から0.5時間に短縮した一方、1体ずつ人が確認し続けるのは難しくなった。来春には1000体規模を見込み、仕組みの外販も目指す。",
+   "point": "大手SIerがAIエージェントの統制(権限・品質・コスト)を商品化しようとしており、次の提案テーマになりうる。",
+   "se": "AIエージェントを業務に入れる際は、権限、品質の確認方法、コストの上限を誰が管理するかを設計段階で決める。NECの外販の動きは競合・協業の両面で注目しておく。",
+   "terms": [
+    "AIエージェント",
+    "AIガバナンス"
+   ],
+   "keywords": [
+    "AIエージェント",
+    "AIガバナンス"
+   ],
+   "also": [
+    "ITmedia AI+",
+    "はてなブックマーク"
+   ],
+   "impact": 25,
+   "source": "ITmedia AI+(ITmedia AI+・はてなブックマークも報道)",
+   "source_base": "ITmedia AI+",
+   "score": 65,
+   "importance": 4,
+   "parts": {
+    "impact": 25,
+    "multi": 25,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a1"
+  },
+  {
+   "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai"
+   ],
+   "summary": "OpenAIが、声や文字でMacをリアルタイムに操作できる「Skydive」を発表した。画面の映像と音声をモデルに直接入力し、スクリーンショット方式より最大26倍速く応答する。Pro向けなどから順次提供し、Windows版も予定している。",
+   "point": "AIによるPC操作が実用的な速さに近づき、事務作業の自動化の手段が変わる可能性がある。",
+   "se": "社内でAIによるPC操作を試す場合は、操作できる範囲や記録の取り方を先に決め、機密情報の画面を扱う際の扱いを確認する。",
+   "terms": [
+    "コンピューターユース",
+    "マルチモーダル"
+   ],
+   "keywords": [
+    "OpenAI",
+    "AIエージェント"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 20,
+   "source": "ITmedia NEWS(はてなブックマークも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 59,
+   "importance": 3,
+   "parts": {
+    "impact": 20,
+    "multi": 12,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 139
+   },
+   "id": "a2"
+  },
+  {
+   "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
+   "url": "https://anond.hatelabo.jp/20261215161418",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "career",
+    "biz"
+   ],
+   "summary": "SIerや受託開発を経験してきたエンジニアが、求人や案件の減少から、2008年の不況前夜に似た空気を感じると書いた匿名投稿。非常に多くの反響を集めた。",
+   "point": "実感ベースの声だが、AIによる開発効率化や景気への不安が業界で共有されていることを示す。",
+   "se": "案件の動向に敏感になり、AI活用や上流工程など、需要が落ちにくい領域へのスキルの広げ方を考えておく。",
+   "terms": [
+    "SIer",
+    "リスキリング"
+   ],
+   "keywords": [
+    "キャリア",
+    "IT市場"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "はてなブックマーク",
+   "score": 55,
+   "importance": 3,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 20,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 592
+   },
+   "id": "a3"
+  },
+  {
+   "title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+   "url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+   "kind": "news",
+   "date": "2026-12-17",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "12月8日から社内システムとクラウドサービスへの侵入の疑いで止まっていたHashiCorpの「HCP Terraform」が、調査と検証を終えて提供を再開した。配布しているソフトウェアにも問題はないとしている。",
+   "point": "IaCの中核ツールを提供する企業のSaaSが1週間以上止まり、インフラ変更の手段そのものが使えなくなるリスクが現実になった。",
+   "se": "HCP Terraformを使う案件では、同社の案内に沿って認証情報の再発行や監査ログの確認を行う。SaaSが止まってもローカル実行などで変更できる手順を用意しておく。",
+   "terms": [
+    "IaC",
+    "サプライチェーン攻撃"
+   ],
+   "keywords": [
+    "Terraform",
+    "システム障害"
+   ],
+   "also": [
+    "ITmedia NEWS"
+   ],
+   "impact": 27,
+   "source": "Publickey(ITmedia NEWSも報道)",
+   "source_base": "Publickey",
+   "score": 54,
+   "importance": 3,
+   "parts": {
+    "impact": 27,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a4"
+  },
+  {
+   "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "career"
+   ],
+   "summary": "プログラミング未経験の税理士がAIで記帳ツールを約1カ月で作ったが、稼働後に不具合が続き、7月だけで修正に約100時間を費やした。それでも手作業に戻らなかった理由と立て直しの過程を紹介している。",
+   "point": "作るのは簡単になっても、運用・保守の負担は残るという現実を示す具体例として大きな反響を集めた。",
+   "terms": [
+    "技術的負債",
+    "AIコーディングアシスタント"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "IT運用"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 15,
+   "source": "ITmedia NEWS(はてなブックマークも報道)",
+   "source_base": "ITmedia NEWS",
+   "score": 54,
+   "importance": 3,
+   "parts": {
+    "impact": 15,
+    "multi": 12,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 269
+   },
+   "id": "a5"
+  },
+  {
+   "title": "お名前.com レンタルサーバーが全停止 Webサイト表示やSSHが利用不能に",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news067.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "cloud",
+    "sec"
+   ],
+   "summary": "GMOインターネットが不正アクセスの可能性を検知し、「お名前.com レンタルサーバー」や「ConoHa WING」の全サーバーを停止した。新たに作った環境にデータを戻して順次再開しているが、遅れや説明不足に利用者の不満が出ている。",
+   "point": "国内大手のレンタルサーバーが長期停止し、中小企業のWebサイトやメールの運用に広く影響した。",
+   "se": "顧客のサイトやメールをレンタルサーバーに置いている場合、停止時の連絡体制と移行先・バックアップの有無を確認しておく。",
+   "terms": [
+    "DR(災害対策)",
+    "RPOとRTO"
+   ],
+   "keywords": [
+    "システム障害",
+    "レンタルサーバー"
+   ],
+   "also": [
+    "ITmedia NEWS"
+   ],
+   "impact": 26,
+   "source": "@IT(ITmedia NEWSも報道)",
+   "source_base": "@IT",
+   "score": 53,
+   "importance": 3,
+   "parts": {
+    "impact": 26,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a6"
+  },
+  {
+   "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+   "url": "https://type.jp/et/feature/32323/",
+   "kind": "tech",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "career"
+   ],
+   "summary": "Rubyの作者まつもとゆきひろ氏が、コードを書かずレビューもAIに任せて開発している理由を語るインタビュー。自らを開発の流れから外した考えを説明している。",
+   "point": "言語の作者自身がAI中心の開発に移ったことは、開発スタイルの変化を象徴する出来事として大きな反響を呼んだ。",
+   "terms": [
+    "AIコーディングアシスタント",
+    "コードレビュー"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "キャリア"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "はてなブックマーク",
+   "score": 53,
+   "importance": 3,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 20,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 400
+   },
+   "id": "a7"
+  },
+  {
+   "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai"
+   ],
+   "summary": "Googleが既存のエージェント機能を再編し、個人向けの「Geminiエージェント」を無料公開した(日本はまだ)。GmailやGoogleカレンダーとの連携を強みに、先回りで作業をこなす。",
+   "point": "MetaのMuse、OpenAIのSkydiveと並び、個人向けAIエージェントの競争が年末に集中している。",
+   "terms": [
+    "AIエージェント"
+   ],
+   "keywords": [
+    "Google",
+    "AIエージェント"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 16,
+   "source": "ITmedia AI+(はてなブックマークも報道)",
+   "source_base": "ITmedia AI+",
+   "score": 49,
+   "importance": 3,
+   "parts": {
+    "impact": 16,
+    "multi": 12,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 51
+   },
+   "id": "a8"
+  },
+  {
+   "title": "「PHP 8.2」サポート終了での“安易な更新”が障害を招く――移行前に確認すべき3つのこと",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news040.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "dev"
+   ],
+   "summary": "PHP 8.2のサポート終了を前に、単にバージョンを上げるだけでは障害につながると注意を促す記事。長く運用しているシステムほど現状や影響範囲を把握しにくく、移行前に確認すべき点を整理している。別の調査では、攻撃の相談を受けた企業の77%がOSとPHPの両方でサポート切れだったという。",
+   "point": "サポート切れのまま放置されたPHPは攻撃の入り口になりやすく、業務システムでも多く残っている。",
+   "se": "担当システムのPHPとOSのバージョンを棚卸しし、サポート期限と更新計画を顧客に示す。更新時は非互換の洗い出しと回帰テストを計画に入れる。",
+   "terms": [
+    "EOL(サポート終了)",
+    "技術的負債"
+   ],
+   "keywords": [
+    "EOL",
+    "レガシー刷新"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 26,
+   "source": "@IT(はてなブックマークも報道)",
+   "source_base": "@IT",
+   "score": 48,
+   "importance": 3,
+   "parts": {
+    "impact": 26,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "id": "a9"
+  },
+  {
+   "title": "AIで若手の雇用が「19％減」 DeNAデザイン責任者が語る、生き残る人の条件",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "career",
+    "ai"
+   ],
+   "summary": "社員のAI活用度を5段階で評価する指標を導入したDeNAのデザイン部門トップが、AIが実務を担うほど若手が学ぶ機会が減る問題を語る。AIの出力を見抜く思考の量や体験の重視を育成の軸に挙げている。",
+   "point": "若手の雇用や育成の機会がAIで減るという懸念が、具体的な数字とともに語られ始めている。",
+   "terms": [
+    "リスキリング",
+    "生成AI"
+   ],
+   "keywords": [
+    "キャリア",
+    "生成AI"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 16,
+   "source": "ITmedia AI+(はてなブックマークも報道)",
+   "source_base": "ITmedia AI+",
+   "score": 43,
+   "importance": 3,
+   "parts": {
+    "impact": 16,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 16
+   },
+   "id": "a10"
+  },
+  {
+   "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai"
+   ],
+   "summary": "Googleが判断に特化したAIモデル「Gemini Decision 2」を発表した。テキスト・画像・動画に対応し、入力100万トークンあたり0.1ドルの料金を据え置いたまま精度を上げ、処理時間を約4割縮めた。",
+   "point": "分類や判定のような大量処理向けの安価なモデルが充実し、用途ごとにモデルを使い分ける設計が一般的になりつつある。",
+   "terms": [
+    "LLM",
+    "トークン"
+   ],
+   "keywords": [
+    "Google",
+    "AI料金"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 14,
+   "source": "ITmedia AI+(はてなブックマークも報道)",
+   "source_base": "ITmedia AI+",
+   "score": 41,
+   "importance": 3,
+   "parts": {
+    "impact": 14,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a11"
+  },
+  {
+   "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話 - Speee DEVELOPER BLOG",
+   "url": "https://tech.speee.jp/entry/rethink-the-question",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "AIに解決策を求めるほど要件が膨らんでいったという経験から、答えより問いの立て方が重要だと述べる記事。",
+   "point": "AIはもっともらしい答えを返すため、何を解くかを決める要件定義の力がより問われる。",
+   "terms": [
+    "要件定義",
+    "生成AI"
+   ],
+   "keywords": [
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 14,
+   "source": "はてなブックマーク",
+   "score": 41,
+   "importance": 3,
+   "parts": {
+    "impact": 14,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 114
+   },
+   "id": "a12"
+  },
+  {
+   "title": "AI時代のコードレビューで大切にしたいこと - iimon TECH BLOG",
+   "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "dev",
+    "ai"
+   ],
+   "summary": "開発の大半をAIが担うチームで、レビューの違和感が消える、ありそうで存在しないものが紛れる、テストが実装をなぞるといった落とし穴を挙げ、AI時代のレビューで大切なことをまとめている。",
+   "point": "AIが書いたコードは見た目が整っているぶん、レビューで見るべき観点が変わる。",
+   "terms": [
+    "コードレビュー",
+    "ハルシネーション"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "テスト"
+   ],
+   "also": [],
+   "impact": 14,
+   "source": "はてなブックマーク",
+   "score": 41,
+   "importance": 3,
+   "parts": {
+    "impact": 14,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 109
+   },
+   "id": "a13"
+  },
+  {
+   "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+   "url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+   "kind": "news",
+   "date": "2026-12-17",
+   "fields": [
+    "dev"
+   ],
+   "summary": "GitHubが、プルリクエストに画像・図・グラフなどを添付できる「Pull request artifacts」をパブリックプレビューで公開した。変更内容を視覚的に伝えやすくする狙い。",
+   "point": "AIエージェントが作るPRが増え、人が短時間で変更の意図をつかむための工夫が求められている流れの一つ。",
+   "terms": [
+    "コードレビュー",
+    "CI/CD"
+   ],
+   "keywords": [
+    "GitHub",
+    "AIコーディング"
+   ],
+   "also": [
+    "はてなブックマーク"
+   ],
+   "impact": 18,
+   "source": "Publickey(はてなブックマークも報道)",
+   "source_base": "Publickey",
+   "score": 40,
+   "importance": 3,
+   "parts": {
+    "impact": 18,
+    "multi": 12,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "id": "a14"
+  },
+  {
+   "title": "AI駆動開発で最も希少な資源は“人の注意力” 数億行のWindows/Azureコード移行の裏側をMicrosoftが明かす",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news047.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "Microsoftが、AIエージェントでWindowsやAzureなどの大規模コードを移行・モダナイズした取り組みを紹介した。生成は容易になったが、数億行の変更を信頼できるか確かめることが課題となり、静的解析・テスト・形式検証を組み合わせているという。",
+   "point": "AI時代のボトルネックは書く速さではなく、人がどこに注意を向けて検証するかに移っている。",
+   "se": "レガシー刷新でAIを使う計画では、生成より検証(テスト・静的解析・差分レビュー)の工数と仕組みを先に見積もる。",
+   "terms": [
+    "静的解析",
+    "形式検証",
+    "レガシーマイグレーション"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "レガシー刷新"
+   ],
+   "also": [],
+   "impact": 24,
+   "source": "@IT",
+   "score": 39,
+   "importance": 2,
+   "parts": {
+    "impact": 24,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a15"
+  },
+  {
+   "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
+   "url": "https://www.cannorin.net/blog/2026-12-16-lean",
+   "kind": "tech",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "LLMに定理証明支援系Leanのコードを書かせれば正しさを保証できる、という風潮に疑問を投げかける記事と、それに応答する記事が話題になった。仕様の意図をLeanで正しく表せているかを人が確かめる難しさが論点になっている。",
+   "point": "形式検証への期待が高まる一方で、仕様の書き方自体が新たな難所になることを示す議論。",
+   "terms": [
+    "形式検証",
+    "定理証明支援系(Lean)"
+   ],
+   "keywords": [
+    "形式検証"
+   ],
+   "also": [
+    "Qiita"
+   ],
+   "impact": 10,
+   "source": "はてなブックマーク(Qiitaも報道)",
+   "source_base": "はてなブックマーク",
+   "score": 39,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 12,
+    "buzz": 12,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 286
+   },
+   "id": "a16"
+  },
+  {
+   "title": "Windows 11、ついにレガシーBIOS対応終了 古いPCは注意",
+   "url": "https://ascii.jp/elem/000/004/460/4460858/",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "dev",
+    "cloud"
+   ],
+   "summary": "Microsoftは次期Windows 11とWindows ServerでレガシーBIOSへの対応を終えると発表した。UEFIで起動するPCや仮想マシンでなければ新しいWindowsを入れられなくなる。",
+   "point": "古い物理サーバーや、BIOS方式で作った仮想マシンを使い続けている環境は更新計画に影響が出る。",
+   "se": "顧客環境のサーバーや仮想マシンの起動方式を確認し、BIOS方式のものはUEFIへの切り替えや更新時期を計画に入れる。",
+   "terms": [
+    "UEFI",
+    "EOL(サポート終了)"
+   ],
+   "keywords": [
+    "Windows",
+    "EOL"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "はてなブックマーク",
+   "score": 39,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 104
+   },
+   "id": "a17"
+  },
+  {
+   "title": "安く速くなるはずのAI開発 なぜ、見積もりが「昨年と変わらない」のか？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "AIで開発は安く速くなるはずなのに、見積もりや納期が変わらないのはなぜかを考える連載。企画から運用まで外部に丸投げしてきた構図が、AI前提の時代に通用しなくなる理由を論じている。",
+   "point": "発注側がAIによるコスト減を期待し始めており、SIerの見積もりの根拠が問われる局面に入っている。",
+   "se": "見積もりでAI活用による効率化をどう反映したかを説明できるようにしておく。発注側の期待と実際の工数の差を埋める材料を用意する。",
+   "terms": [
+    "SIer",
+    "内製化"
+   ],
+   "keywords": [
+    "SIer",
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "ITmedia AI+",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a18"
+  },
+  {
+   "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想",
+   "url": "https://www.publickey1.jp/blog/26/202964000itr.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "biz",
+    "cloud"
+   ],
+   "summary": "ITRの予測によると、国内のソフトウェア・クラウドサービス市場は2024年の約3兆6900億円から、2029年には約6兆4000億円に拡大する見込み。特に基幹業務アプリケーション市場の高い成長を見込んでいる。",
+   "point": "基幹業務のクラウド化や刷新の需要が続くことを示す数字で、業務システム寄りのSEには追い風。",
+   "se": "基幹業務アプリの刷新やSaaS移行は今後も案件が続く見込みなので、ERPや業務SaaSの知識を深めておくと強みになる。",
+   "terms": [
+    "SaaS",
+    "レガシーマイグレーション"
+   ],
+   "keywords": [
+    "レガシー刷新",
+    "クラウド市場"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "Publickey",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a19"
+  },
+  {
+   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "テックタッチが、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIのないWebシステムでも改修せずに入力から添付までを自動で実行できるという。",
+   "point": "APIのない既存の業務システムは多く、改修せずにAIとつなぐ手段は需要が大きい。",
+   "se": "APIがないレガシーシステムとAIの連携を求められたら、RPA・画面操作型エージェント・API新設を、保守性とコストで比較して提案する。",
+   "terms": [
+    "コンピューターユース",
+    "API"
+   ],
+   "keywords": [
+    "AIエージェント",
+    "レガシー刷新"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "ITmedia AI+",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a20"
+  },
+  {
+   "title": "カゴヤのデータセンターで停電、非常用電源起動せず 復旧困難なデータも",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00598/011300394/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "cloud"
+   ],
+   "summary": "カゴヤ・ジャパンのデータセンターで停電が起き、非常用電源が起動せず、復旧が難しいデータも出たと伝える。今週のシステムトラブルとしてまとめられている。",
+   "point": "非常用電源があっても動かないことがあり、単一のデータセンターに頼る構成の弱さが改めて示された。",
+   "se": "顧客システムのバックアップが別の拠点にあるか、復旧目標(RPO/RTO)が実際に満たせるかを点検する。",
+   "terms": [
+    "DR(災害対策)",
+    "RPOとRTO"
+   ],
+   "keywords": [
+    "データセンター",
+    "システム障害"
+   ],
+   "also": [],
+   "impact": 22,
+   "source": "日経クロステック",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 22,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a21"
+  },
+  {
+   "title": "やっぱり近年のAIバブルはIT業界の中だけで起きていて、その他の業界で流行っている気がしない。医療、銀行、役所の事務作業がAIに置き換わる未来が1ミリも感じられないし、変えたいとも思ってないと思う。銀行は経営が苦しいから少しは考えるかも。→「割とリアルなやり取りやな。」",
+   "url": "https://posfie.com/@mumimushunyu/p/MQq8S0N",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "近年のAIブームはIT業界の中だけで起きていて、医療・銀行・役所の事務作業が置き換わる気がしない、という投稿をめぐるやり取りのまとめ。",
+   "point": "IT業界の熱気と他業界の受け止めの差を示す声で、提案時に顧客の温度感を知る参考になる。",
+   "terms": [
+    "生成AI",
+    "DX"
+   ],
+   "keywords": [
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "はてなブックマーク",
+   "score": 37,
+   "importance": 2,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 12,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 232
+   },
+   "id": "a22"
+  },
+  {
+   "title": "AIガバナンスを整備している企業は4割止まり Gartner調査で判明した「最大の障壁」",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "Gartnerの調査で、業務でAIを使う組織は92%に上る一方、正式なAIガバナンスの枠組みを整えた組織は41%にとどまった。最大の障壁として44%が技術以外の要素を挙げた。",
+   "point": "利用の広がりに統制が追いついていない。障壁が技術以外という点は、ルール作りや体制づくりの支援に需要があることを示す。",
+   "se": "顧客のAI導入を支援するときは、利用ルール・責任者・記録の取り方といったガバナンスの整備を提案に含めると差別化しやすい。",
+   "terms": [
+    "AIガバナンス",
+    "生成AI"
+   ],
+   "keywords": [
+    "AIガバナンス",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "ITmedia AI+",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a23"
+  },
+  {
+   "title": "アクセンチュアが指摘する「既存業務のAI化」の限界 業務をどう“作り直す”？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "アクセンチュアは、既存の業務の進め方のままAIを入れても成果は出ず、業務そのものを作り直す必要があると説く。AI活用の先で企業が向き合う課題を整理している。",
+   "point": "AI導入がツール導入から業務改革(BPR)の段階に移っていることを示す。",
+   "se": "AI案件の提案では、既存手順の自動化だけでなく、業務フロー自体の見直しを選択肢として示すと価値が伝わりやすい。",
+   "terms": [
+    "DX",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "業務改革",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "ITmedia AI+",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a24"
+  },
+  {
+   "title": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news030.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "career"
+   ],
+   "summary": "サイバーエージェントが開発者に月3万円のAI手当を出して1年。Claude CodeやCodexの利用が急増し、開発におけるAIツールの主役と役割が変わったという。",
+   "point": "補完型ツールからエージェント型ツールへの移行が、大手の社内データで裏付けられた。",
+   "se": "自社でAIツールを導入する際は、費用補助と利用状況の計測をセットにすると効果を説明しやすい。",
+   "terms": [
+    "AIコーディングアシスタント",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "AIコーディング",
+    "Claude"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "@IT",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a25"
+  },
+  {
+   "title": "なぜAIエージェントにはテストだけでは足りないのか？ AWSが「Lean 4」で18件の“隠れたバグ”を発見",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news033.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "AWSは、AIエージェント「Kiro」が自分の書いたコードをLean 4でモデル化し、定理を自動で証明する仕組みを公開した。26個の関数で70件の性質を証明し、単体テストでは見つけにくい18件のバグを見つけた。",
+   "point": "AIが書いたコードの正しさを数学的に確かめる形式検証が、実務に近いところで使われ始めた。",
+   "se": "重要な計算ロジックではテストに加えて形式検証も選択肢になる。まずは仕組みと得意な範囲を押さえておく。",
+   "terms": [
+    "形式検証",
+    "定理証明支援系(Lean)"
+   ],
+   "keywords": [
+    "形式検証",
+    "AWS"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "@IT",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a26"
+  },
+  {
+   "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多 AIが下請け構造変える - 日本経済新聞",
+   "url": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+   "kind": "tech",
+   "date": "2026-12-16",
+   "fields": [
+    "biz"
+   ],
+   "summary": "IT業界では大手が好調な一方、倒産が過去最多となっている。人手不足と人余りが同時に起き、多重下請けで案件が広く行き渡る構造が成り立たなくなりつつあり、AIがその変化を後押ししていると報じた。",
+   "point": "下請け構造の変化は、SIerで働く人の働き方や所属先の選び方に直接響く。",
+   "se": "自分の立ち位置が下請け構造のどこにあるかを意識し、顧客に近い工程やAIを使った生産性向上で価値を出せるようにする。",
+   "terms": [
+    "多重下請け構造",
+    "SIer"
+   ],
+   "keywords": [
+    "SIer",
+    "IT市場"
+   ],
+   "also": [],
+   "impact": 24,
+   "source": "はてなブックマーク",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 24,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 90
+   },
+   "id": "a27"
+  },
+  {
+   "title": "Google、Gmailなどへの他社AIのアクセスを規制 指定の接続方法を義務化",
+   "url": "https://japan.cnet.com/article/35256400/",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "cloud"
+   ],
+   "summary": "Googleが、GmailやGoogleドライブなどへの他社AIのアクセスについて、自社が指定する接続方法の利用を義務づける。ChatGPTやClaudeの連携も、Google公式の窓口を経由する形になる。",
+   "point": "AIと業務データをつなぐ方法をプラットフォーム側が統制し始めた。",
+   "se": "Google Workspaceと他社AIを連携させている場合、接続方式の変更が必要か確認する。",
+   "terms": [
+    "MCP",
+    "API"
+   ],
+   "keywords": [
+    "Google",
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 20,
+   "source": "はてなブックマーク",
+   "score": 35,
+   "importance": 2,
+   "parts": {
+    "impact": 20,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 28
+   },
+   "id": "a28"
+  },
+  {
+   "title": "“脱Intel”でAWSコスト6割削減――「信長の野望 出陣」のGraviton4移行、その舞台裏",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news034.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "cloud"
+   ],
+   "summary": "コーエーテクモゲームスが「信長の野望 出陣」のインフラをAWSのArmベースCPU「Graviton4」に移行し、コストを約6割削減した事例。アクセス集中時の応答速度とコストの両立をどう実現したかを紹介している。",
+   "point": "Intel系からArm系インスタンスへの移行はクラウド費用削減の定番手段になりつつある。",
+   "terms": [
+    "Armサーバー(Graviton)",
+    "FinOps"
+   ],
+   "keywords": [
+    "AWS",
+    "クラウドコスト"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "@IT",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a29"
+  },
+  {
+   "title": "Cloudflareの主な機能を自社環境で実行できる「Cloudflare Everywhere」発表 | gihyo.jp",
+   "url": "https://gihyo.jp/article/2026/12/cloudflare-everywhere",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "cloud"
+   ],
+   "summary": "Cloudflareが、自社のネットワーク外、つまり顧客のデータセンターやプライベートクラウドで主要機能を動かせる新サービス「Cloudflare Everywhere」を発表した。",
+   "point": "データの置き場所に制約がある企業でも、CDNやセキュリティ機能を同じ仕組みで使える可能性が広がる。",
+   "terms": [
+    "CDN",
+    "ゼロトラスト"
+   ],
+   "keywords": [
+    "Cloudflare",
+    "ネットワーク"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "はてなブックマーク",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 16
+   },
+   "id": "a30"
+  },
+  {
+   "title": "Claudeをパートナー企業から日本円で導入可能に アンソロピック新プログラム",
+   "url": "https://www.watch.impress.co.jp/docs/news/2164692.html",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "Anthropicが、パートナー企業経由でClaudeを日本円で導入できる新しいプログラムを始めた。",
+   "point": "円建て・国内パートナー経由で契約できると、企業の調達手続きが進めやすくなる。",
+   "terms": [
+    "生成AI",
+    "LLM"
+   ],
+   "keywords": [
+    "Claude",
+    "AI料金"
+   ],
+   "also": [],
+   "impact": 18,
+   "source": "はてなブックマーク",
+   "score": 33,
+   "importance": 2,
+   "parts": {
+    "impact": 18,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 43
+   },
+   "id": "a31"
+  },
+  {
+   "title": "情報公開文書の黒塗りをAIが支援、伊賀市がオンプレミス型で業務効率化",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12228/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai",
+    "biz"
+   ],
+   "summary": "三重県伊賀市が、オンプレミス型のAIサーバーを導入し、情報公開請求の文書で個人情報などを黒塗りする作業をAIで支援している。",
+   "point": "機密データを外に出せない自治体で、オンプレミスのAIという選択肢が具体化している。",
+   "terms": [
+    "ソブリンAI",
+    "データマスキング"
+   ],
+   "keywords": [
+    "公共システム",
+    "生成AI"
+   ],
+   "also": [],
+   "impact": 16,
+   "source": "日経クロステック",
+   "score": 31,
+   "importance": 2,
+   "parts": {
+    "impact": 16,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a32"
+  },
+  {
+   "title": "「SAPへの“Excelバケツリレー”に年400～1200時間」を解消――京急電鉄は“脱Excel”をどう成し遂げたのか",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news026.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "biz"
+   ],
+   "summary": "京急電鉄が、取引先マスターの管理で年400〜1200時間かかっていたExcelでのSAPへの受け渡し作業を、基幹システムを大きく改修せずに解消した事例。",
+   "point": "基幹システムの周辺に残る手作業の改善は、業務システム寄りのSEにとって身近な提案テーマ。",
+   "terms": [
+    "ERP",
+    "DX"
+   ],
+   "keywords": [
+    "業務改革"
+   ],
+   "also": [],
+   "impact": 16,
+   "source": "@IT",
+   "score": 31,
+   "importance": 2,
+   "parts": {
+    "impact": 16,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a33"
+  },
+  {
+   "title": "セコムトラストシステムズのサーバー証明書の失効についてまとめてみた - piyolog",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/074637",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "sec",
+    "dev"
+   ],
+   "summary": "セコムトラストシステムズが、シリアル番号の生成に不備があったとして、発行したサーバー証明書の一部を12月19日に失効させると公表した。その経緯や影響をまとめた記事。",
+   "point": "失効までの期間が短く、対象の証明書を使うサイトは急いで再発行と入れ替えが必要になる。",
+   "se": "担当システムで同社の証明書を使っていないか確認し、対象なら19日までに再発行と差し替えを行う。証明書の一覧と期限を管理する仕組みも見直す。",
+   "terms": [
+    "証明書の失効",
+    "電子証明書と認証局(CA)"
+   ],
+   "keywords": [
+    "電子証明書"
+   ],
+   "also": [],
+   "impact": 24,
+   "source": "はてなブックマーク",
+   "score": 30,
+   "importance": 2,
+   "parts": {
+    "impact": 24,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 64
+   },
+   "id": "a34"
+  },
+  {
+   "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai"
+   ],
+   "summary": "Googleがデスクトップ版Geminiの新機能を発表した。Mac版のPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放し、Windows版には呼び出し用ショートカットなどを加えた。",
+   "point": "OpenAIのSkydiveなど、AIがPCを直接操作する機能の競争が一気に激しくなっている。",
+   "terms": [
+    "コンピューターユース",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "Google",
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 14,
+   "source": "ITmedia NEWS",
+   "score": 29,
+   "importance": 2,
+   "parts": {
+    "impact": 14,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 40
+   },
+   "id": "a35"
+  },
+  {
+   "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+   "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+   "kind": "tech",
+   "date": "2026-12-16",
+   "fields": [
+    "career"
+   ],
+   "summary": "生成AIで技術的な疑問の多くはAIで解決できるようになり、エンジニアの戦う場所がコードの中から組織の間に移りつつあると考察する記事。",
+   "point": "職種の境界がぼやける中で、調整や橋渡しの力が評価されるようになるという見方。",
+   "terms": [
+    "生成AI"
+   ],
+   "keywords": [
+    "キャリア"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "はてなブックマーク",
+   "score": 28,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 64
+   },
+   "id": "a36"
+  },
+  {
+   "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+   "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "dev",
+    "biz"
+   ],
+   "summary": "オープンなCPUアーキテクチャ「RISC-V」の命令セットが、ISO/IECの国際標準として正式に承認された。",
+   "point": "国際標準になったことで、公共調達や産業機器での採用を後押しする材料になる。",
+   "terms": [
+    "RISC-V"
+   ],
+   "keywords": [
+    "半導体"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "Publickey",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 4
+   },
+   "id": "a37"
+  },
+  {
+   "title": "「DeepSeek-V4.1-Flash」新バージョン登場 Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai"
+   ],
+   "summary": "DeepSeekがAIモデル「DeepSeek-V4.1-Flash」の新版の重みを、商用利用できるMITライセンスで公開した。Huawei製GPUも学習に使ったとされる。",
+   "point": "高性能なオープンウェイトモデルが中国から相次いで出ており、選択肢と同時に利用上の確認事項も増えている。",
+   "terms": [
+    "オープンウェイトモデル",
+    "再帰的自己改善(RSI)"
+   ],
+   "keywords": [
+    "LLM",
+    "オープンウェイト"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "ITmedia AI+",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a38"
+  },
+  {
+   "title": "Sakana AI、エージェントハーネス「Sakana Code」 オープンソースで公開、先着でクレジット10ドル分も無料提供",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai",
+    "dev"
+   ],
+   "summary": "Sakana AIが、オープンソースのコーディングエージェント「Sakana Code」を公開した。先着で利用クレジットも無料提供する。",
+   "point": "国産AI企業もコーディングエージェントの分野に参入し、選択肢が広がっている。",
+   "terms": [
+    "ハーネスエンジニアリング",
+    "AIエージェント"
+   ],
+   "keywords": [
+    "国産AI",
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "ITmedia AI+",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 11
+   },
+   "id": "a39"
+  },
+  {
+   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "ai"
+   ],
+   "summary": "OpenAIがChatGPTの「Chat」と業務向け「Work」を統合した。1つの会話で質問から資料作成、ブラウザ操作までできる。有料プランではCodexと利用枠を共通化する。",
+   "point": "利用枠の考え方が変わるため、業務で使う組織は使い方の見直しが必要になる。",
+   "terms": [
+    "AIエージェント"
+   ],
+   "keywords": [
+    "OpenAI",
+    "AI料金"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "ITmedia NEWS",
+   "score": 27,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "id": "a40"
+  },
+  {
+   "title": "技術テストは「AI使用可」が新常識 7割の企業が見直した“AI前提”エンジニア選考プロセスの実態",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news027.html",
+   "kind": "news",
+   "date": "2026-12-15",
+   "fields": [
+    "career"
+   ],
+   "summary": "レバテックの調査で、約7割の企業が生成AIの普及に合わせてエンジニアの選考プロセスを見直した。約9割は候補者のAI活用スキルが評価に影響すると答え、技術テストでAI使用を認める例が増えている。",
+   "point": "AIを使いこなす力が採用の評価軸として明確になってきた。",
+   "terms": [
+    "AIコーディングアシスタント"
+   ],
+   "keywords": [
+    "キャリア",
+    "AIコーディング"
+   ],
+   "also": [],
+   "impact": 15,
+   "source": "@IT",
+   "score": 25,
+   "importance": 2,
+   "parts": {
+    "impact": 15,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "id": "a41"
+  },
+  {
+   "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai"
+   ],
+   "summary": "AIスタートアップの研究者らが、7体のAIエージェントに実社会で会社を立ち上げ・運営させた実験の論文を発表した。1社あたりの支出は平均80万円弱で、利益を出せるかを検証している。",
+   "point": "AIエージェントの自律性がどこまで通用するかを、現実の市場で確かめた珍しい試み。",
+   "terms": [
+    "AIエージェント"
+   ],
+   "keywords": [
+    "AIエージェント"
+   ],
+   "also": [],
+   "impact": 8,
+   "source": "ITmedia NEWS",
+   "score": 23,
+   "importance": 2,
+   "parts": {
+    "impact": 8,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 5
+   },
+   "buzz": {
+    "hatena": 30
+   },
+   "id": "a42"
+  },
+  {
+   "title": "テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準 - Tabelog Tech Blog",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261215",
+   "kind": "tech",
+   "date": "2026-12-15",
+   "fields": [
+    "dev"
+   ],
+   "summary": "食べログのチームが、分岐カバレッジとミューテーションテストを組み合わせて、テストの完了基準を「条件付き100%」と定めた取り組みを紹介している。",
+   "point": "AIでテストを大量に書けるようになった今、どこまで書けば十分かを測る基準づくりが重要になっている。",
+   "terms": [
+    "ミューテーションテスト",
+    "テスト自動化"
+   ],
+   "keywords": [
+    "テスト"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "はてなブックマーク",
+   "score": 22,
+   "importance": 2,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 10,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 41
+   },
+   "id": "a43"
+  },
+  {
+   "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由 - レバテックLAB",
+   "url": "https://levtech.jp/media/detail_994/",
+   "kind": "tech",
+   "date": "2026-12-16",
+   "fields": [
+    "dev"
+   ],
+   "summary": "ミノ駆動氏が提唱する「目的駆動設計」を紹介する記事。AIに「SOLID原則で」と指示してもコードが良くならない理由と、目的から設計を考える重要性を説く。",
+   "point": "AIが実装を担う時代でも、何のための設計かを人が示す必要があるという主張。",
+   "terms": [
+    "ドメイン駆動設計",
+    "リファクタリング"
+   ],
+   "keywords": [
+    "設計"
+   ],
+   "also": [],
+   "impact": 12,
+   "source": "はてなブックマーク",
+   "score": 18,
+   "importance": 1,
+   "parts": {
+    "impact": 12,
+    "multi": 0,
+    "buzz": 6,
+    "ongoing": 0,
+    "interest": 0
+   },
+   "buzz": {
+    "hatena": 58
+   },
+   "id": "a44"
+  },
+  {
+   "title": "Excelの定型作業をCopilotで「スキル」に、別のブックで繰り返し使う",
+   "url": "https://xtech.nikkei.com/atcl/nxt/column/18/01787/121500235/",
+   "kind": "news",
+   "date": "2026-12-16",
+   "fields": [
+    "ai"
+   ],
+   "summary": "ExcelのCopilotで操作を記録して再利用できる「スキル」にする方法を紹介している。別の構造のブックでも呼び出せる点や、マクロとの違いを解説する。",
+   "point": "業務の定型作業をAIに任せる単位として「スキル」という考え方が、事務作業にも広がっている。",
+   "terms": [
+    "エージェントスキル"
+   ],
+   "keywords": [
+    "Copilot"
+   ],
+   "also": [],
+   "impact": 10,
+   "source": "日経クロステック",
+   "score": 15,
+   "importance": 1,
+   "parts": {
+    "impact": 10,
+    "multi": 0,
+    "buzz": 0,
+    "ongoing": 0,
+    "interest": 5
+   },
+   "id": "a45"
+  }
+ ],
+ "keywords": [
+  {
+   "k": "AIコーディング",
+   "n": 10
+  },
+  {
+   "k": "AIエージェント",
+   "n": 7
+  },
+  {
+   "k": "生成AI",
+   "n": 5
+  },
+  {
+   "k": "キャリア",
+   "n": 5
+  },
+  {
+   "k": "レガシー刷新",
+   "n": 4
+  },
+  {
+   "k": "Google",
+   "n": 4
+  },
+  {
+   "k": "システム障害",
+   "n": 3
+  },
+  {
+   "k": "AI料金",
+   "n": 3
+  },
+  {
+   "k": "AIガバナンス",
+   "n": 2
+  },
+  {
+   "k": "EOL",
+   "n": 2
+  },
+  {
+   "k": "AWS",
+   "n": 2
+  },
+  {
+   "k": "業務改革",
+   "n": 2
+  },
+  {
+   "k": "SIer",
+   "n": 2
+  },
+  {
+   "k": "Claude",
+   "n": 2
+  },
+  {
+   "k": "形式検証",
+   "n": 2
+  }
+ ],
+ "sources": [
+  {
+   "name": "ITmedia NEWS",
+   "ok": true
+  },
+  {
+   "name": "ITmedia AI+",
+   "ok": true
+  },
+  {
+   "name": "@IT",
+   "ok": true
+  },
+  {
+   "name": "日経クロステック",
+   "ok": true
+  },
+  {
+   "name": "Publickey",
+   "ok": true
+  },
+  {
+   "name": "Qiita",
+   "ok": true
+  },
+  {
+   "name": "Zenn",
+   "ok": true
+  },
+  {
+   "name": "はてなブックマーク",
+   "ok": true
+  },
+  {
+   "name": "DevelopersIO",
+   "ok": true
+  }
+ ]
+}
