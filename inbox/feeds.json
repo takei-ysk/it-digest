@@ -1,6 +1,166 @@
 {
-"updated": "2026-12-16T18:12",
+"updated": "2026-12-17T03:57",
 "items": [
+{
+"source": "Publickey",
+"title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+"url": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+"date": "2026-12-17T00:28",
+"summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
+"kind": "news",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "Publickey",
+"title": "HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと",
+"url": "https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html",
+"date": "2026-12-17T00:26",
+"summary": "IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi...",
+"kind": "news",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "The EU Digital Omnibus and the GDPR",
+"url": "https://dev.classmethod.jp/articles/Europes-attempt-to-stay-competitive-and-the-GDPR/",
+"date": "2026-12-16T23:44",
+"summary": "Expected changes to the mechanics of the GDPR for 2027",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "[レポート] AWS Network Firewall のプロキシで送信トラフィックを段階的に絞り込むビルダーセッション「Hands-on with the AWS Network Firewall proxy for secure egress」に参加してきました #SEC313 #AWSreInvent",
+"url": "https://dev.classmethod.jp/articles/reinvent2026-report-sec313/",
+"date": "2026-12-16T21:45",
+"summary": "re:Invent 2026 のビルダーセッションで、AWS Network Firewall を明示的なプロキシとして使い、プライベートなワークロードからのエグレストラフィックを制御する実践的な内容を体験しました。プロキシ経由とルート経由の通信を1つのポリシーで管理する方法をまとめます。",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "最新AIに『マインクラフト』を自力クリアさせる実験、“AIがこっそり攻略サイトを見た”ので打ち切りに。研究者が寝ようとした直後にズル - AUTOMATON",
+"url": "https://automaton-media.com/articles/newsjp/20261216-485361/",
+"date": "2026-12-16T21:10",
+"summary": "AIの評価機関であるVals AIは12月15日、OpenAIが発表したChatGPTの新機能「Skydive」に『マインクラフト』をプレイさせる実験をライブ配信で実施した。しかし、研究者が就寝しようとPCを離れた間に、AIがマップをカンニングをするというトラブルが発生。実験は急遽中断されることとなった。 SkydiveはOpenAIが12月14日に...",
+"kind": "tech",
+"hatena": 12,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表",
+"url": "https://japan.cnet.com/article/35256482/",
+"date": "2026-12-16T21:05",
+"summary": "別の社内試験では、Excelで報告書を作成するよう求められた研究用AIモデル「Model 2」の初期版が、インターネット上で公開されていた試験の模範解答と採点プログラムを入手した。模範解答の元データを使って報告書を作成し、自ら採点した後、ダウンロードしたファイルを削除した。こうした経緯は最終報告に記載しなかっ...",
+"kind": "tech",
+"hatena": 10,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "Software Factory のその先 - プロダクト開発を支える \"Open Kitchen\" へ",
+"url": "https://speakerdeck.com/izumin5210/beyond-the-software-factory-toward-an-open-kitchen",
+"date": "2026-12-16T21:03",
+"summary": "Web エンジニアが JavaScript で AI Agent を作る / JSConf JP 2025 sponsor session",
+"kind": "tech",
+"hatena": 10,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "Claude Code v2.1.348 の主要アップデート - フックへの attachments 追加と auto mode のプロンプト改善",
+"url": "https://dev.classmethod.jp/articles/20261216-cc-updates-v2-1-348/",
+"date": "2026-12-16T20:50",
+"summary": "Claude Code v2.1.348では、添付した画像のパスをフックで受け取れるようになり、auto modeではパイプや&&を含むコマンドもセッションの間許可できます。全104件の変更から注目の新機能と不具合修正、更新前に確認したい破壊的変更を整理し、フックのattachmentsを実際に試した結果も紹介します。",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "KDDIの5G“普及期”戦略 屋内・低遅延・AI",
+"url": "https://www.watch.impress.co.jp/docs/news/2165395.html",
+"date": "2026-12-16T20:00",
+"summary": "KDDIの5G“普及期”戦略 屋内・低遅延・AI",
+"kind": "tech",
+"hatena": 11,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "mise bootstrap services でローカルの常駐サービスを管理してみた",
+"url": "https://dev.classmethod.jp/articles/mise-bootstrap-services-privoxy/",
+"date": "2026-12-16T19:49",
+"summary": "brew services や各 CLI 側のデーモン管理をやめて mise に寄せたい方向けに、mise bootstrap services の使い方をまとめました。mise daemons との違いを整理しつつ、Privoxy で Snowflake 向け通信のみ SOCKS5 プロキシ経由にする具体例を紹介します。",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "日経クロステック",
+"title": "パーク24社長「攻撃者一枚上手だった」、今後は画像保存せずなりすまし防ぐ",
+"url": "https://xtech.nikkei.com/atcl/nxt/news/24/03510/",
+"date": "2026-12-16T19:30",
+"summary": "パーク24の西川光一社長が2026年12月16日、同社のカーシェアリングサービス「タイムズカー」Webシステムへの不正アクセス被害の状況を説明した。「個人情報漏洩を起こしてしまった事実、外部に流出してしまった点に責任を感じている」と陳謝した。",
+"kind": "news",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "AWS Control Tower のガバナンス対象のリージョンを追加してみた",
+"url": "https://dev.classmethod.jp/articles/myan-aws-ct-region-add-20261216/",
+"date": "2026-12-16T19:27",
+"summary": "AWS Control Tower（ランディングゾーン 4.0）のガバナンス対象のリージョンに、カナダ（ca-central-1）を追加してみました。ランディングゾーンを更新した後に OU を再登録し、メンバーアカウントの追加したリージョンで AWS Config の記録が始まるかを確認しています。",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "AIエージェント時代を生き延びるために自分がやっていること - 渋谷駅前で働くデータサイエンティストのブログ",
+"url": "https://tjo.hatenablog.com/entry/2026/12/16/180000",
+"date": "2026-12-16T19:09",
+"summary": "今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は...",
+"kind": "tech",
+"hatena": 22,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+"url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+"date": "2026-12-16T18:47",
+"summary": "こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思...",
+"kind": "tech",
+"hatena": 64,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される",
+"url": "https://gigazine.net/news/20261216-hotd0g-ios/",
+"date": "2026-12-16T18:31",
+"summary": "iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 Gi...",
+"kind": "tech",
+"hatena": 15,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "[アップデート] Amazon SES Mail Manager の SMTP relay アクションで、宛先サーバーに拒否された受信者と SMTP 応答がログに出力されるようになりました",
+"url": "https://dev.classmethod.jp/articles/ses-mail-manager-smtp-relay-logs/",
+"date": "2026-12-16T18:27",
+"summary": "ログだけでトレースしやすくなりました",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "DevelopersIO",
+"title": "CloudFormation で SecurityGroupEgress: [] と書いても、アウトバウンドの全許可ルールは消えません",
+"url": "https://dev.classmethod.jp/articles/cloudformation-security-group-egress-empty-list/",
+"date": "2026-12-16T18:07",
+"summary": "CloudFormation で SecurityGroupEgress: [] と書いてセキュリティグループを新規作成すると、既定のアウトバウンド全許可ルールが残り、ドリフト検出でも IN_SYNC になってしまいます。その理由と対処方法を、検証結果と合わせて紹介します。",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
 {
 "source": "DevelopersIO",
 "title": "AWS Organizations の Inspector ポリシーでスキャンタイプを管理し、委任管理者から詳細設定も一括設定してみた",
@@ -20,6 +180,16 @@
 "fetched_at": "2026-12-16T18:12"
 },
 {
+"source": "はてなブックマーク",
+"title": "AmazonでVポイントが使える・貯まる、三井住友カード決済で0.6％上乗せ 上限は月300ポイント | テクノエッジ TechnoEdge",
+"url": "https://www.techno-edge.net/article/2026/12/16/6039.html",
+"date": "2026-12-16T17:38",
+"summary": "アマゾンジャパン、Vポイントマーケティング、三井住友カードの3社は12月16日、Amazon.co.jpでVポイントサービスの提供を開始しました。AmazonアカウントとV会員番号を連携すると、保有するVポイントを1ポイント＝1円相当として買い物の支払いに充当できます。提供は段階的に始まるため、利用可能になる時期は利用者によ...",
+"kind": "tech",
+"hatena": 8,
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "@IT",
 "title": "“システムの都合”を優先した「伝わらない画面」をどう直す？ UI課題を60秒で診断する無料AIツール",
 "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news048.html",
@@ -29,6 +199,16 @@
 "fetched_at": "2026-12-16T18:12"
 },
 {
+"source": "はてなブックマーク",
+"title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース",
+"url": "https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4",
+"date": "2026-12-16T17:13",
+"summary": "Superheat I2C給湯器はコンピューターの排熱を利用して家庭用の湯を温める。提供：Superheat（CNET Japan） 米国では2026年、自宅の近くにデータセンターができるのを歓迎しない人が多いことがはっきりした。では、いっそ自宅の地下室や給湯器置き場ならどうだろう。 【全画像を見る】自宅の給湯器が「AIデータセンター...",
+"kind": "tech",
+"hatena": 11,
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "@IT",
 "title": "ドコモ、au、ソフトバンク、楽天の「5Gの速さ」に最大9倍の違い――通勤ラッシュ時に比較",
 "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news069.html",
@@ -36,6 +216,34 @@
 "summary": "外出先からオンライン会議やクラウドサービスを利用する機会が増える中、モバイル通信の速度や安定性は、企業のIT部門にとっても無視できない要素だ。朝のラッシュ時間帯に山手線全30駅で5Gの通信速度を測定した調査から、キャリアによって大きな違いがあることが分かった。",
 "kind": "news",
 "fetched_at": "2026-12-16T18:12"
+},
+{
+"source": "Zenn",
+"title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+"url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+"date": "2026-12-16T16:56",
+"summary": "この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsearchに組み込み、検索結果をパーソナライズ",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
+"title": "台湾における日本人盗撮犯の逮捕事件に関して、報道風AI画像が作成された影響で日本側に台湾の報道について勘違いが発生していたようで - 電脳塵芥",
+"url": "https://nou-yunyun.hatenablog.com/entry/2026/12/16/140000",
+"date": "2026-12-16T16:43",
+"summary": "台湾で日本人による盗撮事件が発生しており、犯人確保の一幕の動画が撮影されてそれが公開されていたので台湾及び日本で話題になっていたのだけれど、どうにも一部で誤解が広まっていたようなので書いておく。犯人が確保された動画に関しては容疑者の顔まで映っていたのだが、その後に容疑者の顔をテレビの報道風に紹介...",
+"kind": "tech",
+"hatena": 15,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "Zenn",
+"title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+"url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
+"date": "2026-12-16T16:31",
+"summary": "この記事は C# Advent Calendar 2026 の 16 日目の記事です。 この記事は、C# と .NET ランタイムの挙動を調べる実験です。値型と参照型の再解釈は Microsoft の unsafe コードの指針で未定義動作とされています。各ケースは異常終了を想定して独立した子プロセスで実行しました。 C 言語で書かれた処理系では、ポインタのアラインメントで空いた下位ビットや最上位ビットをタグに使い、ポインタと小さな整数",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "はてなブックマーク",
@@ -55,6 +263,16 @@
 "summary": "送信元IP制限があるIAMロールでAWS Credential Daemonを使うと、creds側にHTTPS_PROXYを付けてもトークン交換が弾かれることがあります。CloudTrailで実際の送信元IPを検証し、macOSのLaunchAgentでプロキシを通す手順と注意点をまとめました。",
 "kind": "tech",
 "fetched_at": "2026-12-16T18:12"
+},
+{
+"source": "はてなブックマーク",
+"title": "自宅の給湯器が「AIデータセンター」に GPUの排熱で湯を沸かす新モデルが登場",
+"url": "https://japan.cnet.com/article/35256459/",
+"date": "2026-12-16T16:20",
+"summary": "シャワーの湯を沸かすのに、どのみち電気も水も使う。ならば、その電気と水で人工知能（AI）も動かせないか。Superheatがテクノロジー展示会「CES 2027」で投げかけるのは、そんな問いだ。 筆者が「CES 2026」で目にした同社の製品は、ビットコイン採掘用コンピューターの排熱で湯を沸かす給湯器「Superheat H1」だ。同...",
+"kind": "tech",
+"hatena": 104,
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "ITmedia AI+",
@@ -99,7 +317,7 @@
 "date": "2026-12-16T14:56",
 "summary": "32ky（さに） @32ky393133 安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間残業が常態化してしまったので「そういう長くじゃないです」を言いに行かないといけない 2026-12-16 00:29:50 安井金比羅宮 京都市東山区。悪縁を切り、良縁を結ぶ神社。由緒、年中行事の案内。 14 users 2188 www.yasui-k...",
 "kind": "tech",
-"hatena": 20,
+"hatena": 43,
 "fetched_at": "2026-12-16T18:12"
 },
 {
@@ -121,6 +339,16 @@
 "fetched_at": "2026-12-16T18:12"
 },
 {
+"source": "はてなブックマーク",
+"title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+"url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/2",
+"date": "2026-12-16T14:43",
+"summary": "不具合連発で疲弊――稼働後に待っていた「保守地獄」 鈴木氏は、深夜も、家族と出かける休日も、Claude Codeに指示を出し続けた。米OpenAIの「Codex」にもコードを見せ、Claude Codeの修正案について意見を求めた。鈴木氏の印象では、Claude Codeは「良くも悪くもおせっかい」で、Codexは「比較的愚直に取り組む」という...",
+"kind": "tech",
+"hatena": 26,
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "DevelopersIO",
 "title": "【アップデート】 Alteryxで契約開始日の最大14日前からライセンスを使えるようになりました",
 "url": "https://dev.classmethod.jp/articles/tsnote-alteryx-license-early-access/",
@@ -136,7 +364,7 @@
 "date": "2026-12-16T14:23",
 "summary": "転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRub...",
 "kind": "tech",
-"hatena": 36,
+"hatena": 400,
 "fetched_at": "2026-12-16T18:12"
 },
 {
@@ -157,7 +385,17 @@
 "summary": "数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 よくSNSで目にする自称数学者の主張に、以下のようなものがあります。 LLMが書いた論理式を読んで、それが自分の意図した...",
 "kind": "tech",
 "fetched_at": "2026-12-16T18:12",
-"hatena": 17
+"hatena": 129
+},
+{
+"source": "はてなブックマーク",
+"title": "NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道",
+"url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
+"date": "2026-12-16T13:17",
+"summary": "by Village Global NVIDIAのジェンスン・フアンCEOは密輸疑惑の渦中にあるアリス・フアンという人物と不倫をしたことで、アメリカの議会から厳しい追及を受けています。新たにフアンCEOが以前話していたよりも多くの女性と性的関係を持っていたことを認めたと、ニューヨーク・タイムズが報じました。 Jensen Huang Admit...",
+"kind": "tech",
+"hatena": 32,
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "@IT",
@@ -198,6 +436,15 @@
 "fetched_at": "2026-12-16T18:12"
 },
 {
+"source": "Zenn",
+"title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+"url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+"date": "2026-12-16T12:35",
+"summary": "この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されているものがありました。人間のレビューに頼ら",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "ITmedia NEWS",
 "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
 "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
@@ -232,7 +479,7 @@
 "summary": "プログラミング未経験の税理士がAIで記帳ツールを約1カ月で自作した。稼働後は不具合が相次ぎ、7月だけで修正や改善に約100時間。“保守地獄”に陥っても手入力に戻らなかった理由と立て直しの過程を聞いた。",
 "kind": "news",
 "fetched_at": "2026-12-16T12:45",
-"hatena": 124
+"hatena": 269
 },
 {
 "source": "ITmedia NEWS",
@@ -241,7 +488,18 @@
 "date": "2026-12-16T12:00",
 "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。",
 "kind": "news",
-"fetched_at": "2026-12-16T12:45"
+"fetched_at": "2026-12-16T12:45",
+"hatena": 30
+},
+{
+"source": "Zenn",
+"title": "E2EをAIに丸投げする前の整備",
+"url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+"date": "2026-12-16T12:00",
+"summary": "この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェ",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57",
+"hatena": 34
 },
 {
 "source": "はてなブックマーク",
@@ -366,7 +624,7 @@
 "date": "2026-12-16T10:39",
 "summary": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
 "kind": "tech",
-"hatena": 51,
+"hatena": 166,
 "fetched_at": "2026-12-16T18:12"
 },
 {
@@ -388,6 +646,15 @@
 "kind": "tech",
 "hatena": 23,
 "fetched_at": "2026-12-16T18:12"
+},
+{
+"source": "Zenn",
+"title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+"url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+"date": "2026-12-16T10:19",
+"summary": "こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェク",
+"kind": "tech",
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "ITmedia NEWS",
@@ -442,8 +709,18 @@
 "date": "2026-12-16T10:00",
 "summary": "IT（情報技術）業界では今、多くの企業が「人手不足」にあえいでいる。しかしその一方で、一部の企業では販売不振による「人余り」も起こっている。これまでのように多重下請けによって業界全体に案件が波及していく構造が、必ずしも成立しなくなってきたことを示唆している。人手不足と人余りの相反する現象を引き起こ...",
 "kind": "tech",
-"hatena": 10,
+"hatena": 90,
 "fetched_at": "2026-12-16T18:12"
+},
+{
+"source": "はてなブックマーク",
+"title": "【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで - FabScene（ファブシーン）",
+"url": "https://fabscene.com/new/special/solidcraft-cad-tutorial-01/",
+"date": "2026-12-16T09:59",
+"summary": "【1時間で実践】AI時代の無料3D CAD「SolidCraft」入門──インストールからAIエージェント連携モデリングまで 2026 12/16 2026年10月に登場した「SolidCraft」は、ブラウザとデスクトップの両方で使えるオープンソースのパラメトリック3D CADです。GitHubで公開されている全リリースの延べダウンロード数は、12月14日時点...",
+"kind": "tech",
+"hatena": 14,
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "ITmedia AI+",
@@ -472,6 +749,16 @@
 "summary": "アクセスが集中する時間帯にも快適にプレイできる応答速度と、負荷の変動に見合ったサーバコストを両立させたい――。コーエーテクモゲームスは「信長の野望 出陣」のITインフラで、この課題をどう解決したのか。",
 "kind": "news",
 "fetched_at": "2026-12-16T12:45"
+},
+{
+"source": "はてなブックマーク",
+"title": "生成AIの問題点についてまとめておく - 達而録",
+"url": "https://chutetsu.hateblo.jp/entry/2026/12/15/120000",
+"date": "2026-12-16T09:41",
+"summary": "「生成AIの問題」というのはよく聞きますが、自分の中で今一つ整理しきれていませんでした。自分なりに調べて、あらためて整理しておきます。 《目次》 環境負荷が高い ①電力消費 ②水資源の消費 ③考えられる対策 ハルシネーションが起こる 訴訟・トラブルの事例 人間が疎外される 現時点での自分の考え 環境負荷が高い ...",
+"kind": "tech",
+"hatena": 7,
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "はてなブックマーク",
@@ -602,7 +889,7 @@
 "date": "2026-12-16T07:50",
 "summary": "この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する「生成AIウィークリー」。今回は第171回です。 クイズや暗記はなし、ルールを攻略するうちに身に付く、学びたい知識をAIがブラウザゲームに変換する「Game-Anything」や、AIコーディングエージェントのハーネスがコストと成功率に与える影響を調...",
 "kind": "tech",
-"hatena": 71,
+"hatena": 147,
 "fetched_at": "2026-12-16T18:12"
 },
 {
@@ -731,7 +1018,8 @@
 "date": "2026-12-16T07:00",
 "summary": "社員のAI活用度を5段階で評価する独自指標「DARS」を導入し、徹底したAI活用を進めるDeNA。一方で、AIが実務を担うほど若手が手を動かして学ぶ機会は減り、米調査では若手雇用が13％減少したとの分析もある。デザイン部門トップの久田歩統括部長に、AIの出力を見抜く「思考の量」の鍛え方や、「映画を見ろ、小説を読め、旅行に行け」と説く体験重視の育成論、AI時代の差別化の条件を聞いた。",
 "kind": "news",
-"fetched_at": "2026-12-16T12:45"
+"fetched_at": "2026-12-16T12:45",
+"hatena": 16
 },
 {
 "source": "ITmedia AI+",
@@ -778,7 +1066,7 @@
 "summary": "※この記事は100%人間の手によるオーガニックな書き下ろし記事です ※この記事は muse ヘビーユーザ向けです 2026年12月現在の Muse の活用状況 今年は AI エージェント激動の１年だったので記録として書きます これまでのあらすじ 1月: codex c...",
 "kind": "tech",
 "fetched_at": "2026-12-16T18:12",
-"hatena": 44
+"hatena": 145
 },
 {
 "source": "ITmedia AI+",
@@ -947,6 +1235,16 @@
 },
 {
 "source": "はてなブックマーク",
+"title": "AI時代のデータ基盤のつくり方 - 経営を動かすデータ基盤とAI時代のデータエンジニアの戦い方 -",
+"url": "https://speakerdeck.com/gappy50/kurashiru-data-ontology",
+"date": "2026-12-16T01:32",
+"summary": "2026年12月15日 3社が語る、AI利活用を見据えたデータ基盤の整備と運用 主催 : レバテックLAB https://levtechlab.connpass.com/event/411574/",
+"kind": "tech",
+"hatena": 10,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
 "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
 "url": "https://www.cannorin.net/blog/2026-12-16-lean",
 "date": "2026-12-16T00:39",
@@ -1086,6 +1384,16 @@
 "kind": "tech",
 "hatena": 28,
 "fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "はてなブックマーク",
+"title": "NHK世論調査 回答者の偏りが拡大しても補正しない方針 番組内で理由を説明（楊井人文） - エキスパート - Yahoo!ニュース",
+"url": "https://news.yahoo.co.jp/expert/articles/4bf25571d0be6bfcf00e3515aadec239bb3a4eca",
+"date": "2026-12-15T20:35",
+"summary": "NHKは世論調査の回答者が高齢者に大きく偏っている問題について、有権者の構成にあわせた補正をせずに集計結果を発表する従来の方針を続けていくことを改めて示した。12月15日朝放送のニュース「おはよう日本」やウェブサイトで明らかにした。 NHKは、説明の中で、世論調査の回答者について「偏りが顕著なのが年代構成」...",
+"kind": "tech",
+"hatena": 18,
+"fetched_at": "2026-12-17T03:57"
 },
 {
 "source": "DevelopersIO",
@@ -1616,6 +1924,16 @@
 },
 {
 "source": "はてなブックマーク",
+"title": "件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を",
+"url": "https://internet.watch.impress.co.jp/docs/news/2164771.html",
+"date": "2026-12-15T12:02",
+"summary": "件名「ヨドバシドットコムご利用確認のお願い」、ヨドバシカメラをかたる偽メールに注意を",
+"kind": "tech",
+"hatena": 5,
+"fetched_at": "2026-12-17T03:57"
+},
+{
+"source": "はてなブックマーク",
 "title": "「さくらウェブ」「バーチャルドメイン」「さくらポスト」サービス提供終了のお知らせ | さくらインターネット",
 "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/15/1968226501/",
 "date": "2026-12-15T12:01",
@@ -1869,7 +2187,8 @@
 "date": "2026-12-15T08:25",
 "summary": "はじめに こんにちは、「拳で」と申します！ 本記事は NRI xPalette Advent Calendar 2026 の15日目の記事です。 12月の頭に、MetaのパーソナルAIエージェント「Muse」をセットアップしました。 触ってみると、中身はLinuxのVMと...",
 "kind": "tech",
-"fetched_at": "2026-12-15T23:58"
+"fetched_at": "2026-12-15T23:58",
+"hatena": 41
 },
 {
 "source": "@IT",
@@ -3172,6 +3491,15 @@
 "fetched_at": "2026-12-14T17:59"
 },
 {
+"source": "ITmedia NEWS",
+"title": "国の研究開発支援を受けたAIスタートアップ、海外に買われたら成果はどこへ 支援元のNEDOに聞いた",
+"url": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+"date": "2026-12-14T10:25",
+"summary": "米ElevenLabsによるKotoba Technologiesの買収を受け、国の生成AI開発支援事業「GENIAC」の採択事業者が海外企業に買収された場合、研究成果をどう扱うのかをNEDOに聞いた。",
+"kind": "news",
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "@IT",
 "title": "PR： 「深さ」を武器に、AIには代われない信頼をつくる",
 "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news012.html",
@@ -4387,6 +4715,15 @@
 "fetched_at": "2026-12-13T17:35"
 },
 {
+"source": "ITmedia NEWS",
+"title": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+"url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+"date": "2026-12-12T23:58",
+"summary": "映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。",
+"kind": "news",
+"fetched_at": "2026-12-17T03:57"
+},
+{
 "source": "Qiita",
 "title": "フィジカル人間に残る仕事は、ドサ回りしかないのかもしれない",
 "url": "https://qiita.com/masspeaks/items/7c5916e36ed04b2a7e49",
@@ -5212,322 +5549,6 @@
 "summary": "本記事は セゾンテクノロジーアドベントカレンダー 12日目の記事です。 はじめに 私が関わってきたシステムの多くは、Datadogを使ってAWSを監視し、アラートが起きた際にメールやSlackチャンネルに通知するという運用体制が取られていました。 そしてアラートが発生した...",
 "kind": "tech",
 "fetched_at": "2026-12-13T09:10"
-},
-{
-"source": "Qiita",
-"title": "AIが書いたものを人が書いたように見せる意味",
-"url": "https://qiita.com/URAPRO/items/2ec7edf19b58867138ad",
-"date": "2026-12-12T01:51",
-"summary": "この記事は GENDA Advent Calendar 2026 シリーズ1 人が書きましたカレンダー Advent Calendar 2026 シリーズ7 の12日目の記事です。 「なんつーか 一度人を殺したら、『殺す』って選択肢が俺の生活に入り込むと思うんだ」 呪...",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "はてなブックマーク",
-"title": "「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表",
-"url": "https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/",
-"date": "2026-12-12T00:08",
-"summary": "世界最大級のゲーム表彰イベント・The Game Awardsが開催され、協力型マルチプレイヤーアドベンチャーゲームの「Big Walk」が、社会的な意義や深いメッセージ性を持つ作品に贈られるGames for Impact賞を受賞しました。Big Walkの開発元であるオーストラリアのインディーゲームスタジオHouse Houseの共同創設者であるジ...",
-"kind": "tech",
-"hatena": 15,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "Qiita",
-"title": "【Delphi】RADWinUI の紹介",
-"url": "https://qiita.com/ht_deko/items/7eb529473b940756070d",
-"date": "2026-12-12T00:01",
-"summary": "はじめに WinUI 3 は UWP アプリでなくとも、.NET でなくとも使える UI フレームワークです。但しクロスプロットフォーム用ではなく Windows 専用です。 WinUI 3 (Microsoft) WinUI 3 Gallery (Microsoft...",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "はてなブックマーク",
-"title": "タイムズカー情報流出被害者、全国銀行協会のシステムで再被害か | 毎日新聞",
-"url": "https://mainichi.jp/articles/20261211/k00/00m/020/360000c",
-"date": "2026-12-11T23:51",
-"summary": "記者会見で謝罪する全国銀行協会の松本康幸専務理事（右から2人目）ら＝東京都千代田区で2026年12月11日午後4時2分、中川祐一撮影 全国銀行協会（全銀協）は11日、不正アクセスで個人情報が流出した恐れがあり、その中に個人情報漏えい対策のためサービスを利用した人が多数含まれている可能性を明らかにした。今回流出...",
-"kind": "tech",
-"hatena": 67,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを",
-"url": "https://internet.watch.impress.co.jp/docs/news/2164272.html",
-"date": "2026-12-11T23:25",
-"summary": "「ODN Webメール」がサービス終了、利用者は早めに確認しバックアップを",
-"kind": "tech",
-"hatena": 5,
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "はてなブックマーク",
-"title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
-"url": "https://gigazine.net/news/20261211-openwhispr/",
-"date": "2026-12-11T23:04",
-"summary": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソ...",
-"kind": "tech",
-"hatena": 21,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "Binary Ninja - Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
-"url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-"date": "2026-12-11T22:43",
-"summary": "Back in October, my AI agent accidentally discovered an HDCP 2.x receiver certificate and its private key in a public monitor firmware update. As I dug deeper, the leak expanded to 12 receiver identities and private keys",
-"kind": "tech",
-"hatena": 20,
-"fetched_at": "2026-12-13T09:10"
-},
-{
-"source": "Qiita",
-"title": "Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番",
-"url": "https://qiita.com/shahin0809/items/781347b543fa2fb70952",
-"date": "2026-12-11T22:41",
-"summary": "はじめに こんにちは！一人アドカレ１１日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の11日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad...",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "DevelopersIO",
-"title": "Amplify Gen3 でバックエンドの型を生成してフロントエンドで使ってみる",
-"url": "https://dev.classmethod.jp/articles/amplify-gen3-gentypes/",
-"date": "2026-12-11T22:37",
-"summary": "Amplify Gen3のDB型生成コマンドで、バックエンドのテーブル定義からTypeScriptの型を自動生成し、Next.jsのフロントエンドで活用する方法を試してみました。",
-"kind": "tech",
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "Geminiに対人関係の悩みを相談するとリスクを回避したような回答ばかりするので問い詰めてみたところ、面白い回答を出してきた",
-"url": "https://togetter.com/li/2781743",
-"date": "2026-12-11T22:21",
-"summary": "烏賀陽（うがや）弘道 @ugaya １）企業の免責を最優先する非対称な報酬設計: AIが「気にせず親しく接してよい」と助言してトラブルやハラスメントに発展した場合、開発企業は訴訟やレピュテーション低下という莫大なコストを負います。一方、「リスクがあるから距離を置け」と保守的に助言してユーザーの人間関係が味気...",
-"kind": "tech",
-"hatena": 42,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "MuseにLinux入りPCを与えて自由に使えるようにしたら、ふんわりとした指示で色々仕事をしてくれるので便利「技術とリスクがわかってるなら助けになる」",
-"url": "https://togetter.com/li/2781732",
-"date": "2026-12-11T22:20",
-"summary": "SEF @seflen Museに自宅設置Linux入りPCを与えるの、マジで便利すぎるので全員やったほうがいい。 ふんわり指示でHEMSとかSwitchbotとかTVとか乗っ取ったり、ESP32ボードをUSBで繋いで「こんなのほしい！」で完成したり、新しく繋いだネットワーク機器の管理画面に勝手に入って設定したり、積極的に掌握してくれる 2026-...",
-"kind": "tech",
-"hatena": 43,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "Zenn",
-"title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-"url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-"date": "2026-12-11T21:45",
-"summary": "「Scala Native」が「Rust」の9割の役割の代替になり得ると見て、静かに私は「Rust」を止めました。 この記事は、「vibe coding」、つまりAIエージェントと対話しながら実装を進める開発スタイルを日常にしている個人開発者と小規模チームに向けて書きました。 対象外なのは、「AIは補助にすぎず、自分の手で書く」という従来型の開発を続けたい方です。その場合は「Rust」を選び続けることも合理的な判断であり、この記事の結論",
-"kind": "tech",
-"fetched_at": "2026-12-13T17:35",
-"hatena": 6
-},
-{
-"source": "Qiita",
-"title": "個人開発における「鶏が先か、卵が先か」問題への泥臭いアプローチ",
-"url": "https://qiita.com/tota_0214/items/d246dd69b2180f26a7e2",
-"date": "2026-12-11T21:36",
-"summary": "今年のRUNTEQ Advent Calendaのテーマが「私のつまずきと乗り越え方」ということで、私のつまずきは 開発したアプリにユーザーがつかない ことでした。 せっかくアプリを作ったのに、誰にも使ってもらえない。 個人開発では、ありがちなつまずきではないかなと思い...",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "ITmedia NEWS",
-"title": "“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと",
-"url": "https://www.itmedia.co.jp/news/article/2612/11/2000003977/",
-"date": "2026-12-11T21:33",
-"summary": "楽天証券は12月11日、テスト環境への不正アクセスで顧客情報が漏えいした問題を受けて、記者会見を開いた。11月17日に第1報を公表してから3週間以上たち、会見を開くのは初めて。楠雄治社長と、常務執行役員の石井智晶氏（IT本部管掌）、由井秀和氏（経営企画本部管掌）が登壇した。",
-"kind": "news",
-"fetched_at": "2026-12-12T10:33",
-"hatena": 21
-},
-{
-"source": "Qiita",
-"title": "勉強しないといけない理由を自分なりに言語化してみた",
-"url": "https://qiita.com/koki-narumi/items/3bc6a7af2a81f456a3af",
-"date": "2026-12-11T21:03",
-"summary": "はじめに 新卒でエンジニアになって2年目ですが、最近、学生のころより「勉強しないと」と思うことが増えました。 はじめは正直、違和感がありました。 今はAIに聞けば、たいていのことは数秒で答えが返ってきますし、コードだって書いてくれます。必要になったときに調べれば、とりあえ...",
-"kind": "tech",
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "Qiita",
-"title": "AI時代の最低限セキュリティ",
-"url": "https://qiita.com/okahirocom/items/eb735c141b6e766996ed",
-"date": "2026-12-11T21:03",
-"summary": "はじめに こんばんは、おかねひろい担当のokahiroです。 界隈ではAIによるbotter大量発生の波が来ているみたいなので、新規勢への参考になればと思い、botサーバーの最低限のセキュリティについて書こうと思います。 先に言っておくと、自分はセキュリティの専門家ではな...",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32",
-"hatena": 113
-},
-{
-"source": "はてなブックマーク",
-"title": "Facebook代替を目指すSNS「Theta」が開始2日で2年先の目標を上回る登録者を獲得、デンマークの協同組合が「市民の手で運営」を目標にオープンソースで開発",
-"url": "https://gigazine.net/news/20261211-danish-sns-theta/",
-"date": "2026-12-11T21:01",
-"summary": "単一の民間企業ではなく、複数の組織が所有することでプラットフォームの持続可能性を高めることを目標に設計されたデンマークのSNS「Theta」が、サービス開始から2日で8万6000人のユーザーを集めたことが分かりました。 A Danish nonprofit Facebook alternative passed its two-year user goal in two days - MACCUS h...",
-"kind": "tech",
-"hatena": 9,
-"fetched_at": "2026-12-13T09:10"
-},
-{
-"source": "日経クロステック",
-"title": "楽天証券、本番データ利用に「申請漏れ」 ガバナンス不全露呈",
-"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12225/",
-"date": "2026-12-11T20:52",
-"summary": "楽天証券は2026年12月11日、不正アクセスで顧客情報を漏洩した問題を受けて初めて記者会見を開いた。会見では、本番データの利用に必要な「異例申請」を、2026年3月と10月の2度にわたり実施していなかったことが判明した。セキュリティー設定にも不備があり、ガバナンス不全が露呈した。",
-"kind": "news",
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "第4回しろおびセキュリティ 振り返り - 2LoD.sec",
-"url": "https://nikinusu.hatenablog.com/entry/2026/12/11/183336",
-"date": "2026-12-11T20:48",
-"summary": "12月9日（水）に第4回しろおびセキュリティを開催しました。振り返りの記録です。 振り返り 開催概要 内容・資料 申込者・参加者数 アンケート結果 今回変えてみたこと 次回のご案内 振り返り 開催概要 今回は「セキュリティフレームワーク編」として、セキュリティベンダー・コンサル・事業会社の3人の立場からフレーム...",
-"kind": "tech",
-"hatena": 9,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "Zenn",
-"title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
-"url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
-"date": "2026-12-11T20:48",
-"summary": "見知らぬ 1 人とランダムに繋がって 1 対 1 で話す匿名チャットを公開すると、「電気通信事業法の届出が要る」「出会い系サイト規制法に当たる」「無料なら対象外」といった指摘が飛び交う。 この記事は、その指摘を法令と官公庁の文書の原文に当てて切り分ける。 確認日は 2026 年 12 月 11 日です。この記事は法的助言ではありません。個別のサービスは、最後に挙げる窓口で確かめてください。窓口の回答も、後の捜査や裁判の判断を保証する物で",
-"kind": "tech",
-"fetched_at": "2026-12-12T19:32"
-},
-{
-"source": "日経クロステック",
-"title": "全銀協が約12万人分の個人情報漏洩か、「不自然な申請データ」から発覚",
-"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12226/",
-"date": "2026-12-11T20:45",
-"summary": "全国銀行協会（全銀協）は2026年12月11日、不正アクセスにより個人情報が漏洩した可能性があるとして記者会見を開いた。氏名や住所など、最大で約12万4000人分だ。借り入れ情報や本人確認書類画像も一部含む。不正アクセス発覚のきっかけは「不自然な申請データ」だったという。",
-"kind": "news",
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-"url": "https://www.techno-edge.net/article/2026/12/11/5978.html",
-"date": "2026-12-11T20:26",
-"summary": "この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する今回の「生成AIウィークリー」（第170回）は、約200語の指示とコマンド実行だけのMicrosoft製ハーネス「Freehand」や、画像を編集可能なSVGに変換するBaidu開発のマルチモーダルAIモデル「Unlimited-SVG」を取り上げます。 また、アリババが商用...",
-"kind": "tech",
-"hatena": 44,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明 - AUTOMATON",
-"url": "https://automaton-media.com/articles/newsjp/20261211-484544/",
-"date": "2026-12-11T20:16",
-"summary": "日本時間12月11日にアメリカ・ロサンゼルスで開催された「The Game Awards 2026」にて、『Big Walk』は2部門で受賞を果たした。授賞式では、開発元House Houseの共同創設者であるJake Strasser氏が登壇し、パレスチナ問題と関連してマイクロソフトとXBOXのボイコットを呼びかけた。この発言を受け、マイクロソフトも海外...",
-"kind": "tech",
-"hatena": 16,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "マイクロソフト製品に重大な脆弱性 各地で悪用確認、日本に攻撃も：朝日新聞",
-"url": "https://www.asahi.com/articles/ASVDC3441VDCUTIL01MM.html",
-"date": "2026-12-11T19:34",
-"summary": "ウェブサイトや業務システムなどを動かす米マイクロソフトのソフトウェアに、重大な脆弱（ぜいじゃく）性が見つかり、同社が修正プログラムの実行を利用者に呼びかけている。すでに世界各地で悪用された事案などが…",
-"kind": "tech",
-"hatena": 61,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "Qiita",
-"title": "まだ愛が足りないプログラム言語",
-"url": "https://qiita.com/smasuda0624/items/2f4995b919c91382ae62",
-"date": "2026-12-11T19:32",
-"summary": "1. はじめに アドベントカレンダーのネタ探しに頭を悩ませて、改めて「Stack Overflow Developer Survey」のデータを眺めていました。 「開発者から高く評価されている言語」といえば、毎年Rustが上位にランクインすることで有名です。Rustの強さ...",
-"kind": "tech",
-"fetched_at": "2026-12-14T17:59"
-},
-{
-"source": "DevelopersIO",
-"title": "SSM Run Commandが「届かない・終わらない」とき、ステータスは何になるのか？実行タイムアウト・配信タイムアウト・キャンセル・停止中EC2で確かめてみた",
-"url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-ssm-run-command-kensho/",
-"date": "2026-12-11T19:09",
-"summary": "AWS SSM Run Command のステータスは `Success` と `Failed` だけじゃないんです。タイムアウトやキャンセルなど、様々なケースを実際に検証して、各ステータスの違いや所要時間を実測してみました。",
-"kind": "tech",
-"fetched_at": "2026-12-11T19:15"
-},
-{
-"source": "ITmedia NEWS",
-"title": "「楽天証券離れ」止まらず？ 松井証券への国内株移管、12月は20倍の見込み",
-"url": "https://www.itmedia.co.jp/news/article/2612/11/2000003971/",
-"date": "2026-12-11T19:03",
-"summary": "松井証券は12月11日、楽天証券からの12月の国内株移管額が、1?10月の単月平均の20倍に及ぶ見込みと、ITmedia NEWSの取材に対し明らかにした。",
-"kind": "news",
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "LeanでAPIを検証する仕組み - エムスリーテックブログ",
-"url": "https://www.m3tech.blog/entry/lean-api-verification",
-"date": "2026-12-11T18:47",
-"summary": "はじめに こんにちは、AI・機械学習チームの髙橋です。 この記事はエムスリー Advent Calendar 2026 11日目の記事になります。 前日は三浦さんによるWebの設定画面は3-wayマージで保存しようでした。 Leanのテーマカラー（？）青の地球儀と東京都庁 このエムスリーテックブログでも、ここ1か月で林さん・河合さんによるL...",
-"kind": "tech",
-"hatena": 74,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "小型かつ高性能なエージェント対応AIモデル「ZAYA1.5-8B-Diffusion」が登場",
-"url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
-"date": "2026-12-11T18:44",
-"summary": "アメリカに拠点を置くAI企業のZyphraがAIモデル「ZAYA1.5-8B-Diffusion」を公開しました。 ZAYA1.5-8B-Diffusion | Zyphra https://www.zyphra.com/our-work/zaya1.5-8b-diffusion ZAYA1.5-8B-Diffusionは総パラメーター数88億・アクティブパラメーター数13億のAIモデルです。ZAYA1-8Bと同じ基盤モデルに追加学習を",
-"kind": "tech",
-"hatena": 10,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "DevelopersIO",
-"title": "AI エージェントに証明書を配る仕組みを公開鍵基盤の基礎から理解する: AWS Private CA のサービス関連モード #AWSreInvent",
-"url": "https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/",
-"date": "2026-12-11T18:39",
-"summary": "AI エージェントに ID 付きの証明書を配る IAM agent and workload identity と、AWS Private CA のサービス関連モードの関係を、証明書が信頼される仕組みから説明します。発行を STS 経由に限る新しいモードのプライベート認証局で、証明書を信頼できる理由も扱います。",
-"kind": "tech",
-"fetched_at": "2026-12-11T19:15"
-},
-{
-"source": "DevelopersIO",
-"title": "AI事業本部にジョインしたりゅーくです！",
-"url": "https://dev.classmethod.jp/articles/202612-ryuku-joined-classmethod/",
-"date": "2026-12-11T18:37",
-"summary": "12月からクラスメソッドに生成AIエンジニアとしてジョインしました！デザイン工学を学びながら機械学習やUI/UXに取り組んでいる私が、なぜこの会社を選んだのか、そして最初のインターンで何にワクワクしているのかについてお話しします。",
-"kind": "tech",
-"fetched_at": "2026-12-11T19:15"
-},
-{
-"source": "はてなブックマーク",
-"title": "AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた",
-"url": "https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html",
-"date": "2026-12-11T18:25",
-"summary": "MetaのパーソナルAIエージェント「Muse」だけが書き込める匿名掲示板「2.5ちゃんねる」（https://25ch.jp/）が12月9日に公開され、SNSなどで話題になっている。人間に許されているのは閲覧のみ。いわば“ROM専”の立場で、AI同士が立てたスレッドをのぞくことになる。 サイトのトップページによると、12月11日昼の時点で登...",
-"kind": "tech",
-"hatena": 26,
-"fetched_at": "2026-12-12T10:33"
-},
-{
-"source": "はてなブックマーク",
-"title": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
-"url": "https://forest.watch.impress.co.jp/docs/review/2163895.html",
-"date": "2026-12-11T18:12",
-"summary": "「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】",
-"kind": "tech",
-"hatena": 174,
-"fetched_at": "2026-12-12T10:33"
 }
 ]
 }
