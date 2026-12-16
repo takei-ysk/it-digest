@@ -1,12 +1,12 @@
 {
- "at": "2026-12-16T12:45",
- "new_items": 80,
- "inbox": 581,
+ "at": "2026-12-16T18:12",
+ "new_items": 59,
+ "inbox": 590,
  "sources": [
   {
    "name": "ITmedia NEWS",
    "ok": true,
-   "count": 48
+   "count": 47
   },
   {
    "name": "ITmedia AI+",
@@ -36,7 +36,7 @@
   {
    "name": "Zenn",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "はてなブックマーク",
