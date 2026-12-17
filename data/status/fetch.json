@@ -1,12 +1,12 @@
 {
- "at": "2026-12-17T10:25",
- "new_items": 65,
- "inbox": 623,
+ "at": "2026-12-18T00:07",
+ "new_items": 97,
+ "inbox": 665,
  "sources": [
   {
    "name": "ITmedia NEWS",
    "ok": true,
-   "count": 49
+   "count": 50
   },
   {
    "name": "ITmedia AI+",
@@ -26,7 +26,7 @@
   {
    "name": "Publickey",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "Qiita",
@@ -36,12 +36,12 @@
   {
    "name": "Zenn",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "はてなブックマーク",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "name": "DevelopersIO",
