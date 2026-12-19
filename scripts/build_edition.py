@@ -3,7 +3,8 @@
 Claude が判断するのは、記事の選択・要約・分野・「仕事への影響」の点数・同じ話題を報じた他媒体(also)・SEとしての視点・全体像・キーワードだけ。
 
 使い方: python3 scripts/build_edition.py /tmp/draft.json
-  必読に選ばれた記事に se がないときは、その記事を表示して終了コード2で止まる → se を書き足して再実行。
+  必読に選ばれた記事に se または detail がないときは、その記事を表示して終了コード2で止まる → 書き足して再実行。
+  (detail.read が "none" のものは止めない)
 """
 import json
 import sys
@@ -55,7 +56,7 @@ def main():
     path = DATA / "editions" / f"{today}.json"
     old = load(path, {})  # 同じ日に2回動いたときは、前の記事も残す
     items, seen = [], set()
-    for it in old.get("items", []) + draft.get("items", []):
+    for it in draft.get("items", []) + old.get("items", []):  # 同じ記事は下書きの方を優先
         if it.get("url") in seen:
             continue
         seen.add(it["url"])
@@ -67,7 +68,7 @@ def main():
     out_items = []
     for n, it in enumerate(items, 1):
         sc, parts = score_of(it, recent_kw)
-        o = {k: it[k] for k in ("title", "url", "kind", "date", "fields", "summary", "point", "se", "terms", "keywords", "also", "impact") if k in it}
+        o = {k: it[k] for k in ("title", "url", "kind", "date", "fields", "summary", "point", "se", "terms", "keywords", "also", "impact", "detail") if k in it}
         base = it.get("source_base") or it["source"]
         o["source"] = base + (f"({'・'.join(it['also'])}も報道)" if it.get("also") else "")
         if it.get("also"):
@@ -103,6 +104,12 @@ def main():
     if lacking:
         print("必読に選ばれた次の記事に se(SEとしての視点)がありません。下書きに書き足して再実行してください:", file=sys.stderr)
         for o in lacking:
+            print(f"  - {o['title']}  {o['url']}", file=sys.stderr)
+        sys.exit(2)
+    nodetail = [o for o in must if not isinstance(o.get("detail"), dict)]
+    if nodetail:
+        print("必読に選ばれた次の記事に detail(詳しい解説)がありません。fetch_article.py で本文を読んで下書きに書き足し、再実行してください:", file=sys.stderr)
+        for o in nodetail:
             print(f"  - {o['title']}  {o['url']}", file=sys.stderr)
         sys.exit(2)
     reasons = lambda p: [k for k in ("impact", "multi", "buzz", "ongoing", "interest") if (p[k] >= 20 if k == "impact" else p[k] > 0)] or ["impact"]

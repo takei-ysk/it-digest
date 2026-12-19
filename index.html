@@ -274,7 +274,7 @@ function mustCard(it,i){const k=kid(it);return `<article class="must${isRead(it)
 function buzz(it){const b=it.buzz||{};const parts=[];if(b.hatena)parts.push(`はてブ ${b.hatena}`);if(b.likes)parts.push(`いいね ${b.likes}`);return parts.length?`<span class="bz">${esc(parts.join(' ・ '))}</span>`:''}
 function weeklyCard(w){return `<div class="week"><h4>${esc(w.title||'今週の5大ニュース')}</h4>${Array.isArray(w.top)?`<ol>${w.top.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}${Array.isArray(w.techs)&&w.techs.length?`<p class="note" style="margin:8px 0 2px">注目の技術</p><ul>${w.techs.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${Array.isArray(w.next)&&w.next.length?`<p class="note" style="margin:8px 0 2px">来週の予定・注意</p><ul>${w.next.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`}
 function rows(xs,list){return xs.map(i=>{const k=kid(i);return `<div class="row${isRead(i)?' read':''}" role="button" tabindex="0" data-o="${k}" data-l="${list}">
- <div class="m"><span class="ud"></span>${lv(i)>=4?`<span class="lv l${lv(i)}">${LV[lv(i)]}</span>`:''}${flds(i).slice(0,2).map(fchip).join('')}${isMine(i)?'<span class="mine">関心</span>':''}${buzz(i)}<span>${esc(i.source)}</span></div>
+ <div class="m"><span class="ud"></span>${lv(i)>=4?`<span class="lv l${lv(i)}">${LV[lv(i)]}</span>`:''}${flds(i).slice(0,2).map(fchip).join('')}${isMine(i)?'<span class="mine">関心</span>':''}${hasDetail(i)?'<span class="mine">詳しい解説</span>':''}${buzz(i)}<span>${esc(i.source)}</span></div>
  <div><h5>${esc(i.title)}</h5><p>${esc(i.summary)}</p></div>
  <button class="sv${st.saved[k]?' on':''}" data-s="${k}" aria-label="保存"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></div>`}).join('')}
 
@@ -335,7 +335,7 @@ function openD(k){
  const ix=openList.indexOf(k),nx=ix>=0?find(openList[ix+1]):null;
  $('#dbody').innerHTML=`<div class="rs">${m?'<span class="lv l5">必読</span>':(lv(it)>=4?`<span class="lv l${lv(it)}">${LV[lv(it)]}</span>`:'')}${(it.reasons||[]).filter(x=>RS[x]).map(x=>`<span class="r">${RS[x]}</span>`).join('')}${flds(it).map(fchip).join('')}</div>
  <h2>${esc(it.title)}</h2><div class="m"><span>${esc(it.source)}</span><span>${esc(it.date)}</span><span>${it.kind==='tech'?'技術記事':'ニュース'}</span>${buzz(it)}</div>
- <p class="sum">${esc(it.summary)}</p>
+ ${hasDetail(it)?detailHTML(it):`<p class="sum">${esc(it.summary)}</p>`}
  ${it.point?`<div class="box b3"><h6>背景・なぜ重要か</h6><p>${esc(it.point)}</p></div>`:''}
  ${it.se?`<div class="box b1"><h6>SEとしての視点</h6><p>${esc(it.se)}</p></div>`:''}
  ${(it.terms||[]).length?`<div class="terms">${it.terms.map(t=>{const d=tfind(t);return d?`<button class="term dict" data-tid="${esc(d.id)}">${esc(d.term)} の用語カード</button>`:`<button class="term" data-t="${esc(t)}">${esc(t)} とは？</button>`}).join('')}</div>`:''}
@@ -344,6 +344,9 @@ function openD(k){
  ${nx?`<button class="next" data-o="${kid(nx)}" data-l="keep"><span><small>次の記事</small>${esc(nx.title)}</span><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`:''}`;
  showOv();
 }
+function detailHTML(it){const d=it.detail;if(!d||typeof d!=='object'||!Array.isArray(d.points)||!d.points.length)return '';
+ return `<div class="box b2"><h6>3行でいうと</h6><ul style="margin:2px 0 0;padding-left:1.2em">${d.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>${Array.isArray(d.body)&&d.body.length?`<div class="sec" style="margin:16px 0 4px"><h3 style="font-size:16px">詳しく</h3></div>${d.body.map(x=>`<p class="sum" style="margin:6px 0">${esc(x)}</p>`).join('')}`:''}${d.read==='partial'?'<p class="note">有料記事などのため、読める範囲をもとにしています</p>':''}`}
+const hasDetail=it=>!!(it&&it.detail&&Array.isArray(it.detail.points)&&it.detail.points.length);
 function setSaveBtn(){const on=!!st.saved[openK];const b=$('#dsave');b.style.color=on?'var(--mg)':'';b.querySelector('svg').style.fill=on?'var(--mg)':'none'}
 function closeD(){$('#dt').classList.remove('open');document.body.style.overflow='';openK=null;openT=null;render()}
 const PRE='あなたはIT業界の技術と動向に詳しく、分かりやすく教えるのが得意な先輩エンジニアです。読者は日本のシステムエンジニア(情報処理安全確保支援士の勉強を終えたところ)で、技術や潮流を押さえて自分の価値を上げたいと考えています。日本語で、専門用語には短い説明を添え、記事にないことは一般論として区別し、確かでないことは確かでないと書いてください。\n\n';
@@ -352,7 +355,7 @@ function ask(text,label){text=String(text||'').trim();if(!text||!chatCtx)return;
  bubble('u',label||text);bubble('a',Core.askClaude(p));const ta=$('#qa');if(ta)ta.value=''}
 function toggleSave(k){const it=find(k);if(!it)return;
  if(st.saved[k]){delete st.saved[k];toast('保存を外しました')}
- else{st.saved[k]={title:String(it.title||''),url:safe(it.url),source:String(it.source||''),date:String(it.date||''),summary:String(it.summary||''),point:String(it.point||''),se:String(it.se||''),terms:(it.terms||[]).map(String),fields:flds(it),importance:lv(it),kind:it.kind||'news',buzz:it.buzz||null};toast('保存しました')}
+ else{st.saved[k]={title:String(it.title||''),url:safe(it.url),source:String(it.source||''),date:String(it.date||''),summary:String(it.summary||''),point:String(it.point||''),se:String(it.se||''),terms:(it.terms||[]).map(String),fields:flds(it),importance:lv(it),kind:it.kind||'news',buzz:it.buzz||null,detail:it.detail&&typeof it.detail==='object'?it.detail:null};toast('保存しました')}
  persist()}
 
 /* ---------- 設定 ---------- */
