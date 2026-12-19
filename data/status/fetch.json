@@ -1,7 +1,7 @@
 {
- "at": "2026-12-19T08:42",
- "new_items": 45,
- "inbox": 745,
+ "at": "2026-12-19T23:14",
+ "new_items": 58,
+ "inbox": 716,
  "sources": [
   {
    "name": "ITmedia NEWS",
@@ -41,7 +41,7 @@
   {
    "name": "はてなブックマーク",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "name": "DevelopersIO",
