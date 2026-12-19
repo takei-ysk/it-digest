@@ -100,6 +100,33 @@ for i, t in enumerate(terms):
     ids.add(t.get("id"))
     names.add(str(t.get("term", "")).lower())
 
+# data/ のすべての JSON(号・用語・状態)の文字列に、スクリプトにつながる文字列が入っていないか
+BAD = re.compile(r"<script|javascript:|<iframe|onerror=|onload=", re.I)
+
+
+def strings(v):
+    if isinstance(v, str):
+        yield v
+    elif isinstance(v, dict):
+        for k, x in v.items():
+            yield from strings(k)
+            yield from strings(x)
+    elif isinstance(v, list):
+        for x in v:
+            yield from strings(x)
+
+
+for p in sorted(ROOT.rglob("*.json")):
+    try:
+        obj = json.loads(p.read_text(encoding="utf-8"))
+    except Exception as e:
+        err(f"{p}: JSONとして読めません ({e})")
+        continue
+    for s in strings(obj):
+        if BAD.search(s):
+            err(f"{p.relative_to(ROOT)}: 危険な文字列が含まれています: {s[:80]!r}")
+            break
+
 if errors:
     print("NG:\n" + "\n".join(errors[:50]))
     sys.exit(1)

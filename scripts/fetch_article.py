@@ -1,8 +1,11 @@
 """記事ページの本文を取り出して表示する(標準ライブラリだけ。結果はリポジトリに保存しない)。
 使い方: python3 scripts/fetch_article.py <URL> [最大文字数(既定 8000)]
 """
+import ipaddress
 import re
 import sys
+import urllib.error
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
@@ -70,10 +73,39 @@ def tidy(parts):
     return "\n".join(l for l in lines if len(l) >= 2)
 
 
+def unsafe(url):
+    """読んではいけない URL なら理由を返す(https 以外・IPアドレス直接・localhost)。"""
+    u = urllib.parse.urlsplit(url)
+    host = (u.hostname or "").lower()
+    if u.scheme != "https":
+        return "https:// 以外の URL は読みません"
+    if not host:
+        return "ホスト名がありません"
+    if host == "localhost" or host.endswith(".localhost"):
+        return "localhost は読みません"
+    try:
+        ipaddress.ip_address(host)
+        return "IPアドレスを直接指定した URL は読みません"
+    except ValueError:
+        return None
+
+
+class SafeRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        why = unsafe(newurl)
+        if why:
+            raise urllib.error.URLError(f"転送先を読みません({why}): {newurl}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def main():
     url, limit = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 8000
+    why = unsafe(url)
+    if why:
+        print(f"エラー: {why}: {url}", file=sys.stderr)
+        sys.exit(1)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersonalDigestBot/1.0; personal study)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.build_opener(SafeRedirect).open(req, timeout=20) as r:
         html = decode(r.read(), r.headers.get("Content-Type"))
     p = Extract()
     p.feed(html)

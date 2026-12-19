@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#d6246e">
 <title>ITトレンド ダイジェスト</title>
@@ -196,7 +197,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
 <section class="ov" id="dt" role="dialog" aria-modal="true" aria-label="詳細">
  <div class="oh"><button class="ib dk" data-x="close" aria-label="戻る"><svg class="i" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
   <div class="ohr"><button class="ib dk" data-x="dsave" id="dsave" aria-label="保存"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-  <a class="ib dk" id="dlink" target="_blank" rel="noopener" aria-label="原文を開く"><svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div>
+  <a class="ib dk" id="dlink" target="_blank" rel="noopener noreferrer" aria-label="原文を開く"><svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div>
  <div class="ob" id="dbody"></div>
 </section>
 <section id="fc" role="dialog" aria-modal="true" aria-label="用語の学習"><div class="fh"><button class="ib dk" data-x="fclose" aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="prog"><i id="fprog" style="width:0"></i></div><span class="n" id="fcount" style="font-weight:800;font-size:14px"></span></div><div class="fb" id="fbody"></div><div class="ff" id="ffoot"></div></section>
@@ -339,7 +340,7 @@ function openD(k){
  ${it.point?`<div class="box b3"><h6>背景・なぜ重要か</h6><p>${esc(it.point)}</p></div>`:''}
  ${it.se?`<div class="box b1"><h6>SEとしての視点</h6><p>${esc(it.se)}</p></div>`:''}
  ${(it.terms||[]).length?`<div class="terms">${it.terms.map(t=>{const d=tfind(t);return d?`<button class="term dict" data-tid="${esc(d.id)}">${esc(d.term)} の用語カード</button>`:`<button class="term" data-t="${esc(t)}">${esc(t)} とは？</button>`}).join('')}</div>`:''}
- <div class="acts">${u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">原文を読む</a>`:''}<button class="btn" data-x="unread">未読に戻す</button></div>
+ <div class="acts">${u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener noreferrer">原文を読む</a>`:''}<button class="btn" data-x="unread">未読に戻す</button></div>
  ${askBox(['初心者向けに要点と背景を解説して','SEの仕事・提案にどう活かせる？','関連する技術やキーワードを教えて'],'自分で質問を書く')}
  ${nx?`<button class="next" data-o="${kid(nx)}" data-l="keep"><span><small>次の記事</small>${esc(nx.title)}</span><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`:''}`;
  showOv();
