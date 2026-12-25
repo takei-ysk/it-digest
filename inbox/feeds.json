@@ -1,6 +1,419 @@
 {
-"updated": "2026-12-25T00:43",
+"updated": "2026-12-25T09:15",
 "items": [
+{
+"source": "DevelopersIO",
+"title": "フィジカルAIでサンタのおもちゃ工場 〜Kiroの代わりにClaude Codeを置き、Production Designerのプランナーとコード生成を手元で動かした〜",
+"url": "https://dev.classmethod.jp/articles/santa-toy-factory-physical-ai-production-designer/",
+"date": "2026-12-25T09:08",
+"summary": "AWSのPhysical AI Production Designerに同梱されているプランナーU3とコード生成ツールを手元のMacで動かし、2台のKUKAロボットがブリキのおもちゃを溶接する計画を立てました。胸にCの文字を打つまでを含めた17点の溶接点すべてに対応する計画が作れ、そこから生成したPLCコードとロボットのプログラムもシミュレーションで正常に動作することが確認できました。",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
+"url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+"date": "2026-12-25T08:53",
+"summary": "みなさまこんにちは！エアークローゼットでCTOをしている辻です。 この記事はTiDB Advent Calendar 2026の25日目の記事です。 以前、社内向けのAI開発基盤のハーネスの話で、「ToCのプロダクトや、WMSのように停止が即Criticalになるシステムで同じことはできません。少しでも近づける動きは別途始めているので、それは...",
+"kind": "tech",
+"hatena": 7,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia NEWS",
+"title": "“ギガ売買”できる「メルカリモバイル」終了 わずか2年4カ月と短命に終わる",
+"url": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
+"date": "2026-12-25T08:46",
+"summary": "余ったデータ容量（ギガ）を、ユーザー同士でメルカリを通じて1GB単位で売買できる機能を武器に2025年3月に始めたが、わずか2年4カ月での終了となる。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+"url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+"date": "2026-12-25T08:30",
+"summary": "ベルギーの半導体研究開発機関であるimecは、2026年4月にCEOに就任したパトリック・ヴァンデナメーレ氏が会見に登壇し、北海道大学内に日本国内初となる研究開発拠点「imec Hokkaido」を正式に発足したと発表した。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "AI エージェントにも使われる前提で運用 CLI を設計する - カミナシ エンジニアブログ",
+"url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+"date": "2026-12-25T08:20",
+"summary": "はじめに こんにちは、ソフトウェアエンジニアの nilpoona です。社内向けプロダクトの運用 CLI ツールを Go で開発したので、その CLI ツールの設計判断の話をします。 最近は人が直接コマンドを打つより、Claude Code のような AI エージェント経由で CLI を叩くことが多いと思います。そこで、このツールでは「人間だ...",
+"kind": "tech",
+"hatena": 9,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "JPGでもPNGでもない 2026年内に主要ブラウザが「JXL」を正式採用へ",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news056.html",
+"date": "2026-12-25T08:15",
+"summary": "Mozillaは、Firefox 157において次世代画像フォーマット「JPEG XL」を正式採用する方針を明らかにした。Googleが開発したRust製デコーダーを採用する。Google Chromeの開発チームも同様の意向を示しており、2026年内にも主要ブラウザで「JPEG XL」が広くサポートされる見通しだ。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia NEWS",
+"title": "”映え”より気にすべきもの 漫画「1週間後に生成AIで恥をかく新入社員」【残り3日】",
+"url": "https://www.itmedia.co.jp/news/article/2612/25/2000004312/",
+"date": "2026-12-25T08:00",
+"summary": "とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "7割超「むしろ生成AIで成果物の品質が向上」 最も使った開発／運用工程は？ 点検のポイントは？",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+"date": "2026-12-25T08:00",
+"summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+"date": "2026-12-25T08:00",
+"summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "GMO、不正アクセス受けた「お名前.com デスクトップクラウド」サービス終了",
+"url": "https://japan.cnet.com/article/35256973/",
+"date": "2026-12-25T07:53",
+"summary": "同社によると、サーバー上で利用者に割り当てた領域に不正なプログラムが置かれた形跡があった。そのままデータを渡すと利用者のパソコンやネットワークに被害が及ぶ恐れがあるため、ダウンロードや複製の提供にも原則として応じない。 お名前.com デスクトップクラウドは、クラウド上でWindowsのデスクトップ環境を利用...",
+"kind": "tech",
+"hatena": 5,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "「ドスパラ」運営元に不正アクセス、2000年6月から過去26年分、727万人超の情報漏えいか",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news052.html",
+"date": "2026-12-25T07:45",
+"summary": "PC専門店「ドスパラ」を運営するサードウエーブは、自社システムへの不正アクセスによって、2000年6月16日～2026年12月19日の期間に登録や利用があった顧客727万5328人分の情報が漏えいした可能性を発表した。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia NEWS",
+"title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報",
+"url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+"date": "2026-12-25T07:42",
+"summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15",
+"hatena": 6
+},
+{
+"source": "はてなブックマーク",
+"title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
+"url": "https://gigazine.net/news/20261225-svt-av2/",
+"date": "2026-12-25T07:06",
+"summary": "AOMediaのソフトウェア実装ワーキンググループ(SIWG)はAV2ビデオコーディングフォーマットに対応するオープンソースソフトウェアエンコーダー「SVT-AV2」の開発版を一般公開しました。 AOMedia Software Implementation Working Group Closes Out 2026 with Two Major Releases | Alliance for Open Media https://ao",
+"kind": "tech",
+"hatena": 11,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+"url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+"date": "2026-12-25T07:00",
+"summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "九州電力がCopilotエージェントを全社展開 共有で閲覧権限が広がるリスクをどう防いだ？",
+"url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+"date": "2026-12-25T07:00",
+"summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "ITmedia AI+",
+"title": "データセンター特需で「空調の会社」はもうかる？ ダイキンと高砂熱学、冷却技術を生かせるか",
+"url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+"date": "2026-12-25T07:00",
+"summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "要件決めの前に「保護ニーズ」を知る",
+"url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/101900259/121600003/",
+"date": "2026-12-25T07:00",
+"summary": "前回解説したステップ（2）までで、保護対象を理解できた。今回はステップ（3）保護ニーズの整理と、ステップ（4）対策の理解に注目する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "ZOZO、3324社の情報漏洩 開発環境から本番環境へ侵入",
+"url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/031800050/121600094/",
+"date": "2026-12-25T07:00",
+"summary": "ZOZOは自社システムへの不正アクセスについて第2報を公表した。取引先3324社の情報が漏洩し、うち1506社では銀行口座番号や名義も対象となった。ファッション通販「ZOZOTOWN」の顧客最大約594万人分の情報にも漏洩の恐れがある。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "DevelopersIO",
+"title": "[アップデート] Kiro で Claude Sonnet 5.6 が実験的プレビューで追加されたので Kiro Enterprise モデルアクセス機能から有効化した",
+"url": "https://dev.classmethod.jp/articles/kiro-model-sonnet56/",
+"date": "2026-12-25T06:43",
+"summary": "実験的にプレビューで Sonnet 5.6",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "教えて先輩！ ラムダノート鹿野さん、高尾さんインタビュー —— テックブログの編集パートナーとして、ラムダノートさんに加わっていただきました！ - SmartHR Tech Blog",
+"url": "https://tech.smarthr.jp/entry/2026/12/24/110932",
+"date": "2026-12-25T06:21",
+"summary": "こんにちは。SmartHRのDevRel（Developer Relations）ユニットのnattyです。2026年7月から、このテックブログの編集をinaoさんと一緒にしています。 この記事は、2023年8月に誕生したDevRelユニットの3周年記念企画の第二弾です。第一弾では「開発者コミュニティとの関係発展モデル」を公開しました。第二弾として当初は...",
+"kind": "tech",
+"hatena": 4,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
+"url": "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
+"date": "2026-12-25T05:46",
+"summary": "日本経済新聞は急速な人工知能（AI）の進化と、それに向き合う人間社会の課題を浮き彫りにする連載「AI事変」を始めます。AI災害による破局を避け、新たなテクノロジーと共存共栄するために何が必要か。世界各地でファクツ（事実）と解決策を探っていきます。◇◇◇AIが暴走し、人類を危機に追い込みかねない「AI事変」が広...",
+"kind": "tech",
+"hatena": 20,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "AIがコードを書くなら、僕は基板を描く――父の手作り農機に学んだインド人エンジニアの“ものづくり”魂",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news012.html",
+"date": "2026-12-25T05:00",
+"summary": "「お金よりも人生を守りたい」――英語が話せれば米国という道もあった。それでも日本を選び、大阪で基板を描くインド出身エンジニアがいる。AIがコードを書く時代に彼が「人間の持ち場」と言い切る実機へのこだわりは、農機を自作した父の背中から始まっていた。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "CISOに技術リスク管理を任せるべきではない理由",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news008.html",
+"date": "2026-12-25T05:00",
+"summary": "CISOはサイバーセキュリティにとどまらず、幅広い技術リスクの管理まで求められるようになっている。だが、技術リスクとサイバーセキュリティリスクは本来異なるものであり、責任をCISOに集中させるとかえって組織のリスク管理を弱体化させかねない。CISOが本来の役割を果たすために、組織は責任範囲をどう見直すべきなのだろうか。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "セキュリティ投資を重ねても被害は止まらず、日本企業は何を見落としているのか？ シスコ幹部に聞いた",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news032.html",
+"date": "2026-12-25T05:00",
+"summary": "生成AIの悪用でサイバー攻撃の裾野が広がり、これまで標的になりにくかった企業にも危機が迫る。脆弱性を修正したくても業務を止められず、関連会社や委託先まで守り切れない。シスコシステムズの幹部は、日本企業からの問い合わせが急増していると明かす。AI時代に企業が見落としている防御の盲点とは何か。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "脆弱性診断の画面を「真っ赤」にしたくない 日本企業を蝕む「見たくないリスク」",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news041.html",
+"date": "2026-12-25T05:00",
+"summary": "「脆弱性診断で画面が大量の警告で埋め尽くされる。全てを修正できないなら、いっそ見ない方がいい」。そんな判断が企業のセキュリティを危うくしている。Tenable幹部が日本企業の根本的な課題に踏み込んで警鐘を鳴らした。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "@IT",
+"title": "【Win11新機能】30年ぶりの刷新で「ファイル名を指定して実行」が進化、Windows 11の新機能まとめ",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news020.html",
+"date": "2026-12-25T05:00",
+"summary": "Windows 11の2026年11月プレビュー更新（KB5132057）と12月月例更新（KB5135566）で追加された新機能を解説する。30年以上ほぼ変わらなかった「ファイル名を指定して実行」ダイアログの刷新をはじめ、暗い場所での顔認証改善や検索UIの変更点、従来の入力ワザまでまとめて押さえる。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "xAI出身の天才3人がつくる「ネットのタイムマシン」、狙うは未来を当てるAI",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/02994/121100028/",
+"date": "2026-12-25T05:00",
+"summary": "米Epochal（エポカル）が狙うのは、世界中のニュースや決算書をAIに読み込ませ、選挙から企業業績、新技術の普及まで、あらゆる未来の確率を弾き出すことだ。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "炎の揺らぎ動画を生成する、畳み込みオートエンコーダーを実装",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03814/110900005/",
+"date": "2026-12-25T05:00",
+"summary": "本特集の最後に、畳み込みオートエンコーダー（CAE）を実装してみましょう。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "AIエージェントの導入プロジェクト、なぜIT部門を巻き込む必要があるのか",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03553/120800010/",
+"date": "2026-12-25T05:00",
+"summary": "AIエージェント導入プロジェクトは、現場部門での「使ってみよう」という思い付きからスタートし、プロジェクトが進む中で必要な関係者と交渉し巻き込んでいくケースも少なくない。背景には、AIが自然言語で扱いやすく進化してきたため、AI知識がない現場担当者でも短期間でプロトタイプを作れてしまうことにある。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "情報処理技術者試験改定、デジタルスキルの変化映す AI時代は「多能工」へ",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03828/121100008/",
+"date": "2026-12-25T05:00",
+"summary": "2026年、資格試験界隈（かいわい）に驚きが広がった。「情報処理技術者試験」の見直しに関わる一連の動きだ。試験実務を手掛けるIPA（情報処理推進機構）によると、2027年度から新試験制度に移行する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "研究職から創薬DXへ、「気になる」求人の深掘りがキャリア開発につながる",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00577/122100107/",
+"date": "2026-12-25T05:00",
+"summary": "競争力を高めるため、創薬の自動化やAI（人工知能）活用を進める製薬会社が増えている。創薬に通じた研究DX人材の求人も増加中だが、これまでになかった新しい職種のため、スムーズな採用が難しいこともある。製薬業界の転職事情に詳しい転職コンサルタントが背景を解説する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "国交省の航空管制システム障害、約880便遅延・欠航 「見えない負荷」急増",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/01157/122300176/",
+"date": "2026-12-25T05:00",
+"summary": "国土交通省の航空管制システムに障害が起き、航空便の遅延や欠航が相次いだ。発端は、定期メンテナンスに伴うサーバーの停止だった。国交省は監視ツールを導入し、年度内にプログラムを改修して再発を防ぐ。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "電源オフでも履歴が消えないクリップボード、定型文も登録できる「Clibor」",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03821/110600009/",
+"date": "2026-12-25T05:00",
+"summary": "文書作成をする機会が多いなら、クリップボード履歴ソフト「Clibor」を活用したい。歴史のある定番ソフトであり、利便性の高さは随一だ。Windowsの履歴機能とは異なり、逐一履歴を保存するため、パソコンの電源を切っても履歴が消えないのが強みだ。最大1万件の保存や定型文登録など、日常的な作業には十分すぎる機能を備えている。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "Windowsの画面をシンプルに、スタートメニューとタスクバーの設定を見直す",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03824/110600003/",
+"date": "2026-12-25T05:00",
+"summary": "Windows 11はスタートメニューやタスクバーからさまざま情報を表示できる。その中には、ユーザーが求めていない情報や広告などが少なくない。こうした不要な情報を排除することも、快適なデスクトップ環境にするための重要なポイントだ。設定を見直して、すっきりとした使いやすい画面に整えよう。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "ITインフラAWARD 2027、JDK 28から若手育成まで 有識者5人が挙げた注目株",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03866/122200006/",
+"date": "2026-12-25T05:00",
+"summary": "「ITインフラテクノロジーAWARD 2027」の審査員5人が個人的に注目するテーマは、上位3技術のさらに先を指し示す。JDKの新版からスーパーインテリジェンスまで、関心は技術の枠を超えて若手育成にも及ぶ。AIに仕事を任せる時代に企業が備えるべきことの手掛かりが、5人の注目理由にある。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "「SKテレコムとNVIDIA、仮想空間で通信網の設計効率化」など5本",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/02928/122100129/",
+"date": "2026-12-25T05:00",
+"summary": "2026年12月7～13日に移動通信関連企業・組織が発表したニュース5本をお届けします。AIアプリやモビリティーがAI-RANや6G上でどのように動作するのかを検証する取り組みや、上り速度を向上する方法など、さまざまな話題を集めてお送りします。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "AIを使いこなすためにAIを使う、発想を変える5つの活用術",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/02737/121900073/",
+"date": "2026-12-25T05:00",
+"summary": "生成AI（人工知能）を使いたいが、どう使ってよいか分からない時もあるだろう。そんな時は、生成AIの使い方そのものを生成AIに尋ねてみてはどうだろうか。本連載の最終回となる今回は、生成AIをより便利に使うための、少し変わった5つの活用方法を紹介する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "20年ぶりにUI激変、南都銀行が新法人ポータルで後発からの挽回狙う",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12244/",
+"date": "2026-12-25T05:00",
+"summary": "奈良市に本店を置く地方銀行である南都銀行が2027年秋にも、法人ポータル「Nanto Biz」の提供を開始する。インターネットバンキング（IB）の機能を包含し、資金管理や決済に関わる業務をオンラインで可能にする。約20年間変わらなかったIBのUIは激変する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "AIの重みを直接編集する「Weight-Space Programming」、数学の正答率6倍に",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12249/",
+"date": "2026-12-25T05:00",
+"summary": "ニューラルネットワークのノード間の結びつき度合いを表す「重み」をプログラミングのように編集する「Weight-Space Programming（WSP、重み空間プログラミング）」が注目を集めている。2026年11月に公開された米MITのブログを皮切りに、後続研究の発表が相次ぐ。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "AnthropicやOpenAIでなければ最先端研究は不可能、科学者に広がる懸念",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00692/122400206/",
+"date": "2026-12-25T05:00",
+"summary": "フロンティアAI（人工知能）ラボに所属していなければ、最先端の科学研究ができなくなるのではないか。そんな懸念が科学者の間で広がっている。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "攻撃者集団「MedusaLocker」の被害急増、新たな亜種では暗号方式を変更",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03053/122400026/",
+"date": "2026-12-25T05:00",
+"summary": "ダークウェブの分析に強い韓国S2Wによると、2026年11月のグローバルでのランサムウエア被害件数は1144件だった。直近1年間で最多だった前月の10月（1152件）から8件減少した。ただし2カ月連続で1100件台を記録し、被害件数は依然として高い水準にある。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "AIの台頭でITの主役を降りたスマートフォン、次に目指す進化とは",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/00745/122300287/",
+"date": "2026-12-25T05:00",
+"summary": "AIデータセンター向けのメモリー需要が急拡大した余波を受け、スマートフォンの価格が大幅に高騰。「折り畳みiPhone」よりAIの進化に伴うセキュリティー問題が注目されるなど、2026年はIT技術の主役がスマートフォンからAIへと明確にシフトしたことを感じさせた1年だった。主役ではなくなったスマートフォン、ひいてはモバイル通信は今後、どこへ向かおうとしているのだろうか。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "量子コンピューターの大規模化へ、極低温で動作する「クライオCMOS」",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03088/122200028/",
+"date": "2026-12-25T05:00",
+"summary": "社会が抱える課題の解決を目指すスタートアップの動きからは、業界の未来を見通せる。本連載ではZuva（ズウバ、東京・新宿）のデータベースを基に、特定分野で最先端を走るスタートアップを5社選定し、解説する。今回のテーマは「クライオCMOS」だ。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "日経クロステック",
+"title": "データ活用成功の5原則、技術者は「時空」を超えて知見を伝え合おう",
+"url": "https://xtech.nikkei.com/atcl/nxt/column/18/03867/122300003/",
+"date": "2026-12-25T05:00",
+"summary": "技術者はもちろん関係者全員が時空を超えてそれぞれの知見を伝え合ってこそ、データ活用で成果を出せる。「時空を超えて」は比喩ではない。知見の共有に不可欠な原則をビジネス側とデータ技術者側のそれぞれについて提示する。",
+"kind": "news",
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
+"title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ",
+"url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+"date": "2026-12-25T01:32",
+"summary": "こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95% は Projects、と。最初に思ったのは「ですよね」でした。 というのも、X で価値...",
+"kind": "tech",
+"hatena": 62,
+"fetched_at": "2026-12-25T09:15"
+},
 {
 "source": "DevelopersIO",
 "title": "13年目のアクセシビリティ Advent Calendar 2026のふりかえり",
@@ -47,6 +460,15 @@
 "fetched_at": "2026-12-25T00:43"
 },
 {
+"source": "Qiita",
+"title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+"url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78",
+"date": "2026-12-24T22:51",
+"summary": "はじめに こんにちは！一人アドカレ24日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 24 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "ITmedia NEWS",
 "title": "「XServer VPS」全プランの申し込みを一時停止へ 在庫逼迫で 再開は27年3月",
 "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/",
@@ -54,7 +476,7 @@
 "summary": "エックスサーバーは12月28日午後2時、VPSサービス「XServer VPS」全プランの新規・追加申し込みの受け付けを一時停止する。サーバの在庫が逼迫しているためで、2027年3月1日に再開する予定だ。契約中のサーバは引き続き利用できる。",
 "kind": "news",
 "fetched_at": "2026-12-25T00:43",
-"hatena": 13
+"hatena": 21
 },
 {
 "source": "はてなブックマーク",
@@ -73,7 +495,18 @@
 "date": "2026-12-24T20:25",
 "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
 "kind": "news",
-"fetched_at": "2026-12-25T00:43"
+"fetched_at": "2026-12-25T00:43",
+"hatena": 37
+},
+{
+"source": "はてなブックマーク",
+"title": "サイバー攻撃の脅威で「現金」が再び主役に？ 欧州中銀も備えを呼び掛け",
+"url": "https://www.afpbb.com/articles/-/3669035",
+"date": "2026-12-24T20:15",
+"summary": "【12月24日 AFP】カード決済やスマートフォン、暗号資産（仮想通貨）の利用が広がる中、現金の利用は長年減少傾向にある。しかし、システムをまひさせるサイバー攻撃の脅威が、この流れを変えることになるのだろうか──。 時代の変化に対応するため、デジタルユーロの導入を目指してきた欧州中央銀行（ECB）でさえ、最近...",
+"kind": "tech",
+"hatena": 14,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "はてなブックマーク",
@@ -82,7 +515,7 @@
 "date": "2026-12-24T20:09",
 "summary": "なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になりだした これって面白いのか...",
 "kind": "tech",
-"hatena": 65,
+"hatena": 199,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -92,7 +525,7 @@
 "date": "2026-12-24T20:02",
 "summary": "2026年12月24日 株式会社コペックジャパン 平素よりKeychron製品をご愛用いただき、誠にありがとうございます。 Keychron社は、同社のWebアプリ「Keychron Launcher」のサーバーが外部から不正アクセスを受け、配布していた「Keychron Assist」と「QMK Toolbox」のダウンロードファイルが改ざんされていたと発表しました...",
 "kind": "tech",
-"hatena": 13,
+"hatena": 29,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -112,7 +545,7 @@
 "date": "2026-12-24T19:53",
 "summary": "このたびは、「お名前.com デスクトップクラウド」への不正アクセスにより、 お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 当社は、本サービスの再開に向けて検討を重ねてまいりました。 その結果、お客様の安全を最優先とする観点から 「お名前.com デスクトップクラ...",
 "kind": "tech",
-"hatena": 44,
+"hatena": 72,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -122,7 +555,7 @@
 "date": "2026-12-24T19:34",
 "summary": "GMOインターネットグループ傘下のGMOインターネットは24日、大規模な不正アクセスを受けて10月から停止していたクラウドサービス「お名前.comデスクトップクラウド」を同日付で終了したと発表した。…",
 "kind": "tech",
-"hatena": 23,
+"hatena": 32,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -136,13 +569,33 @@
 },
 {
 "source": "はてなブックマーク",
+"title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+"url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+"date": "2026-12-24T19:19",
+"summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 Laptop-sized open models match frontier 11 months later | Epoch AI https://e...",
+"kind": "tech",
+"hatena": 21,
+"fetched_at": "2026-12-25T09:15"
+},
+{
+"source": "はてなブックマーク",
 "title": "お知らせ",
 "url": "https://www.bekkoame.jp/support/oshirase_20261223.html",
 "date": "2026-12-24T19:17",
 "summary": "平素よりBEKKOAME/INTERNETをご利用いただき、誠にありがとうございます。 このたび、弊社が提供しておりますBEKKOAME/INTERNETにつきまして、サービス提供に使用している設備の老朽化や、今後の安定的なサービス提供の維持が困難であることから、2027年3月31日（水）23:59をもちまして、BEKKOAME/INTERNETのインターネ...",
 "kind": "tech",
-"hatena": 23,
+"hatena": 126,
 "fetched_at": "2026-12-25T00:43"
+},
+{
+"source": "はてなブックマーク",
+"title": "2026年末、AI コーディング環境の現在地",
+"url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+"date": "2026-12-24T19:07",
+"summary": "2026年もたくさんのツールを試しました。AI コーディングのワークフローも作っては捨ての繰り返しでした。移り変わりが目まぐるしくて陳腐化も早いのですが、魚拓のつもりで2026年末の自分の AI コーディング環境を残しておきます。 ターミナルは Rex Rex は tmux のようにサーバー上にセッションを残しておける機能をア...",
+"kind": "tech",
+"hatena": 163,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "はてなブックマーク",
@@ -151,7 +604,7 @@
 "date": "2026-12-24T19:01",
 "summary": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
 "kind": "tech",
-"hatena": 45,
+"hatena": 80,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -161,7 +614,7 @@
 "date": "2026-12-24T18:52",
 "summary": "こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを...",
 "kind": "tech",
-"hatena": 9,
+"hatena": 41,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -199,7 +652,7 @@
 "date": "2026-12-24T17:56",
 "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事は「CyberAgent AI Lab Advent Calendar 2026」の24日目の記事です。 エージェントによる開発においてこそ、古典的な設計技法が重要である A",
 "kind": "tech",
-"hatena": 26,
+"hatena": 78,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -246,7 +699,7 @@
 "date": "2026-12-24T16:45",
 "summary": "iPhone「古いiOSでは広告表示だけで感染する」恐れあり、その手法を整理する",
 "kind": "tech",
-"hatena": 202,
+"hatena": 313,
 "fetched_at": "2026-12-25T00:43"
 },
 {
@@ -320,6 +773,16 @@
 "summary": "古川俊治デジタル相は2026年12月23日、財務省との大臣折衝後の記者会見で、2027年度予算案に自治体のシステム標準化後の運用最適化を支援する事業費として420億円を計上することで合意したと明らかにした。",
 "kind": "news",
 "fetched_at": "2026-12-25T00:43"
+},
+{
+"source": "はてなブックマーク",
+"title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
+"url": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
+"date": "2026-12-24T15:19",
+"summary": "こんにちは、はてなパークス開発チームです。 「はじめてアクセスしてみたけど、どこから見ればいいかわからない」「スレッドをひとつ読んでみたけれど、ほかに何があるの？」という人に向けて、はてなパークスの楽しみ方をまとめました。 はてなパークスは、読むだけでも楽しめますが、書き込むことで自分の好きなもの...",
+"kind": "tech",
+"hatena": 5,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "ITmedia NEWS",
@@ -406,6 +869,16 @@
 "summary": "はじめに こんにちは！一人アドカレ23日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の 23 日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 ...",
 "kind": "tech",
 "fetched_at": "2026-12-25T00:43"
+},
+{
+"source": "はてなブックマーク",
+"title": "JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト",
+"url": "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/",
+"date": "2026-12-24T13:38",
+"summary": "こんにちは、デジタルアーキテクチャ事業部の伊藤です。 先日、AI-DLC（AWSが公開している、AIエージェントに開発を進めさせる手順のルール集）というツールを使い、中身をまったく知らない既存のアプリケーションに機能を足してもらいました。Excelをアップロードして明細を登録する機能です。フロントエンドからバック...",
+"kind": "tech",
+"hatena": 13,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "DevelopersIO",
@@ -647,6 +1120,16 @@
 "fetched_at": "2026-12-25T00:43"
 },
 {
+"source": "はてなブックマーク",
+"title": "3Dモデリングの用語と手法",
+"url": "https://kotokata.makery.co.jp/modeling",
+"date": "2026-12-24T09:54",
+"summary": "基礎どの手法にも出てくる、形の部品と状態を表す言葉。 頂点・辺・面Vertex / Edge / FaceエッジループとエッジリングEdge Loop / Edge RingプリミティブPrimitive法線Normal四角形ポリゴンとNゴンQuads & N-gonsポリゴン数Polygon Count (Low Poly / High Poly)多様体（閉じたメッシュ）Manifold / Watertightブロック...",
+"kind": "tech",
+"hatena": 88,
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "@IT",
 "title": "「開発環境に大きな入り口はいらない」 AI攻撃者が情報窃取に至るまでの全貌",
 "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/24/news037.html",
@@ -712,6 +1195,15 @@
 "fetched_at": "2026-12-25T00:43"
 },
 {
+"source": "Qiita",
+"title": "[OracleDB セキュリティ対策] 毎月30分のDB停止で買える社会的信頼",
+"url": "https://qiita.com/nisshii0/items/2808566083365fc78a0d",
+"date": "2026-12-24T08:54",
+"summary": "「パッチは戻せる。漏れたものは戻せない。」 OCI BaseDB 月次パッチの実測値から考えるパッチ運用 結論を先に書くと、「30分/月の計画停止」は、ケチって起きる事象の対応に比べれば圧倒的に安い、というのが本記事の主張です。 言い換えれば、月30分のDB停止で買...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "ITmedia NEWS",
 "title": "「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ 一部サービス停止中",
 "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
@@ -728,6 +1220,16 @@
 "summary": "バックアップを取っている。EDRも導入している。それでもランサムウェアの被害を防げるとは限らない。攻撃者は防御機能を停止させ、重要データを盗み、暗号化せずに身代金を要求する手法を広げている。カスペルスキーが予測する2027年の脅威は、企業のセキュリティ対策に何を突き付けているのか。",
 "kind": "news",
 "fetched_at": "2026-12-24T09:21"
+},
+{
+"source": "はてなブックマーク",
+"title": "最近のAIは文章が下手になった気がしたのでベンチマークを作ってみた - 方向",
+"url": "https://vector.hateblo.jp/entry/2026/12/24/081628",
+"date": "2026-12-24T08:16",
+"summary": "この文章はすべて手書きです。 AIの文章能力を人間がブラインドで測定するHitoBenchというものを作りました。せっせと追加して現在51モデル評価しています。他のベンチマークとは全く異なる結果になったし、やっていくうちにおもろ知見も溜まってきたので解説していく。 きっかけ ベンチマーク内容 （&しばらく運用して...",
+"kind": "tech",
+"hatena": 21,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "ITmedia NEWS",
@@ -822,6 +1324,15 @@
 "hatena": 10
 },
 {
+"source": "Qiita",
+"title": "ADK？LangGraph？今さら聞けないAIエージェントのフレームワーク11種を比べてみた【Google Cloud】",
+"url": "https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4",
+"date": "2026-12-24T07:23",
+"summary": "はじめに こんにちは！ AI エージェントを作ろうと思って調べると、フレームワークがたくさん出てきます。 正直どれを使えばいいのか分からないので、主な11種を並べて比べてみました。 使われ方やクラウドとの相性のほかに、放っておくとどこまで動き続けるのかも試しています。 ...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "ITmedia NEWS",
 "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
 "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
@@ -839,6 +1350,16 @@
 "summary": "はじめに 私は現在AWS上の金融系WEBシステムのインフラ維持管理を担当しています。 ネットワークは全ての業務処理の前提となる重要なインフラ基盤です。しかし普段の業務ではネットワーク構成を大きく変える案件は少なく、最近のネットワーク技術動向のキャッチアップは優先度が下がり...",
 "kind": "tech",
 "fetched_at": "2026-12-25T00:43"
+},
+{
+"source": "はてなブックマーク",
+"title": "実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers",
+"url": "https://developers.gmo.jp/technology/89555/",
+"date": "2026-12-24T07:11",
+"summary": "AIに買い物を任せる時代がそこまで来ている AIが買い物をする未来に向けた技術の進展 AIエージェントがユーザーの希望に応じて商品を探索・比較し、購入までを支援する「エージェンティックコマース（Agentic Commerce）」という新しい購買の形が注目されています。 Meta社が2026年10月に日本でリリースをした「Muse」の...",
+"kind": "tech",
+"hatena": 8,
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "Qiita",
@@ -875,6 +1396,15 @@
 "summary": "アプリがカクカク重い原因は「すりガラス」だった！スマホをサクサク軽くした工夫 はじめに 最近のスマホアプリで、背景がうっすら透けてぼやけて見える 「すりガラス風のカード」、おしゃれでかっこいいですよね。 私も天気アプリを作るときに、すべての情報カードをすりガラス風（Gl...",
 "kind": "tech",
 "fetched_at": "2026-12-25T00:43"
+},
+{
+"source": "Qiita",
+"title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
+"url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011",
+"date": "2026-12-24T07:07",
+"summary": "免責事項 本サイトおよび対応するコメントにおいて表明される意見は、投稿者本人の個人的意見であり、シスコの意見ではありません。本サイトの内容は、情報の提供のみを目的として掲載されており、シスコや他の関係者による推奨や表明を目的としたものではありません。各利用者は、本Webサ...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "日経クロステック",
@@ -1952,6 +2482,15 @@
 "fetched_at": "2026-12-24T00:48"
 },
 {
+"source": "Qiita",
+"title": "IXIAとCalnex Paragon-Xは何を測っている？Ciscoルーターと学ぶネットワーク測定器入門",
+"url": "https://qiita.com/yumin4141/items/8195e42d9a526d2656c4",
+"date": "2026-12-23T11:54",
+"summary": "はじめに ※この記事はシスコの有志による Cisco Systems Japan Advent Calendar 2026 の 23 日目 (シリーズ 2) として投稿しています。 社内ラボでCisco 8000シリーズを使ってSR-MPLSやPTPの検証環境を作っている...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "DevelopersIO",
 "title": "AWS Marketplace経由でDatabricksをセットアップしてみた（2026年12月ver）",
 "url": "https://dev.classmethod.jp/articles/databricks-setup-with-aws-marketplace-202612/",
@@ -2738,6 +3277,16 @@
 "fetched_at": "2026-12-23T00:54"
 },
 {
+"source": "はてなブックマーク",
+"title": "Claude Code の定期実行にタスク管理から実行まで任せて、人は判断だけする",
+"url": "https://zenn.dev/mixi/articles/claude-scheduled-task-board",
+"date": "2026-12-22T20:22",
+"summary": "はじめに AI に実装を任せて、エージェントを何本も並行で走らせている。なのに、なぜか仕事が楽にならない。むしろ、何がどこまで進んでいて、自分が何を決めればよいのかが分からなくなっていく。そんな経験はないでしょうか。 AI のおかげで、実装はずいぶん楽になりました。 代わりに追われるようになったのは、タス...",
+"kind": "tech",
+"hatena": 82,
+"fetched_at": "2026-12-25T09:15"
+},
+{
 "source": "DevelopersIO",
 "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた",
 "url": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
@@ -3275,6 +3824,15 @@
 "summary": "Apache Sparkが生まれた背景から、分散処理の原理、シャッフルの仕組み、自動最適化まで、図解で整理します。RDD、Driver、遅延評価といった用語の意味と必要性を、コードではなく原理レベルで解説しています。",
 "kind": "tech",
 "fetched_at": "2026-12-23T00:54"
+},
+{
+"source": "Qiita",
+"title": "Meraki DashboardのAI アシスタントに自宅ネットワークのトラブルシュートをさせてみた",
+"url": "https://qiita.com/masoba/items/bce949c25b20a88a5b2c",
+"date": "2026-12-22T13:09",
+"summary": "はじめに Cisco Merakiダッシュボードに搭載されている AI Assistant を使って、自宅ネットワークのトラブルシュートを実際にやらせてみた記録を紹介します。 ネットワーク運用の現場では、AIアシスタントのようなAI運用支援の存在自体は知っていても、「実際...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "はてなブックマーク",
@@ -4029,6 +4587,15 @@
 "summary": "はじめに この記事はNRIxPaletteアドベントカレンダー22日目になります。 私は、月一ラウンドの100切りぐらいのアベレージゴルファーです。 普段、YouTubeでレッスン動画・ショート動画を色々観て、紹介されているドリルやスイングイメージを近所のインドア練...",
 "kind": "tech",
 "fetched_at": "2026-12-23T09:29"
+},
+{
+"source": "Qiita",
+"title": "iPhone Duoから考える、アクセシビリティとこれからのデザイン",
+"url": "https://qiita.com/horiuchi_51/items/41d2ef6884b1a2c84e41",
+"date": "2026-12-22T07:09",
+"summary": "はじめに 2026年10月23日、Apple初の折りたたみ（フォルダブル）iPhone「iPhone Duo」が発売されました。画面が2枚あり、開いたり閉じたり、半分折って置いたりと、使われ方が一気に増えた端末です。 この記事では、このDuoを題材に「アクセシビリティ（...",
+"kind": "tech",
+"fetched_at": "2026-12-25T09:15"
 },
 {
 "source": "Qiita",
@@ -6313,283 +6880,6 @@
 "summary": "突然ですがみなさん、過去に熱中したマイナーゲームはありますか？ 私はあります。……それは『覇業 戦国争乱』。2009年ごろにガラケー配信された、超シンプルな戦国SLG（戦略シミュレーションゲーム）です。私は数年単位でハマり、2011年に東日本大震災が起きた瞬間もプレイ中でした。朝倉宗滴に突撃させたときに地震が...",
 "kind": "tech",
 "hatena": 26,
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "はてなブックマーク",
-"title": "「AIがより賢いAIを作る」連鎖を警戒 Anthropic、Claudeの能力を意図的に制限",
-"url": "https://japan.cnet.com/article/35256655/",
-"date": "2026-12-20T09:03",
-"summary": "米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。 大規...",
-"kind": "tech",
-"hatena": 24,
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "OpenAI SDKのリトライ重複で料金が掛け算になる問題を、呼び出し予算で止める",
-"url": "https://qiita.com/takumi_engineer/items/fb03a1bb528ec8771d3d",
-"date": "2026-12-20T09:00",
-"summary": "LLM APIの料金が跳ねる原因として、私が最初に疑うのはリトライの重複です。この記事では、リトライを1か所に集約し、1つの論理リクエストが使える呼び出し回数とトークン数に予算を付ける実装を示します。FastAPIで動く最小コードと、動作確認のテストまでをまとめます。 何...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "はてなブックマーク",
-"title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
-"date": "2026-12-20T08:31",
-"summary": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
-"kind": "tech",
-"hatena": 101,
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "ITmedia NEWS",
-"title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
-"url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-"date": "2026-12-20T08:17",
-"summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
-"kind": "news",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "@IT",
-"title": "AIでホスティングがまさかの復活？ 「AIインフラ」から考えるITインフラ“次の一手”",
-"url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/20/news003.html",
-"date": "2026-12-20T08:00",
-"summary": "「AIインフラ」の整備には、考慮すべきさまざまな課題があります。AIの普及がITインフラ全般にも変化をもたらしつつある中、企業はAIインフラにどう向き合えばよいのでしょうか。3つの調査結果から探ります。",
-"kind": "news",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記",
-"url": "https://qiita.com/makinono/items/174f0e9e3d780c0dd692",
-"date": "2026-12-20T07:57",
-"summary": "この秋、Code; Without Barriers in Japan（CWBJ）のメンバー有志で、東京大学 松尾・岩澤研究室の「AXエバンジェリスト講座2026」を受講しました。 コミュニティでも申し込める？ 募集要項には、社会人は企業・団体単位での申し込みのみ可能とあ...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "自作言語 Palanの紹介",
-"url": "https://qiita.com/tosyama/items/562ae3ac590a9738e2fd",
-"date": "2026-12-20T07:55",
-"summary": "Palanの特徴 PalanはC言語よりシンプルで、安全で、楽しくプログラミングできる言語を目指して開発しています。もはやAIで言語を作るハードルは高くなくなってますが、いくつか特徴がありますので簡単に紹介させてください。現在、動作環境はUbuntuに限られてますが、速度...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "ITmedia NEWS",
-"title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
-"url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-"date": "2026-12-20T07:32",
-"summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
-"kind": "news",
-"fetched_at": "2026-12-20T08:01",
-"hatena": 28
-},
-{
-"source": "Qiita",
-"title": "AIに方針を示すだけで、業務の合間に全文検索エンジンを自作できた話 ── カラムナーDBの「読み飛ばし」から着想したS3+Lambda向け全文検索エンジン設計",
-"url": "https://qiita.com/m0hashi/items/e66b8708930bd5eabbb2",
-"date": "2026-12-20T07:11",
-"summary": "この記事はニッセイ情報テクノロジーPS事業推進室 アドベントカレンダー2026の20日目の記事になります。 AIに方針を示すだけで、業務の合間に全文検索エンジンを自作できた話 ── カラムナーDBの「読み飛ばし」から着想したS3+Lambda向け設計 少し前まで、「...",
-"kind": "tech",
-"fetched_at": "2026-12-22T02:56"
-},
-{
-"source": "Qiita",
-"title": "AWS EC2 Mac Instances の利用開始で躓いたこと",
-"url": "https://qiita.com/tmatsu200/items/32d31078f932db87b54e",
-"date": "2026-12-20T07:10",
-"summary": "はじめに みんな大好きiOSアプリのCI環境を構築するために、EC2 Mac Instancesを初めて利用しました。 この記事では、利用するにあたり調べたことや躓いたことを記載しています。 記載している情報はすべて 2026/12/20 時点の情報となります。 インス...",
-"kind": "tech",
-"fetched_at": "2026-12-21T08:33"
-},
-{
-"source": "Qiita",
-"title": "「Muse」に1日の行動管理を任せて分かった、AIエージェントに任せていいこと・ダメなこと",
-"url": "https://qiita.com/shuumiyamoto/items/4da441ff65ac448574a3",
-"date": "2026-12-20T07:09",
-"summary": "はじめに 「明日は何時に起きて、何時の電車に乗ればいいんだろう？」 毎日考えるほどではないけれど、予定が重なる日は意外と面倒なものです。 そこで今回は、今年10月から日本でも提供が開始された、Meta のパーソナルAIエージェント 「Muse（ミューズ）」 に、仮の予定で...",
-"kind": "tech",
-"fetched_at": "2026-12-21T08:33"
-},
-{
-"source": "Qiita",
-"title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
-"url": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f",
-"date": "2026-12-20T07:08",
-"summary": "はじめに この記事は、「なんでも Copilot」アドベントカレンダー 2026 の 12 月 20 日の記事です。 技術の詳しい話ではなく、私が業務で Copilot を使い倒すなかで感じていることと、普段の使い方、そして感謝を書きます。ゆるく読んでもらえたらうれしいで...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話",
-"url": "https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4",
-"date": "2026-12-20T07:08",
-"summary": "はじめに 私が最近考えていること。 私は、ダンスをしていることもあり、感覚的というか、動物的な感覚を使って過ごすことが好きみたいだ。 歌を歌ったり、音楽を聴いたり、身を任せて踊ったり、自然の中で過ごしたり。 そういうことって、人間にとって必要な営みだと思う。 一方で、最近...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "「売り切り型」から「運用型」へ。コンシューマーQA出身者がモバイルの現場で活かせる視点",
-"url": "https://qiita.com/irom_qa/items/3372c3664e578a738eac",
-"date": "2026-12-20T07:08",
-"summary": "◆はじめに みなさんこんにちは。 記事を開いていただきありがとうございます。 私は前職でコンシューマーゲームのQAを約3年間経験した後、モバイルゲームのQAに転職しました。 ゲームを作るという目的は同じでも「売り切り型」のコンシューマーゲームと「運用型」のモバイルゲームで...",
-"kind": "tech",
-"fetched_at": "2026-12-22T02:56"
-},
-{
-"source": "Qiita",
-"title": "queue workerの停止に1日半気づけなかったので、heartbeat監視を入れた",
-"url": "https://qiita.com/chaochire/items/4b4f22951f82c4a0d37e",
-"date": "2026-12-20T07:08",
-"summary": "こんにちは ソーイ株式会社の村上です。 Laravelのqueue workerは、止まってもエラーが出続けるわけではありません。Jobは「失敗」せず「処理されないまま残る」だけなので、エラー監視だけでは気づけません。 実際に、DBのメンテナンスをきっかけにworkerが止...",
-"kind": "tech",
-"fetched_at": "2026-12-22T11:09"
-},
-{
-"source": "Qiita",
-"title": "Linux環境の構築に携わった学び",
-"url": "https://qiita.com/takaha99/items/1e988b8c1008ea4c544a",
-"date": "2026-12-20T07:06",
-"summary": "１．はじめに お疲れ様です。 昨年から引き続きイベント参加させていただきます。 今回はLinuxに乗ったシステムの運用保守を８年近く携わった自分が OS構築を行った中で『こんな仕様あったんだなー』と学んだことをまとめます! 前回同様に短い内容をいくつか記載しますので短い...",
-"kind": "tech",
-"fetched_at": "2026-12-21T08:33"
-},
-{
-"source": "Qiita",
-"title": "Open Source Summit Japan 2026 参加レポート",
-"url": "https://qiita.com/gucci56/items/a9c712b1e10cf54ab7b6",
-"date": "2026-12-20T07:05",
-"summary": "Open Source Summit Japan 2026に参加しました 2026年12月7日〜9日に東京で開催された『Open Source Summit Japan 2026』に現地参加してきました。AIエージェントの普及やセキュリティ課題など、2026年のオープンソ...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "野良プロダクトエンジニアとして生きる",
-"url": "https://qiita.com/s_satoh/items/e1716d65c93ec70e6498",
-"date": "2026-12-20T07:05",
-"summary": "野良プロダクトエンジニアとして生きる 2009年にエンジニアになってから、数社を転々としてきました。未経験文系で入社し、受託開発のエンジニアとして経験を積み、2013年にITベンチャーに転職。そこからweb系の世界を転々としてきました。その中で自分なりのスタイルを培い、エ...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "AIにDBを調査させる前にやるべきログ設計",
-"url": "https://qiita.com/azifly/items/7f2e0187eb80a6dda076",
-"date": "2026-12-20T07:04",
-"summary": "この記事はSEIYU&TRIAL Advent Calendar 2026の20日目の記事です。 https://qiita.com/advent-calendar/2026/trial-seiyu 自己紹介 2025年9月入社のトライアルテクノロジー IT Infras...",
-"kind": "tech",
-"fetched_at": "2026-12-22T02:56"
-},
-{
-"source": "Qiita",
-"title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
-"url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097",
-"date": "2026-12-20T07:03",
-"summary": "はじめに こんにちは。 AIエージェントをシステムに組み込むとき、どの層にどのセキュリティ機能を置けばよいか、またその機能をどのようにどこまで利用すればよいか迷われたことはないでしょうか。 本記事では、Bedrock AgentCoreで動くAIエージェントシステムを構成...",
-"kind": "tech",
-"fetched_at": "2026-12-21T08:33"
-},
-{
-"source": "DevelopersIO",
-"title": "VPC エンドポイント 2 つで、プライベートサブネットの EC2 インスタンスに Session Manager で接続してみた",
-"url": "https://dev.classmethod.jp/articles/ssm-connect-ec2-without-internet/",
-"date": "2026-12-20T07:00",
-"summary": "インターネットゲートウェイもパブリック IPv4 アドレスもない EC2 インスタンスに、VPC エンドポイントを使って Systems Manager Session Manager で接続できるか試してみました。その過程で、`ec2messages` の VPC エンドポイントの必要性についても検証しています。",
-"kind": "tech",
-"fetched_at": "2026-12-20T08:01"
-},
-{
-"source": "Zenn",
-"title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
-"url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-"date": "2026-12-20T07:00",
-"summary": "※この記事は KDIX Advent Calendar 2026 20日の記事です。 こんにちは！ みなさん、ブラウザやモバイルアプリなどのパブリッククライアントでAPIを叩くときに思考停止でこう書いていませんか？ 脆弱だな〜！ って思いません？思いますよね！！思ってください！！！ いいですか？令和最新版の認可はこれです！ DPoPを使いましょう。 Bearerトークンはチュートリアルやドキュメント、技術記事でもよく見ますよね。ですが、",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35",
-"hatena": 210
-},
-{
-"source": "はてなブックマーク",
-"title": "Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」",
-"url": "https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html",
-"date": "2026-12-20T06:13",
-"summary": "Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」：山根康宏の海外モバイル探訪記 2026年は、開くと横方向のワイドサイズになる折りたたみスマートフォンが、Huawei「Pura X Max」、Samsung「Galaxy Z Fold8」、Xiaomi「Xiaomi 18 Fold」、そしてApple「iPhone Duo」と4社か...",
-"kind": "tech",
-"hatena": 5,
-"fetched_at": "2026-12-22T02:56"
-},
-{
-"source": "DevelopersIO",
-"title": "SnowflakeのAI機能を安心して使うために、コストの確認方法と使いすぎを防ぐ設定を整理してみた",
-"url": "https://dev.classmethod.jp/articles/snowflake-how-to-check-ai-cost/",
-"date": "2026-12-20T06:00",
-"summary": "Snowflakeの AI機能が増える一方で、コスト管理に不安を感じる方も多いのではないでしょうか。本記事では、AI Functions、Cortex Search、Cortex Agents など機能ごとのコスト確認方法と使いすぎを防ぐ設定を、公式ドキュメントベースで整理しました。",
-"kind": "tech",
-"fetched_at": "2026-12-20T08:01"
-},
-{
-"source": "はてなブックマーク",
-"title": "「いかにもAI漫画」から脱却する。ChatGPT（Codex）と会話するだけで漫画がまるごと作れる制作キットと完全ガイド｜てけてけ",
-"url": "https://note.com/fresh_kiwi2408/n/nb4332c4e27f4",
-"date": "2026-12-20T03:32",
-"summary": "どうやって作るのか「難しいツールをいくつも組み合わせるのかな？」と思うかもしれませんが、意識して使うのは Codex（ChatGPT）のデスクトップアプリ1つだけです。 通常、何の工夫もなく普段の ChatGPT へ「こういう漫画を描いて」とそのまま頼むと、記事の冒頭でお見せした左側のように、一目で AI と分かる絵やバラ...",
-"kind": "tech",
-"hatena": 424,
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
-"url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af",
-"date": "2026-12-20T03:28",
-"summary": "はじめに こんにちは！一人アドカレ１９日目のロホマン シャヒンです！ この記事は、次の Advent Calendar 2026 の19日目です。 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Ad...",
-"kind": "tech",
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "はてなブックマーク",
-"title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
-"url": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
-"date": "2026-12-20T02:57",
-"summary": "人より多い知識や進んだ知識で価値を出していた仕事がAIにとって代わられて、経験や人間関係、体力、思考力、行動力で価値をださないといけなくなった結果、即時性が重要で、朝おきれないとかリモートがどんどん不利になっているのを感じる。 人より多い知識や進んだ知識、つまり情報の非対称性というやつが、AIによって...",
-"kind": "tech",
-"hatena": 305,
-"fetched_at": "2026-12-20T23:35"
-},
-{
-"source": "Qiita",
-"title": "「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
-"url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3",
-"date": "2026-12-20T01:29",
-"summary": "「メールアドレスの形式チェック」、どう実装しましたか？ Webアプリ開発の経験者であれば、一度は実装するのが「メールアドレスの形式チェック」です。その際に、以下のような手順で実装してはいなかったでしょうか？ 「メールアドレス 正規表現」でググる 上位に出てきた、それっぽ...",
-"kind": "tech",
-"fetched_at": "2026-12-20T08:01"
-},
-{
-"source": "Zenn",
-"title": "AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証",
-"url": "https://zenn.dev/bellvine/books/4caa4ea1140334",
-"date": "2026-12-20T01:22",
-"summary": "既存のAI Agent適用の多くが数理最適化の一部工程にとどまる中、本記事では数理最適化ライフサイクル全体を外部操作可能にする仕組みを設計・構築し、AI Agentに委任した際の実効性を検証した。この枠組みを支える求解過程の構造化・逐次出力機能を筆者が開発し、PySCIPOpt本体に採用された。検証に利用した実装はpyscipopt-lifecycle-mcpとして公開している。",
-"kind": "tech",
-"fetched_at": "2026-12-23T09:29"
-},
-{
-"source": "Qiita",
-"title": "仲の良いきみならわかるよね？ 私のほしいシステムが ～AIによる要件定義の比較実験～",
-"url": "https://qiita.com/dcr_ohkouchi/items/3bea78cadcc07d618dc6",
-"date": "2026-12-20T01:11",
-"summary": "はじめに システム開発苦手なんですよね。漠然と。 未だにすごく楽しいと思ったことはありません。 3年で辞めよう、5年で辞めよう、死にそうだから本当に辞めます！というような 紆余曲折を経て、まもなく14年目が終わろうとしています。 思えば遠くへ来たものです。年齢も相まって引...",
-"kind": "tech",
 "fetched_at": "2026-12-20T23:35"
 }
 ]
