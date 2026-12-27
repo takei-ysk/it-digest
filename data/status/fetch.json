@@ -1,12 +1,12 @@
 {
- "at": "2026-12-28T00:22",
- "new_items": 53,
- "inbox": 598,
+ "at": "2026-12-28T08:53",
+ "new_items": 49,
+ "inbox": 586,
  "sources": [
   {
    "name": "ITmedia NEWS",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "name": "ITmedia AI+",
@@ -26,7 +26,7 @@
   {
    "name": "Publickey",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Qiita",
