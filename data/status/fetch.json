@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T10:24",
- "new_items": 42,
- "inbox": 487,
+ "at": "2027-01-02T01:43",
+ "new_items": 46,
+ "inbox": 486,
  "sources": [
   {
    "name": "ITmedia NEWS",
@@ -36,12 +36,12 @@
   {
    "name": "Zenn",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "はてなブックマーク",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "name": "DevelopersIO",
