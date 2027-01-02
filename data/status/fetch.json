@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T01:43",
- "new_items": 46,
- "inbox": 486,
+ "at": "2027-01-02T10:13",
+ "new_items": 32,
+ "inbox": 481,
  "sources": [
   {
    "name": "ITmedia NEWS",
    "ok": true,
-   "count": 23
+   "count": 18
   },
   {
    "name": "ITmedia AI+",
@@ -16,7 +16,7 @@
   {
    "name": "@IT",
    "ok": true,
-   "count": 16
+   "count": 9
   },
   {
    "name": "日経クロステック",
